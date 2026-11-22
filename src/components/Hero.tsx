@@ -21,7 +21,7 @@ export default function Hero() {
         <div className="relative isolate overflow-hidden">
           {/* mobilde ayrı, daha basık kadraj: ev, vadi, dağ ve deniz birlikte görünsün */}
           <picture>
-            <source media="(max-width: 639px)" srcSet="/img/hero-mobil.jpg" />
+            <source media="(max-width: 639px)" srcSet="img/hero-mobil.jpg" />
             <img
               src={siteConfig.heroImage}
               alt={t.hero.alt}

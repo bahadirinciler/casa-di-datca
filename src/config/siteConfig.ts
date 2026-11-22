@@ -11,8 +11,8 @@ export const siteConfig = {
   phoneHref: "tel:+905446333435",
   season: "Nisan – Ekim sonu",
 
-  /** Hero görseli: "/img/hero-sinema.jpg" (DJI_0982 geniş, sinema oranı), "/img/hero-drone.jpg" (DJI_0982 yakın kadraj, havuz şezlongları görünür), "/img/hero-drone-genis.jpg" (geniş kadraj), "/img/hero-taskonak.jpg" (IMG_6759), "/img/hero-villa.jpg" veya "/img/hero-vadi.jpg" */
-  heroImage: "/img/hero-sinema.jpg",
+  /** Hero görseli: "img/hero-sinema.jpg" (DJI_0982 geniş, sinema oranı), "img/hero-drone.jpg" (DJI_0982 yakın kadraj, havuz şezlongları görünür), "img/hero-drone-genis.jpg" (geniş kadraj), "img/hero-taskonak.jpg" (IMG_6759), "img/hero-villa.jpg" veya "img/hero-vadi.jpg" */
+  heroImage: "img/hero-sinema.jpg",
 
   /** turizmlink.com — butik otel & UGC iş birliği platformu */
   turizmlinkUrl: "https://www.turizmlink.com",

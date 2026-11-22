@@ -4,10 +4,10 @@ import { useLang } from "../i18n/LanguageContext";
 import { TurizmlinkNavButton } from "./Header";
 
 const gallery = [
-  { src: "/img/galeri/havuz-aksam.jpg", cls: "lg:col-span-5 aspect-[16/11]" },
-  { src: "/img/galeri/kutuphane.jpg", cls: "lg:col-span-3 aspect-[4/5]" },
+  { src: "img/galeri/havuz-aksam.jpg", cls: "lg:col-span-5 aspect-[16/11]" },
+  { src: "img/galeri/kutuphane.jpg", cls: "lg:col-span-3 aspect-[4/5]" },
   // bahçede kahvaltı (restoran / RC407971)
-  { src: "/img/galeri/kahvalti.jpg", cls: "lg:col-span-4 aspect-[16/11]" },
+  { src: "img/galeri/kahvalti.jpg", cls: "lg:col-span-4 aspect-[16/11]" },
 ];
 
 /** 03 — Deneyim: büyük başlık (2. satır 1. satırın ortasından başlar), asimetrik iki görsel, dört numaralı madde */
@@ -43,12 +43,12 @@ export default function Experience() {
         <div className="mt-20 grid gap-10 lg:grid-cols-12 lg:gap-12">
           <Reveal className="lg:col-span-7">
             <div className="aspect-[3/2] overflow-hidden bg-cream-line">
-              <img src="/img/deneyim/havuz.jpg" alt={x.poolAlt} loading="lazy" className="h-full w-full object-cover" />
+              <img src="img/deneyim/havuz.jpg" alt={x.poolAlt} loading="lazy" className="h-full w-full object-cover" />
             </div>
           </Reveal>
           <Reveal delay={150} className="lg:col-span-4 lg:col-start-9 lg:mt-56">
             <div className="aspect-[4/5] overflow-hidden bg-cream-line">
-              <img src="/img/deneyim/kemer.jpg" alt={x.archAlt} loading="lazy" className="h-full w-full object-cover" />
+              <img src="img/deneyim/kemer.jpg" alt={x.archAlt} loading="lazy" className="h-full w-full object-cover" />
             </div>
           </Reveal>
         </div>

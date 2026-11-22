@@ -89,7 +89,7 @@ export default function Header() {
         <a href="#top" aria-label={t.nav.home} className="focus-ring shrink-0 transition-opacity hover:opacity-75 active:opacity-60">
           {/* orijinal logo; fotoğraf üzerindeyken beyaza çevrilir */}
           <img
-            src="/brand/casa-logo.png"
+            src="brand/casa-logo.png"
             alt="Casa di Datça"
             width={1340}
             height={420}

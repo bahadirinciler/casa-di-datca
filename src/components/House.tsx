@@ -56,7 +56,7 @@ export default function House() {
 
       <Reveal className="container-x mt-24 sm:mt-32">
         <div className="aspect-[4/3] overflow-hidden bg-cream-line sm:aspect-[20/9]">
-          <img src="/img/hero-taskonak.jpg" alt={st.imgAlt} loading="lazy" className="h-full w-full object-cover" />
+          <img src="img/hero-taskonak.jpg" alt={st.imgAlt} loading="lazy" className="h-full w-full object-cover" />
         </div>
       </Reveal>
     </section>
