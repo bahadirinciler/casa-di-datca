@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-cream font-sans text-ink antialiased;
+    line-height: 1.7;
+  }
+  /* çok hafif kâğıt dokusu */
+  body::after {
+    content: "";
+    position: fixed; inset: 0; pointer-events: none; z-index: 60; opacity: 0.035;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+}
+
+@layer components {
+  .label { @apply font-sans text-[0.72rem] font-medium uppercase tracking-label; }
+  .container-x { @apply mx-auto w-full max-w-[1500px] px-5 sm:px-10 lg:px-24; }
+  .focus-ring { @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-olive/70 focus-visible:ring-offset-2 focus-visible:ring-offset-cream; }
+}
