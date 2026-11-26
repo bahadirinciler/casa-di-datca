@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
+import LegalNote from "./LegalNote";
 import { ArrowUpRight, Phone, Send, X } from "lucide-react";
 import WhatsAppIcon from "./WhatsAppIcon";
 import { siteConfig } from "../config/siteConfig";
@@ -120,6 +121,8 @@ export default function IncilerChatPanel() {
 
       {/* mesajlar */}
       <div ref={listRef} className="flex-1 space-y-3 overflow-y-auto px-4 py-4" aria-live="polite">
+        {/* sohbet başlangıcında katmanlı KVKK notu */}
+        <LegalNote className="mx-auto max-w-[19rem] pb-1 text-center text-ink-mute" linkClassName="decoration-ink-mute/50" />
         {[{ role: "assistant", text: t.chat.greeting } as ChatMsg, ...msgs].map((m, i) => (
           <div key={i} className={m.role === "user" ? "flex justify-end" : "flex justify-start"}>
             <div

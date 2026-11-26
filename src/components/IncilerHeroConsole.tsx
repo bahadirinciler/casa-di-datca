@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
+import LegalNote from "./LegalNote";
 import { ArrowRight, Baby, CalendarCheck, CalendarDays, Users, X } from "lucide-react";
 import { askInciler, detectTopic } from "../lib/inciler";
 import { useLang } from "../i18n/LanguageContext";
@@ -231,6 +232,10 @@ export default function IncilerHeroConsole() {
             </li>
           ))}
           </ul>
+          <LegalNote
+            className="w-full px-2 pt-2.5 text-center text-ink-mute sm:col-span-3 xl:text-white/85 xl:[text-shadow:0_1px_2px_rgba(30,35,20,0.35)]"
+            linkClassName="decoration-ink-mute/50 xl:decoration-white/60"
+          />
         </div>
       </form>
 

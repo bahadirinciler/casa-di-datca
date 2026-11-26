@@ -59,7 +59,15 @@ export default function Footer() {
           </div>
         </div>
 
-        <p className="mt-20 text-xs text-cream/40">© {new Date().getFullYear()} Casa di Datça</p>
+        <div className="mt-20 flex flex-col gap-3 text-xs text-cream/40 sm:flex-row sm:items-center sm:justify-between">
+          <p>© {new Date().getFullYear()} Casa di Datça · {siteConfig.legal.company}</p>
+          <a
+            href={siteConfig.legal.href}
+            className="focus-ring self-start rounded-sm text-[0.8rem] text-cream/70 underline decoration-cream/30 underline-offset-[3px] transition-opacity duration-200 hover:text-cream active:opacity-60"
+          >
+            {t.legal.footer}
+          </a>
+        </div>
       </div>
     </footer>
   );

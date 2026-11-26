@@ -268,6 +268,12 @@ const tr = {
     inciler: "inciler.ai – Dijital Resepsiyon",
     turizmlink: "Turizmlink.com – Butik Otel & UGC İş Birliği Platformu",
   },
+  legal: {
+    footer: "KVKK Aydınlatma Metni",
+    noteA: "Yapay zekâ asistanımızla paylaştığınız veriler, rezervasyon ve seyahat danışmanlığı süreçleri kapsamında işlenmektedir. Detaylı bilgi için ",
+    noteLink: "KVKK Aydınlatma Metnimizi",
+    noteB: " inceleyebilirsiniz.",
+  },
 };
 
 export type Dict = typeof tr;
@@ -529,6 +535,12 @@ const en: Dict = {
     inciler: "inciler.ai – Digital Reception",
     turizmlink: "Turizmlink.com – Boutique Hotel & UGC Partnership Platform",
   },
+  legal: {
+    footer: "Privacy Notice (KVKK, in Turkish)",
+    noteA: "Information you share with our AI assistant is processed for booking and travel-advice purposes. For details, please see our ",
+    noteLink: "privacy notice (KVKK, in Turkish)",
+    noteB: ".",
+  },
 };
 
 const it: Dict = {
@@ -787,6 +799,12 @@ const it: Dict = {
     ecosystem: "Ecosistema",
     inciler: "inciler.ai – Reception digitale",
     turizmlink: "Turizmlink.com – Piattaforma per boutique hotel & collaborazioni UGC",
+  },
+  legal: {
+    footer: "Informativa privacy (KVKK, in turco)",
+    noteA: "I dati che condivide con il nostro assistente IA vengono trattati per la prenotazione e la consulenza di viaggio. Per maggiori dettagli consulti la nostra ",
+    noteLink: "informativa privacy (KVKK, in turco)",
+    noteB: ".",
   },
 };
 
@@ -1048,6 +1066,12 @@ const ru: Dict = {
     ecosystem: "Экосистема",
     inciler: "inciler.ai – Цифровой ресепшн",
     turizmlink: "Turizmlink.com – Платформа для бутик-отелей и UGC-сотрудничества",
+  },
+  legal: {
+    footer: "Защита персональных данных (KVKK, на турецком)",
+    noteA: "Данные, которыми вы делитесь с нашим ИИ-ассистентом, обрабатываются для бронирования и консультаций по поездке. Подробнее — в нашем ",
+    noteLink: "уведомлении о защите данных (KVKK, на турецком)",
+    noteB: ".",
   },
 };
 

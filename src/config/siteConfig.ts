@@ -74,6 +74,30 @@ export const siteConfig = {
   whatsappNumber: "905446333435",
   /** WhatsApp'ta hazır gelen ilk mesaj (boş bırakılabilir) */
   whatsappMessage: "Merhaba, Casa di Datça hakkında bilgi almak istiyorum.",
+
+  /**
+   * KVKK — veri sorumlusu bilgileri (KVKK sayfası, footer ve sohbet notları buradan okur).
+   * Metnin kendisi: src/legal/kvkk.ts
+   */
+  legal: {
+    company: "Mila Turizm İnşaat Limited Şirketi",
+    brand: "Casa di Datça",
+    address: "Datça Mahallesi, Küme 1 Evleri No: 6, 48900 Datça / Muğla / Türkiye",
+    taxOffice: "Datça Vergi Dairesi",
+    taxNo: "6210523656",
+    email: "milaturizm@casadidatca.com",
+    phone: "0544 633 34 35",
+    phoneHref: "tel:+905446333435",
+    /** Şirketin KEP adresi (varsa yazın; boşken metinde yer tutucu görünür) */
+    kep: "",
+    /** KVKK sayfasının adresi (ana sayfaya göre) */
+    href: "kvkk/",
+    /**
+     * true: sayfanın üstünde "Taslak" uyarısı ve iç notlar görünür, [köşeli parantezli] yer tutucular sarı işaretlenir.
+     * Hukuki inceleme bitip yer tutucular doldurulunca false yapın.
+     */
+    draft: true,
+  },
 } as const;
 
 export type SiteConfig = typeof siteConfig;
