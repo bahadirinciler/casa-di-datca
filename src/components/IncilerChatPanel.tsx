@@ -91,11 +91,11 @@ export default function IncilerChatPanel() {
       <div className="border-b border-cream-line px-3 pb-3 pt-3 sm:px-4">
         <div className="flex items-center gap-2.5">
           <span className="relative grid h-9 w-9 shrink-0 place-items-center rounded-full bg-olive-forest text-cream">
-            <span className="font-display text-[1.1rem] leading-none">i</span>
+            <span className="font-display text-[1.1rem] leading-none">C</span>
             <span className="absolute -bottom-0.5 -right-0.5 h-3 w-3 rounded-full border-2 border-cream bg-[#5FA35A]" aria-hidden />
           </span>
           <div className="min-w-0 flex-1">
-            <p className="text-[0.92rem] font-semibold leading-tight text-ink">inciler.ai</p>
+            <p className="text-[0.92rem] font-semibold leading-tight text-ink">{t.chat.name}</p>
             <p className="truncate text-[0.72rem] leading-tight text-ink-mute">{t.chat.sub}</p>
           </div>
           <button

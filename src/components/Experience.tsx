@@ -3,14 +3,22 @@ import Reveal from "./Reveal";
 import { useLang } from "../i18n/LanguageContext";
 import { TurizmlinkNavButton } from "./Header";
 
-const gallery = [
-  { src: "img/galeri/havuz-aksam.jpg", cls: "lg:col-span-5 aspect-[16/11]" },
-  { src: "img/galeri/kutuphane.jpg", cls: "lg:col-span-3 aspect-[4/5]" },
-  // bahçede kahvaltı (restoran / RC407971)
-  { src: "img/galeri/kahvalti.jpg", cls: "lg:col-span-4 aspect-[16/11]" },
+type T = ReturnType<typeof useLang>["t"];
+
+/** experience.items sırasıyla eşleşen gerçek otel fotoğrafları; null = fotoğrafı yok, yalnızca yazı */
+const itemImages: ({ src: string; alt: (t: T) => string } | null)[] = [
+  { src: "img/galeri/kahvalti.jpg", alt: (t) => t.experience.gallery[2] }, // Bahçede Akdeniz Kahvaltısı
+  { src: "img/deneyim/havuz.jpg", alt: (t) => t.experience.poolAlt }, // Havuz Başı
+  null, // Panoramik Teras (fotoğraf yok)
+  { src: "img/galeri/kutuphane.jpg", alt: (t) => t.experience.gallery[1] }, // Kütüphane & Resepsiyon
+  { src: "img/deneyim/bahce.jpg", alt: (t) => t.experience.gardenAlt }, // 1 Dönümlük Çim Bahçe (hamak, salıncak)
+  { src: "img/galeri/yoga.jpg", alt: (t) => t.yogga.alt }, // Yoga Mia Salonu
 ];
 
-/** 03 — Deneyim: büyük başlık (2. satır 1. satırın ortasından başlar), asimetrik iki görsel, dört numaralı madde */
+/** fotoğraflı maddeler sırayla sol / sağ */
+const imageSide = (i: number) => (itemImages.slice(0, i).filter(Boolean).length % 2 === 0 ? "left" : "right");
+
+/** 03 — Deneyim: büyük başlık (2. satır 1. satırın ortasından başlar), ardından görsel + metin eşleşmeli 6 madde */
 export default function Experience() {
   const { t } = useLang();
   const x = t.experience;
@@ -40,39 +48,38 @@ export default function Experience() {
           </em>
         </Reveal>
 
-        <div className="mt-20 grid gap-10 lg:grid-cols-12 lg:gap-12">
-          <Reveal className="lg:col-span-7">
-            <div className="aspect-[3/2] overflow-hidden bg-cream-line">
-              <img src="img/deneyim/havuz.jpg" alt={x.poolAlt} loading="lazy" className="h-full w-full object-cover" />
-            </div>
-          </Reveal>
-          <Reveal delay={150} className="lg:col-span-4 lg:col-start-9 lg:mt-56">
-            <div className="aspect-[4/5] overflow-hidden bg-cream-line">
-              <img src="img/deneyim/kemer.jpg" alt={x.archAlt} loading="lazy" className="h-full w-full object-cover" />
-            </div>
-          </Reveal>
-        </div>
-
-        <div className="mt-10 grid items-end gap-6 sm:grid-cols-2 lg:mt-16 lg:grid-cols-12 lg:gap-8">
-          {gallery.map((g, i) => (
-            <Reveal key={g.src} delay={i * 120} className={g.cls.split(" ")[0]}>
-              <div className={`${g.cls.split(" ")[1]} overflow-hidden bg-cream-line`}>
-                <img src={g.src} alt={x.gallery[i]} loading="lazy" className="h-full w-full object-cover" />
+        {/* 6 deneyim: her madde kendi gerçek fotoğrafıyla, sağlı sollu. Teras fotoğrafı olmadığından yalnızca yazı. */}
+        <div className="mt-20 space-y-24 sm:mt-28 sm:space-y-32">
+          {x.items.map((it, i) => {
+            const img = itemImages[i];
+            const num = String(i + 1).padStart(2, "0");
+            if (!img) {
+              return (
+                <Reveal key={i} className="mx-auto max-w-3xl border-y border-cream-line py-16 text-center sm:py-20">
+                  <p className="font-display text-2xl italic text-olive">{num}</p>
+                  <h3 className="mt-5 font-display text-[clamp(2.4rem,4.4vw,3.8rem)] leading-[1.02] tracking-tight text-ink">{it.title}</h3>
+                  <p className="mx-auto mt-6 max-w-xl text-[1.05rem] leading-[1.8] text-ink-soft">{it.text}</p>
+                </Reveal>
+              );
+            }
+            const flip = imageSide(i) === "right";
+            return (
+              <div key={i} className="grid items-center gap-8 lg:grid-cols-12 lg:gap-14">
+                <Reveal className={`lg:col-span-7 ${flip ? "lg:order-2 lg:col-start-6" : ""}`}>
+                  <div className="aspect-[4/3] overflow-hidden bg-cream-line">
+                    <img src={img.src} alt={img.alt(t)} loading="lazy" className="h-full w-full object-cover" />
+                  </div>
+                </Reveal>
+                <Reveal delay={120} className={`lg:col-span-5 ${flip ? "lg:order-1 lg:col-start-1" : ""}`}>
+                  <p className="font-display text-2xl italic text-olive">{num}</p>
+                  <h3 className="mt-4 font-display text-[clamp(2.2rem,3.4vw,3.2rem)] leading-[1.04] tracking-tight text-ink">{it.title}</h3>
+                  <div className="mt-6 h-px w-16 bg-olive/40" />
+                  <p className="mt-6 max-w-md text-[1.05rem] leading-[1.8] text-ink-soft">{it.text}</p>
+                </Reveal>
               </div>
-            </Reveal>
-          ))}
+            );
+          })}
         </div>
-
-        {/* 6 deneyim, 3×2 editoryal ızgara */}
-        <ul className="mt-24 grid gap-x-10 gap-y-14 sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-14 lg:gap-y-16">
-          {x.items.map((it, i) => (
-            <Reveal as="li" key={i} delay={(i % 3) * 100} className="border-t border-cream-line pt-6">
-              <p className="font-display text-xl text-ink-mute">0{i + 1}</p>
-              <h3 className="mt-4 font-display text-[clamp(1.7rem,2.2vw,2rem)] leading-tight tracking-tight text-ink">{it.title}</h3>
-              <p className="mt-3 text-[0.98rem] leading-[1.7] text-ink-soft">{it.text}</p>
-            </Reveal>
-          ))}
-        </ul>
 
         {/* Deneyim bölümünün altında: misafirleri yormayan ince turizmlink bağlantısı */}
         <div className="mt-24 flex flex-wrap items-center gap-x-6 gap-y-4 border-t border-cream-line pt-8">

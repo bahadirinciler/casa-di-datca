@@ -123,7 +123,8 @@ export default function RoomDetailView() {
   const tabs: { id: Tab; label: string }[] = [
     { id: "photos", label: r.tabs.photos },
     ...(room.videoUrl ? [{ id: "video" as Tab, label: r.tabs.video }] : []),
-    { id: "tour", label: r.tabs.tour },
+    // 360° sekmesi yalnızca odanın Kuula bağlantısı girilince görünür
+    ...(room.kuulaEmbedUrl ? [{ id: "tour" as Tab, label: r.tabs.tour }] : []),
   ];
 
   const specs = [

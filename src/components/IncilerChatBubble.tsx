@@ -24,7 +24,7 @@ export default function IncilerChatBubble() {
         aria-hidden
         className="pointer-events-none absolute right-full top-1/2 mr-2 -translate-y-1/2 whitespace-nowrap rounded-full border border-olive-forest/15 bg-cream/95 px-3 py-1.5 text-[0.78rem] font-semibold tracking-[0.01em] text-olive-forest shadow-floating backdrop-blur-sm"
       >
-        inciler.ai
+        {t.chat.name}
       </span>
       <span
         role="tooltip"

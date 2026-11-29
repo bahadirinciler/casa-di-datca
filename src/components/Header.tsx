@@ -61,7 +61,7 @@ export default function Header() {
     { href: "#odalar", label: t.nav.rooms },
     { href: "#deneyim", label: t.nav.experience },
     { href: "#terra-di-datca", label: t.nav.terra, sub: t.nav.terraSub, lang: "it" },
-    { href: "#yogga-mia", label: t.nav.yogga, sub: t.nav.yoggaSub, lang: "it" },
+    { href: "#yoga-mia", label: t.nav.yogga, sub: t.nav.yoggaSub, lang: "it" },
     { href: "#seyahat-rehberi", label: t.nav.guide, sub: "inciler.ai" },
     { href: "#sss", label: t.nav.faq },
   ];

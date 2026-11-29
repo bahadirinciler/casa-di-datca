@@ -20,7 +20,7 @@ type Props = {
 };
 
 /**
- * Editoryal tanıtım bölümü (Terra di Datça, Yogga Mia): büyük görsel + etiket, iki satırlık serif başlık,
+ * Editoryal tanıtım bölümü (Terra di Datça, Yoga Mia): büyük görsel + etiket, iki satırlık serif başlık,
  * açıklama ve inciler.ai sohbetini ilgili mesajla açan terakota düğme.
  */
 export default function FeatureSection({ id, label, title1, title2, text, cta, askMsg, img, alt, flip, tone = "cream" }: Props) {
