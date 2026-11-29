@@ -1,7 +1,7 @@
 import { useLang } from "../i18n/LanguageContext";
 import BrandText from "./BrandText";
 
-const brandLogos = ["brand/alt/terra-di-datca.png", "brand/alt/yogga-mia.png", "brand/alt/italyan.png"];
+const brandLogos = ["brand/alt/terra-di-datca.png", "brand/alt/yoga-mia.png", "brand/alt/italyan.png"];
 
 /** SSS'nin hemen altında, footer'dan önce: Casa di Datça ailesi logoları */
 export default function FamilyLogos() {
