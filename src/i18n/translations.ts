@@ -13,7 +13,7 @@ export type ChipTopic = "availability" | "bays" | "house" | "offers" | "ugc";
 
 const tr = {
   langName: "Türkçe",
-  season: "Nisan – Ekim sonu",
+  season: "Nisan – Kasım",
 
   nav: {
     story: "Hikâyemiz",
@@ -76,7 +76,7 @@ const tr = {
 
   replies: {
     availability:
-      "Memnuniyetle! Giriş–çıkış tarihlerinizi ve kişi sayısını yazın ya da kutudaki takvim simgesinden seçin. Güncel müsaitlik ve fiyatı WhatsApp'tan birkaç dakika içinde iletelim. Casa di Datça Nisan – Ekim sonu arasında açık.",
+      "Memnuniyetle! Giriş–çıkış tarihlerinizi ve kişi sayısını yazın ya da kutudaki takvim simgesinden seçin. Güncel müsaitlik ve fiyatı WhatsApp'tan birkaç dakika içinde iletelim. Casa di Datça Nisan – Kasım arasında açık.",
     bays: "Datça yarımadasında koylar, gezi rotaları ve o günün rüzgâr durumuna göre öneriler için WhatsApp'taki inciler.ai'ye yazın; size uygun planı birlikte çıkaralım.",
     house:
       "Casa di Datça, selvi ve zeytin ağaçları arasında taş bir evde on iki odalı butik bir otel; her oda bir İtalyan şehrinin ya da gölünün adını taşıyor. Bahçede İtalyan restoranımız Terra di Datça, sabahları Yoga Mia yoga seansları var. ",
@@ -240,7 +240,7 @@ const tr = {
       { place: "Deniz & ilk plaj", time: "8 dk" },
       { place: "Koylar & plajlar", time: "15 dk" },
       { place: "Knidos Antik Kenti", time: "35 dk" },
-      { place: "Dalaman Havalimanı", time: "3 sa" },
+      { place: "Dalaman Havalimanı", time: "2,5 sa" },
     ],
   },
 
@@ -282,7 +282,7 @@ export type Dict = typeof tr;
 
 const en: Dict = {
   langName: "English",
-  season: "April – end of October",
+  season: "April – November",
 
   nav: {
     story: "Our Story",
@@ -345,7 +345,7 @@ const en: Dict = {
 
   replies: {
     availability:
-      "With pleasure! Write your check-in and check-out dates and the number of guests, or pick them with the calendar icon in the box. We'll send current availability and rates on WhatsApp within minutes. Casa di Datça is open from April to the end of October.",
+      "With pleasure! Write your check-in and check-out dates and the number of guests, or pick them with the calendar icon in the box. We'll send current availability and rates on WhatsApp within minutes. Casa di Datça is open from April to November.",
     bays: "For bays, day-trip routes and suggestions based on the day's wind, write to inciler.ai on WhatsApp and we'll plan the right day for you together.",
     house:
       "Casa di Datça is a twelve-room boutique hotel in a stone house among cypress and olive trees; each room is named after an Italian town or lake. In the garden you'll find our Italian restaurant Terra di Datça, and Yoga Mia yoga sessions in the mornings. ",
@@ -509,7 +509,7 @@ const en: Dict = {
       { place: "Sea & nearest beach", time: "8 min" },
       { place: "Bays & beaches", time: "15 min" },
       { place: "Ancient Knidos", time: "35 min" },
-      { place: "Dalaman Airport", time: "3 h" },
+      { place: "Dalaman Airport", time: "2.5 h" },
     ],
   },
 
@@ -549,7 +549,7 @@ const en: Dict = {
 
 const it: Dict = {
   langName: "Italiano",
-  season: "aprile – fine ottobre",
+  season: "aprile – novembre",
 
   nav: {
     story: "La nostra storia",
@@ -612,7 +612,7 @@ const it: Dict = {
 
   replies: {
     availability:
-      "Con piacere! Scrivi le date di arrivo e partenza e il numero di ospiti, oppure sceglile con l'icona del calendario nel riquadro. Ti invieremo disponibilità e prezzi aggiornati su WhatsApp in pochi minuti. Casa di Datça è aperta da aprile a fine ottobre.",
+      "Con piacere! Scrivi le date di arrivo e partenza e il numero di ospiti, oppure sceglile con l'icona del calendario nel riquadro. Ti invieremo disponibilità e prezzi aggiornati su WhatsApp in pochi minuti. Casa di Datça è aperta da aprile a novembre.",
     bays: "Per baie, itinerari e consigli in base al vento del giorno, scrivi a inciler.ai su WhatsApp: prepareremo insieme il programma più adatto a te.",
     house:
       "Casa di Datça è un boutique hotel di dodici camere in una casa di pietra tra cipressi e ulivi; ogni camera porta il nome di una città o di un lago italiano. In giardino c'è il nostro ristorante italiano Terra di Datça e, al mattino, le sessioni di yoga di Yoga Mia. ",
@@ -776,7 +776,7 @@ const it: Dict = {
       { place: "Mare & prima spiaggia", time: "8 min" },
       { place: "Baie & spiagge", time: "15 min" },
       { place: "Antica Cnido", time: "35 min" },
-      { place: "Aeroporto di Dalaman", time: "3 h" },
+      { place: "Aeroporto di Dalaman", time: "2,5 h" },
     ],
   },
 
@@ -816,7 +816,7 @@ const it: Dict = {
 
 const ru: Dict = {
   langName: "Русский",
-  season: "с апреля до конца октября",
+  season: "с апреля по ноябрь",
 
   nav: {
     story: "Наша история",
@@ -881,7 +881,7 @@ const ru: Dict = {
 
   replies: {
     availability:
-      "С удовольствием! Напишите даты заезда и выезда и количество гостей или выберите их с помощью значка календаря. Мы пришлём актуальную информацию о наличии мест и ценах в WhatsApp в течение нескольких минут. Casa di Datça открыт с апреля до конца октября.",
+      "С удовольствием! Напишите даты заезда и выезда и количество гостей или выберите их с помощью значка календаря. Мы пришлём актуальную информацию о наличии мест и ценах в WhatsApp в течение нескольких минут. Casa di Datça открыт с апреля по ноябрь.",
     bays: "Чтобы узнать о бухтах, маршрутах и о том, куда лучше поехать с учётом сегодняшнего ветра, напишите inciler.ai в WhatsApp — вместе подберём подходящий план.",
     house:
       "Casa di Datça — бутик-отель на двенадцать номеров в каменном доме среди кипарисов и олив; каждый номер назван в честь итальянского города или озера. В саду работает наш итальянский ресторан Terra di Datça, а по утрам проходят занятия йогой Yoga Mia. ",
@@ -1045,7 +1045,7 @@ const ru: Dict = {
       { place: "Море и ближайший пляж", time: "8 мин" },
       { place: "Бухты и пляжи", time: "15 мин" },
       { place: "Античный Книд", time: "35 мин" },
-      { place: "Аэропорт Даламан", time: "3 ч" },
+      { place: "Аэропорт Даламан", time: "2,5 ч" },
     ],
   },
 

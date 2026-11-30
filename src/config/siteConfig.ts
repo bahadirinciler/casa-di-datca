@@ -9,7 +9,7 @@ export const siteConfig = {
   address: "Datça Mah. Küme 1 Evleri No: 6, Datça / Muğla",
   phone: "0544 633 34 35",
   phoneHref: "tel:+905446333435",
-  season: "Nisan – Ekim sonu",
+  season: "Nisan – Kasım",
 
   /** Hero görseli: "img/hero-sinema.jpg" (DJI_0982 geniş, sinema oranı), "img/hero-drone.jpg" (DJI_0982 yakın kadraj, havuz şezlongları görünür), "img/hero-drone-genis.jpg" (geniş kadraj), "img/hero-taskonak.jpg" (IMG_6759), "img/hero-villa.jpg" veya "img/hero-vadi.jpg" */
   heroImage: "img/hero-sinema.jpg",
@@ -41,6 +41,14 @@ export const siteConfig = {
    * Doluysa POST { messages: [{ role, text }] } gönderilir, { reply: string } beklenir.
    */
   incilerChatEndpoint: "",
+
+  /**
+   * Punn Digital web sohbet widget'ı = Casa di Datça Dijital Asistanı (satış + konaklayan misafir talepleri).
+   * Panel → Ayarlar → Kanallar → Web Chat → Yerleştir'deki agentId. Boş bırakılırsa widget yüklenmez.
+   * Widget yüklenince sağ alttaki WhatsApp balonu gizlenir; yüklenemezse balon kalır.
+   */
+  punnAgentId: "pd_9DoeK4MobLoCoFrgzmiposB9I3nOzkI8",
+  punnEmbedSrc: "https://chat.punndigital.com/embed.js",
 
   /**
    * Kampanyalar (toplam 5 planlı). Hayata geçen kampanyayı `active: true` yapın ya da listeye ekleyin;

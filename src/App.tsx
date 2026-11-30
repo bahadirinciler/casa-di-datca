@@ -14,8 +14,11 @@ import IncilerChatBubble from "./components/IncilerChatBubble";
 import IncilerChatPanel from "./components/IncilerChatPanel";
 import RoomDetailView from "./components/RoomDetailView";
 import { LanguageProvider } from "./i18n/LanguageContext";
+import { usePunnChat } from "./lib/punn";
 
 export default function App() {
+  // Punn Dijital Asistan widget'ı yüklenirse WhatsApp balonu gizlenir (iki balon üst üste binmesin)
+  const punnReady = usePunnChat();
   return (
     <LanguageProvider>
       <Header />
@@ -33,7 +36,7 @@ export default function App() {
       </main>
       <Footer />
       <TurizmlinkBadge />
-      <IncilerChatBubble />
+      {!punnReady && <IncilerChatBubble />}
       <RoomDetailView />
       <IncilerChatPanel />
     </LanguageProvider>
