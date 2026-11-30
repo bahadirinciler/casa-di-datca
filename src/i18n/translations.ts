@@ -66,6 +66,20 @@ const tr = {
       `Merhaba, ${from} – ${to} tarihleri arasında ${adults} yetişkin${children ? `, ${children} çocuk` : ""} için müsaitlik ve fiyat bilgisi almak istiyorum.`,
   },
 
+  book: {
+    aria: "Müsaitlik ve fiyat sorgulama",
+    title: "Müsaitlik & Fiyat",
+    sub: "Doğrudan rezervasyon, aracısız",
+    cta: "WhatsApp'tan Fiyat Al",
+    note: "Bilgileriniz WhatsApp'ta hazır mesaj olarak açılır, göndermeniz yeterli. Dijital Asistanımız 7/24 anında yanıt verir.",
+    online: "Online Rezervasyon",
+    qrTitle: "Telefonunuzla okutun",
+    qrText: "Mesajınız WhatsApp'ta hazır açılır; sadece göndermeniz yeterli.",
+    qrWeb: "WhatsApp Web'de aç",
+    qrCall: "veya arayın",
+    qrClose: "Kapat",
+  },
+
   chips: [
     { emoji: "📅", topic: "availability", label: "Oda Müsaitliği & Fiyat Sor", text: "Merhaba, konaklama için müsaitlik ve fiyat bilgisi almak istiyorum." },
     { emoji: "🌿", topic: "bays", label: "Datça Koyları & Tatil Rehberi", text: "Datça'daki en güzel koylar, rüzgâr durumu ve gezi rotaları hakkında bilgi verir misin?" },
@@ -223,7 +237,7 @@ const tr = {
     label: "06 — Seyahat Rehberi • Powered by inciler.ai",
     title1: "Kişisel Yapay Zeka Tatil Danışmanınız:",
     title2: "inciler.ai",
-    text: "inciler.ai, Casa di Datça misafirlerine ücretsiz sunulan, 30'dan fazla dilde yazılı ve sesli hizmet veren yapay zeka destekli kişisel seyahat danışmanı projesidir. Rezervasyonunuz onaylandığı andan itibaren konaklama sürenize ve ilgi alanlarınıza özel günlük Datça rotaları oluşturur; rüzgâr durumuna göre en sakin koyları, tekne turlarını ve yerel lezzet duraklarını planlayıp telefonunuza özel program olarak iletir. Numaramızı rehberinize **inciler.ai** olarak kaydettiğinizde, sadece Datça'da değil gelecekteki tüm seyahatlerinizde yanınızda olur.",
+    text: "inciler.ai, Casa di Datça misafirlerine ücretsiz sunulan, 30'dan fazla dilde yazılı ve sesli hizmet veren yapay zeka destekli kişisel seyahat danışmanı projesidir. Rezervasyonunuz onaylandığı andan itibaren konaklama sürenize ve ilgi alanlarınıza özel günlük Datça rotaları oluşturur; rüzgâr durumuna göre en sakin koyları, tekne turlarını ve yerel lezzet duraklarını planlayıp telefonunuza özel program olarak iletir. inciler.ai'nin WhatsApp numarası **0543 501 89 76**'yı rehberinize **inciler.ai** olarak kaydettiğinizde, sadece Datça'da değil gelecekteki tüm seyahatlerinizde yanınızda olur.",
     features: ["Kişiye Özel Günlük Rota & PDF Program", "Anlık Koy, Rüzgâr & Gastronomi Önerileri", "7/24 Yazılı & Sesli Çok Dilli Asistan"],
     cta: "inciler.ai ile Tatil Planını Oluştur",
     askMsg: "Merhaba inciler.ai, Datça tatilim için kişisel bir plan oluşturmak istiyorum.",
@@ -333,6 +347,20 @@ const en: Dict = {
     ask: "Check availability",
     availMsg: (from, to, adults, children) =>
       `Hello, I'd like to ask about availability and rates for ${adults} adult${adults > 1 ? "s" : ""}${children ? ` and ${children} child${children > 1 ? "ren" : ""}` : ""} from ${from} to ${to}.`,
+  },
+
+  book: {
+    aria: "Check availability and rates",
+    title: "Availability & Rates",
+    sub: "Book direct, no middlemen",
+    cta: "Get a Price on WhatsApp",
+    note: "Your details open as a ready-made WhatsApp message, just tap send. Our Digital Assistant replies instantly, 24/7.",
+    online: "Book Online",
+    qrTitle: "Scan with your phone",
+    qrText: "Your message opens ready in WhatsApp; just send it.",
+    qrWeb: "Open WhatsApp Web",
+    qrCall: "or call us",
+    qrClose: "Close",
   },
 
   chips: [
@@ -492,7 +520,7 @@ const en: Dict = {
     label: "06 — Travel Guide • Powered by inciler.ai",
     title1: "Your personal AI holiday advisor:",
     title2: "inciler.ai",
-    text: "inciler.ai is an AI-powered personal travel advisor offered free of charge to Casa di Datça guests, offering written and voice service in more than 30 languages. From the moment your booking is confirmed, it creates daily Datça routes tailored to the length of your stay and your interests; it plans the calmest bays for the day's wind, boat trips and local food stops, and sends them to your phone as a personal programme. Save our number in your contacts as **inciler.ai** and it will be with you not only in Datça but on all your future travels.",
+    text: "inciler.ai is an AI-powered personal travel advisor offered free of charge to Casa di Datça guests, offering written and voice service in more than 30 languages. From the moment your booking is confirmed, it creates daily Datça routes tailored to the length of your stay and your interests; it plans the calmest bays for the day's wind, boat trips and local food stops, and sends them to your phone as a personal programme. Save inciler.ai's WhatsApp number **+90 543 501 89 76** in your contacts as **inciler.ai** and it will be with you not only in Datça but on all your future travels.",
     features: ["Personal daily route & PDF programme", "Live bay, wind & food recommendations", "24/7 multilingual written & voice assistant"],
     cta: "Create my holiday plan with inciler.ai",
     askMsg: "Hello inciler.ai, I'd like to create a personal plan for my holiday in Datça.",
@@ -600,6 +628,20 @@ const it: Dict = {
     ask: "Verifica disponibilità",
     availMsg: (from, to, adults, children) =>
       `Buongiorno, vorrei sapere disponibilità e prezzi dal ${from} al ${to} per ${adults} ${adults > 1 ? "adulti" : "adulto"}${children ? ` e ${children} ${children > 1 ? "bambini" : "bambino"}` : ""}.`,
+  },
+
+  book: {
+    aria: "Verifica disponibilità e prezzi",
+    title: "Disponibilità e prezzi",
+    sub: "Prenota direttamente, senza intermediari",
+    cta: "Chiedi il prezzo su WhatsApp",
+    note: "I tuoi dati si aprono come messaggio pronto su WhatsApp: basta inviarlo. Il nostro Assistente Digitale risponde subito, 24/7.",
+    online: "Prenota online",
+    qrTitle: "Inquadra con il telefono",
+    qrText: "Il messaggio si apre pronto su WhatsApp: devi solo inviarlo.",
+    qrWeb: "Apri WhatsApp Web",
+    qrCall: "oppure chiamaci",
+    qrClose: "Chiudi",
   },
 
   chips: [
@@ -759,7 +801,7 @@ const it: Dict = {
     label: "06 — Guida di viaggio • Powered by inciler.ai",
     title1: "Il tuo consulente di viaggio IA personale:",
     title2: "inciler.ai",
-    text: "inciler.ai è un consulente di viaggio personale basato sull'intelligenza artificiale, offerto gratuitamente agli ospiti di Casa di Datça, con servizio scritto e vocale in oltre 30 lingue. Dal momento in cui la prenotazione è confermata, crea itinerari giornalieri a Datça su misura per la durata del soggiorno e i tuoi interessi; pianifica le baie più riparate in base al vento, le gite in barca e le soste gastronomiche locali e le invia al tuo telefono come programma personale. Salva il nostro numero in rubrica come **inciler.ai**: ti accompagnerà non solo a Datça, ma in tutti i tuoi viaggi futuri.",
+    text: "inciler.ai è un consulente di viaggio personale basato sull'intelligenza artificiale, offerto gratuitamente agli ospiti di Casa di Datça, con servizio scritto e vocale in oltre 30 lingue. Dal momento in cui la prenotazione è confermata, crea itinerari giornalieri a Datça su misura per la durata del soggiorno e i tuoi interessi; pianifica le baie più riparate in base al vento, le gite in barca e le soste gastronomiche locali e le invia al tuo telefono come programma personale. Salva in rubrica il numero WhatsApp di inciler.ai **+90 543 501 89 76** come **inciler.ai**: ti accompagnerà non solo a Datça, ma in tutti i tuoi viaggi futuri.",
     features: ["Itinerario giornaliero personale & programma PDF", "Consigli in tempo reale su baie, vento & gastronomia", "Assistente multilingue 24/7, scritto & vocale"],
     cta: "Crea il piano di vacanza con inciler.ai",
     askMsg: "Ciao inciler.ai, vorrei creare un piano personale per la mia vacanza a Datça.",
@@ -869,6 +911,20 @@ const ru: Dict = {
       `Здравствуйте! Хотел(а) бы узнать о наличии мест и ценах с ${from} по ${to}: ${adults} ${adults === 1 ? "взрослый" : "взрослых"}${
         children ? `, ${children} ${children === 1 ? "ребёнок" : children < 5 ? "ребёнка" : "детей"}` : ""
       }.`,
+  },
+
+  book: {
+    aria: "Проверить наличие и цены",
+    title: "Наличие и цены",
+    sub: "Бронирование напрямую, без посредников",
+    cta: "Узнать цену в WhatsApp",
+    note: "Ваши данные откроются в WhatsApp готовым сообщением, просто отправьте его. Наш цифровой ассистент отвечает сразу, 24/7.",
+    online: "Онлайн-бронирование",
+    qrTitle: "Отсканируйте телефоном",
+    qrText: "Сообщение откроется в WhatsApp готовым, останется только отправить.",
+    qrWeb: "Открыть WhatsApp Web",
+    qrCall: "или позвоните",
+    qrClose: "Закрыть",
   },
 
   chips: [
@@ -1028,7 +1084,7 @@ const ru: Dict = {
     label: "06 — Путеводитель • Powered by inciler.ai",
     title1: "Ваш личный ИИ-консультант по отдыху:",
     title2: "inciler.ai",
-    text: "inciler.ai — персональный консультант по путешествиям на основе искусственного интеллекта, бесплатный для гостей Casa di Datça; он общается письменно и голосом более чем на 30 языках. С момента подтверждения бронирования он составляет ежедневные маршруты по Датче с учётом длительности вашего отдыха и интересов: подбирает самые спокойные бухты по ветру, морские прогулки и местные гастрономические остановки и присылает их на ваш телефон в виде личной программы. Сохраните наш номер в контактах как **inciler.ai** — и он будет с вами не только в Датче, но и во всех будущих путешествиях.",
+    text: "inciler.ai — персональный консультант по путешествиям на основе искусственного интеллекта, бесплатный для гостей Casa di Datça; он общается письменно и голосом более чем на 30 языках. С момента подтверждения бронирования он составляет ежедневные маршруты по Датче с учётом длительности вашего отдыха и интересов: подбирает самые спокойные бухты по ветру, морские прогулки и местные гастрономические остановки и присылает их на ваш телефон в виде личной программы. Сохраните WhatsApp-номер inciler.ai **+90 543 501 89 76** в контактах как **inciler.ai** — и он будет с вами не только в Датче, но и во всех будущих путешествиях.",
     features: ["Личный маршрут на каждый день и программа в PDF", "Советы о бухтах, ветре и гастрономии в реальном времени", "Многоязычный ассистент 24/7 — текстом и голосом"],
     cta: "Составить план отдыха с inciler.ai",
     askMsg: "Здравствуйте, inciler.ai! Хотел(а) бы составить личный план отдыха в Датче.",

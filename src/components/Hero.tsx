@@ -2,7 +2,7 @@ import { useRef } from "react";
 import { siteConfig } from "../config/siteConfig";
 import { useAlignLead } from "../lib/useAlignLead";
 import { useLang } from "../i18n/LanguageContext";
-import IncilerHeroConsole from "./IncilerHeroConsole";
+import BookingBar from "./BookingBar";
 
 /**
  * Panoramik sinema şeridi ana görsel (üzerine kutu binmez); altında krem zeminde ortalı inciler.ai konsolu,
@@ -31,10 +31,10 @@ export default function Hero() {
           </picture>
         </div>
 
-        {/* inciler.ai konsolu: büyük ekranda (≥1280px) fotoğrafın ortasındaki tarla bandına oturur; daha küçük ekranda fotoğrafın altında */}
+        {/* rezervasyon çubuğu: büyük ekranda (≥1280px) fotoğrafın ortasındaki tarla bandına oturur; daha küçük ekranda fotoğrafın altında */}
         <div className="relative z-20 bg-[#F9F7F2] py-10 md:py-12 xl:absolute xl:inset-x-0 xl:top-[25%] xl:bg-transparent xl:py-0">
           <div className="container-x">
-            <IncilerHeroConsole />
+            <BookingBar />
           </div>
         </div>
       </div>

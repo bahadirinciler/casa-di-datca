@@ -3,7 +3,8 @@ import { ArrowRight, AudioLines, CalendarRange, Wind } from "lucide-react";
 import Reveal from "./Reveal";
 import BrandText from "./BrandText";
 import { useLang } from "../i18n/LanguageContext";
-import { askInciler } from "../lib/inciler";
+import { siteConfig } from "../config/siteConfig";
+import { openWhatsApp } from "../lib/whatsapp";
 
 // Süreler örnek/yaklaşıktır — otel sahibi tarafından doğrulanmalı (metinler: i18n/translations.ts).
 
@@ -66,7 +67,7 @@ export default function Location() {
         <div className="mt-10 flex justify-center sm:justify-start">
           <button
             type="button"
-            onClick={() => askInciler({ text: g.askMsg, topic: "bays", wa: g.askMsg })}
+            onClick={() => openWhatsApp(g.askMsg, siteConfig.incilerWhatsappNumber)}
             className="focus-ring inline-flex items-center gap-2 rounded-lg bg-badge-terracotta px-6 py-4 text-left text-[0.95rem] font-medium text-cream shadow-[0_8px_20px_-8px_rgba(131,57,31,0.7)] transition-[transform] duration-300 ease-spring hover:-translate-y-0.5 hover:bg-badge-terracotta-dark active:translate-y-0 active:scale-[0.97]"
           >
             {g.cta}

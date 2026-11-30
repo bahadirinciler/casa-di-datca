@@ -28,31 +28,19 @@ export const siteConfig = {
 
   /** inciler.ai — menüdeki "Seyahat Rehberi" ve footer bağlantısı */
   incilerAiUrl: "https://inciler.ai",
+  /** inciler.ai WhatsApp hattı (0543 501 89 76): Seyahat Rehberi düğmesi buraya hazır mesajla yazar. Otelin 0544 hattıyla karıştırılmaz. */
+  incilerWhatsappNumber: "905435018976",
 
   /**
-   * Rezervasyon arama motoru: bir online rezervasyon adresi girilirse "Müsaitlik Sorgula" oraya
-   * ?checkin=YYYY-MM-DD&checkout=...&adults=..&children=.. ile gider. Boşsa tarihleri WhatsApp mesajı olarak gönderir.
+   * SabeeApp online rezervasyon adresi. Doluysa hero'daki rezervasyon çubuğunda "WhatsApp'tan Fiyat Al"ın yanında
+   * ikincil "Online Rezervasyon" bağlantısı çıkar (?checkin=YYYY-MM-DD&checkout=...&adults=..&children=..).
+   * Ana kanal her zaman WhatsApp'tır (0544 hattında Punn Dijital Asistanı 7/24 yanıtlar).
    */
   bookingUrl: "",
 
   /**
-   * Site içi inciler.ai sohbeti için yanıt servisi (ör. Punn Digital web chat API).
-   * Boşsa pencere hazır yanıtlarla çalışır ve ziyaretçiyi WhatsApp'a yönlendirir.
-   * Doluysa POST { messages: [{ role, text }] } gönderilir, { reply: string } beklenir.
-   */
-  incilerChatEndpoint: "",
-
-  /**
-   * Punn Digital web sohbet widget'ı = Casa di Datça Dijital Asistanı (satış + konaklayan misafir talepleri).
-   * Panel → Ayarlar → Kanallar → Web Chat → Yerleştir'deki agentId. Boş bırakılırsa widget yüklenmez.
-   * Widget yüklenince sağ alttaki WhatsApp balonu gizlenir; yüklenemezse balon kalır.
-   */
-  punnAgentId: "pd_9DoeK4MobLoCoFrgzmiposB9I3nOzkI8",
-  punnEmbedSrc: "https://chat.punndigital.com/embed.js",
-
-  /**
    * Kampanyalar (toplam 5 planlı). Hayata geçen kampanyayı `active: true` yapın ya da listeye ekleyin;
-   * inciler.ai "2027 Özel Kampanyalar" yanıtı yalnızca aktif olanları sayar.
+   * Aktif olanlar hero'daki rezervasyon çubuğunun altında 🎁 düğmesi olarak görünür (tıklayınca WhatsApp).
    */
   campaigns: [
     {

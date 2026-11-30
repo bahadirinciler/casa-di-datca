@@ -1,7 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import Reveal from "./Reveal";
 import BrandText from "./BrandText";
-import { askInciler } from "../lib/inciler";
+import { openWhatsApp } from "../lib/whatsapp";
 
 type Props = {
   id: string;
@@ -43,7 +43,7 @@ export default function FeatureSection({ id, label, title1, title2, text, cta, a
           <p className="mt-8 text-[1.05rem] leading-[1.75] text-ink-soft">{text}</p>
           <button
             type="button"
-            onClick={() => askInciler({ text: askMsg, topic: "general", wa: askMsg })}
+            onClick={() => openWhatsApp(askMsg)}
             className="focus-ring mt-10 inline-flex items-center gap-2 rounded-lg bg-badge-terracotta px-5 py-3.5 text-left text-[0.9rem] font-medium text-cream shadow-[0_8px_20px_-8px_rgba(131,57,31,0.7)] transition-[transform] duration-300 ease-spring hover:-translate-y-0.5 hover:bg-badge-terracotta-dark active:translate-y-0 active:scale-[0.97]"
           >
             {cta}

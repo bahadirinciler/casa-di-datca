@@ -3,7 +3,7 @@ import { ArrowLeft, ArrowRight, ChevronLeft, ChevronRight, Compass } from "lucid
 import { useLang } from "../i18n/LanguageContext";
 import { rooms, type Room } from "../data/rooms";
 import { closeRoom, useRoomSlug } from "../lib/roomRoute";
-import { askInciler } from "../lib/inciler";
+import { openWhatsApp } from "../lib/whatsapp";
 
 type Tab = "photos" | "video" | "tour";
 
@@ -137,7 +137,7 @@ export default function RoomDetailView() {
 
   function ask() {
     const msg = r.askMsg(room!.name);
-    askInciler({ text: msg, topic: "availability", wa: msg });
+    openWhatsApp(msg);
   }
 
   return (

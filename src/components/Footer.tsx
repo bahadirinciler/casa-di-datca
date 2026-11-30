@@ -1,7 +1,7 @@
 import { ArrowUpRight } from "lucide-react";
 import { siteConfig } from "../config/siteConfig";
 import { useLang } from "../i18n/LanguageContext";
-import { waLink } from "../lib/inciler";
+import { waLink } from "../lib/whatsapp";
 
 const footLink =
   "focus-ring rounded-sm text-[0.95rem] leading-[1.7] text-cream/75 transition-opacity duration-200 hover:text-cream active:opacity-60";
