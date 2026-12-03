@@ -8,7 +8,7 @@ export const siteConfig = {
   address: "Datça Mah. Küme 1 Evleri No: 6, Datça / Muğla",
   phone: "0544 633 34 35",
   phoneHref: "tel:+905446333435",
-  season: "Nisan – Kasım",
+  season: "Mayıs – Kasım",
 
   /** Hero görseli: "img/hero-sinema.jpg" (DJI_0982 geniş, sinema oranı), "img/hero-drone.jpg" (DJI_0982 yakın kadraj, havuz şezlongları görünür), "img/hero-drone-genis.jpg" (geniş kadraj), "img/hero-taskonak.jpg" (IMG_6759), "img/hero-villa.jpg" veya "img/hero-vadi.jpg" */
   heroImage: "img/hero-sinema.jpg",

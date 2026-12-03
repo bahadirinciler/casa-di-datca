@@ -4,7 +4,7 @@
 > kodu, verisi, markası ya da iş modeli buraya taşınmaz (bkz. `~/.claude/CLAUDE.md` → Proje ayrımı).
 
 ## Otel
-- Datça'da **12 odalı** butik otel. Adres: Datça Mah. Küme 1 Evleri No: 6, Datça / Muğla. Sezon: Nisan – Kasım (30.11.2026 itibarıyla; kışın yalnızca ön rezervasyonlu grup/özel konaklama).
+- Datça'da **12 odalı** butik otel. Adres: Datça Mah. Küme 1 Evleri No: 6, Datça / Muğla. Sezon: Mayıs – Kasım (03.12.2026 itibarıyla; 2027 açılışı 1 Mayıs; kışın yalnızca ön rezervasyonlu grup/özel konaklama).
 - **Resmi telefon/WhatsApp: 0544 633 34 35** (`905446333435`). Sitede ve inciler.ai'de yalnızca bu numara kullanılır.
 - Rezervasyon ve kanal yönetimi: **SabeeApp**. Sitedeki ana kanal **WhatsApp**'tır (0544 hattına Punn Digital
   AI bağlı, 7/24 anında yanıt verir ve numara otelde kayıtlı kalır). Hero'daki rezervasyon çubuğu (giriş, çıkış,
@@ -58,7 +58,7 @@
   inciler.ai yayına girene kadar kaldırıldı. Terra di Datça ve Yoga Mia bölümleri sitede kalır.
 - **Yayın:** Turizmlink linki kalktığı için Casa sitesinin yayını artık Turizmlink'in açılmasını beklemez.
 - `public/img`, `public/brand`: gerçek otel fotoğrafları ve marka logoları. `temporary screenshots/` gitignore'da.
-- Git deposu; uzak (remote) tanımlı değil. Commit/push yalnızca istenince.
+- Git deposu; uzak: github.com/bahadirinciler/casa-di-datca (HERKESE AÇIK depo; GitHub Pages önizlemesi https://bahadirinciler.github.io/casa-di-datca/ , noindex). Depoya kişisel veri girmez. Commit/push yalnızca istenince.
 
 ## CDD 2027 stratejisi (03.12.2026, Gemini özeti Bahadır onayıyla süzüldü)
 - **Asistan:** adı "Casa di Datça Dijital Asistanı"; Punn'daki "Defne" kimliği iptal, Punn talimatlarında inciler.ai
@@ -66,18 +66,29 @@
 - **Konaklama:** 12 oda, saatlik/günübirlik konaklama yok. Giriş 14:00, çıkış 12:00.
 - **Segmentler:** balayı/çiftler (Portofino, jakuzili Cinque Terre), aileler/gruplar (havuz bağlantılı deluxe aile
   odaları Iseo, Maggiore, Garda, Como; Elba; Capri), giriş katı/düz ayak oda isteyenler (tam donanımlı engelli odası yok).
-- **Oda gerçekleri:** Elba 1+1, 6 kişilik ve mutfaklı. Cinque Terre'nin balkonu/terası yok; manzara camdan.
+- **Oda gerçekleri:** Elba 1+1, 6 kişilik ve mutfaklı. Deniz manzaralı oda yalnızca 2. kattaki Cinque Terre (jakuzili tek oda) ve Portofino'dur; ikisinin de balkonu/terası yok, deniz manzarası camdan.
 - **Terra di Datça:** "tarladan fırına, fırından sofraya" (Akdeniz-İtalyan). Menü, fiyat ve dışarıdan misafir kuralı
   henüz hazır değil; hazır olunca Punn'a ayrı doküman olarak yüklenir.
-- **Sezon dışı:** Kasım–Nisan için Wellness & Retreat kampları düşünülüyor (takvim/paket yok, vaat edilmez).
+- **Sezon dışı:** Kasım–Mayıs için Wellness & Retreat kampları düşünülüyor (takvim/paket yok, vaat edilmez).
 - **Datça Yağhane:** proje askıda; strateji ve metinlere alınmaz.
 - **360°:** Kuula kullanılacak; buton `kuulaEmbedUrl` dolunca kendiliğinden görünür (ek iş yok).
 - **Eskalasyon:** grup/etkinlik (5+ oda), özel fiyat, uzun konaklama pazarlığı → işletmeci (Bahadır). Şikâyet,
   iptal/iade uyuşmazlığı, konaklama içi operasyon → otel müdürü (henüz alınmadı; netleşince adı eklenir).
-- **Onay bekliyor (Gemini önerisi, Bahadır onaylamadı; asistana ve siteye yazılmaz):** 14 gün öncesine kadar
-  ücretsiz iptal / 7 gün önceden tarih değişikliği, ilk gece tutarında kapora, depozitolu evcil hayvan kabulü,
-  fiziki resepsiyon 09:00–22:00, kahvaltı 09:00–11:00, 2027 oda fiyatları ve kampanya oranları.
-- **Açık:** SabeeApp sonrası rezervasyon/PMS sistemi (Aralık 2026).
+- **Onaylanan politikalar (03.12.2026, Bahadır):**
+  - 14 gün öncesine kadar ücretsiz iptal. Daha geç iptalde ve gelinmezse (no-show) kapora iade edilmez.
+  - Tarih değişikliği en az 7 gün önceden, müsaitlik ve fiyat farkına göre yapılır.
+  - Kesin rezervasyon için ilk gece tutarında kapora alınır.
+  - Evcil hayvan (kedi/köpek) kabul edilir; girişte depozito alınır, tutar henüz yazılmadı.
+  - Fiziki resepsiyon 09:00–22:00, dijital asistan 7/24 (ileride gece görevlisi düşünülüyor). Kahvaltı 09:00–11:00, serpme.
+  - Yoga Mia grup/kamp konaklamaları için hazır.
+  - 7 gece ve üzeri konaklamaya özel teklif verilir; oran sabit değildir, teklif Bahadır'dan.
+  - Anlaşmalı transfer firması yok; isteyen misafire fiyat alınıp bildirilir.
+  - Ekip Türkçe ve İngilizce konuşur; Rusça talepler için ekipten destek sağlanabilir ("Rusça konuşan ekip" denmez).
+- **Asistan şimdilik cevaplamaz:** Terra di Datça akşam yemeği / restoran hizmeti (hazır olunca aktif edilir).
+- **Onay bekliyor:** 2027 oda fiyatları, kampanya oranları, evcil hayvan depozito tutarı.
+- **PMS / kanal yöneticisi:** Exely (03.12.2026 kararı; sözleşme ve API 04.12.2026 bekleniyor). SabeeApp bırakılıyor.
+- **Asistan → insan aktarımı:** Punn'da canlı aktarma yok. Kişisel numara misafire verilmez; nasıl haber verileceği
+  (otel hattına WhatsApp bildirimi vb.) Punn ekibiyle netleştiriliyor.
 - Kişisel WhatsApp taslak akışı bu projenin konusu değildir, buraya yazılmaz.
 
 ## Bilinen tutarsızlıklar (karar bekliyor)
