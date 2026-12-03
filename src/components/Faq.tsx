@@ -1,6 +1,5 @@
 import { Plus } from "lucide-react";
 import Reveal from "./Reveal";
-import { siteConfig } from "../config/siteConfig";
 import { useLang } from "../i18n/LanguageContext";
 
 /** Metinler taslaktır; doğru bilgilerle güncellenecek (i18n/translations.ts). */
@@ -9,8 +8,7 @@ import { useLang } from "../i18n/LanguageContext";
 export default function Faq() {
   const { t } = useLang();
   const f = t.faq;
-  // "__ugc__" yer tutucusu: turizmlink.com bağlantılı cevap
-  const faqs = f.items(t.season).map((it) => (it.q === "__ugc__" ? { q: f.ugcQ, a: "" } : it));
+  const faqs = f.items(t.season);
   return (
     <section id="sss" className="scroll-mt-20 bg-cream-sand py-28 sm:py-40">
       <div className="container-x grid gap-14 lg:grid-cols-12 lg:gap-10">
@@ -32,17 +30,7 @@ export default function Faq() {
                   <Plus className="h-5 w-5 shrink-0 text-olive transition-transform duration-300 ease-soft group-open:rotate-45" strokeWidth={1.5} aria-hidden />
                 </summary>
                 <p className="max-w-2xl pb-8 text-[1rem] leading-[1.7] text-ink-soft">
-                  {item.q === f.ugcQ ? (
-                    <>
-                      {f.ugcBefore}
-                      <a href={siteConfig.turizmlinkUrl} target="_blank" rel="noopener noreferrer" className="focus-ring text-olive underline underline-offset-4 hover:text-olive-hover active:opacity-60">
-                        turizmlink.com
-                      </a>
-                      {f.ugcAfter}
-                    </>
-                  ) : (
-                    item.a
-                  )}
+                  {item.a}
                 </p>
               </details>
             </li>

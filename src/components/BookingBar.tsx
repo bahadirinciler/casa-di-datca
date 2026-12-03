@@ -39,7 +39,7 @@ function Field({ id, icon, label, children }: { id: string; icon: ReactNode; lab
  * siteConfig.bookingUrl (SabeeApp) doluysa yanında ikincil "Online Rezervasyon" bağlantısı çıkar.
  */
 export default function BookingBar() {
-  const { t, lang, locale } = useLang();
+  const { t, locale } = useLang();
   const c = t.console;
   const b = t.book;
   const today = iso(new Date());
@@ -47,18 +47,23 @@ export default function BookingBar() {
   const [checkout, setCheckout] = useState(addDays(today, 1));
   const [adults, setAdults] = useState(2);
   const [children, setChildren] = useState(0);
+  // her çocuk için yaş ("" = seçilmedi); 7 yaş ve üzeri ücretli olduğundan fiyat için yaş şart
+  const [ages, setAges] = useState<(number | "")[]>([]);
+
+  function changeChildren(n: number) {
+    setChildren(n);
+    setAges((prev) => Array.from({ length: n }, (_, i) => prev[i] ?? ""));
+  }
 
   function submit(e: FormEvent) {
     e.preventDefault();
-    openWhatsApp(c.availMsg(fmtDate(checkin, locale), fmtDate(checkout, locale), adults, children));
+    openWhatsApp(c.availMsg(fmtDate(checkin, locale), fmtDate(checkout, locale), adults, ages as number[]));
   }
 
   const bookingUrl: string = siteConfig.bookingUrl;
   const onlineHref = bookingUrl
     ? `${bookingUrl}${bookingUrl.includes("?") ? "&" : "?"}checkin=${checkin}&checkout=${checkout}&adults=${adults}&children=${children}`
     : "";
-  const offers = siteConfig.campaigns.filter((x) => x.active);
-  const offersMsg = t.chips.find((x) => x.topic === "offers")!.text;
 
   return (
     <div id="rezervasyon" className="relative mx-auto max-w-[1040px] scroll-mt-28">
@@ -107,7 +112,7 @@ export default function BookingBar() {
             </select>
           </Field>
           <Field id="bk-ch" icon={<Baby className="h-3.5 w-3.5" strokeWidth={1.75} />} label={c.children}>
-            <select id="bk-ch" value={children} onChange={(e) => setChildren(+e.target.value)} className={`${field} xl:pl-2.5 xl:pr-1 xl:text-[0.84rem]`}>
+            <select id="bk-ch" value={children} onChange={(e) => changeChildren(+e.target.value)} className={`${field} xl:pl-2.5 xl:pr-1 xl:text-[0.84rem]`}>
               <option value={0}>{c.noChild}</option>
               {[1, 2, 3, 4].map((n) => (
                 <option key={n} value={n}>
@@ -116,6 +121,35 @@ export default function BookingBar() {
               ))}
             </select>
           </Field>
+          {children > 0 && (
+            <div className="col-span-2 border-t border-olive-forest/15 pt-3 md:col-span-4 xl:order-last xl:col-span-full xl:border-white/30">
+              <div className="grid grid-cols-2 items-end gap-x-2 gap-y-3 sm:gap-x-3 md:grid-cols-4">
+                {ages.map((a, i) => (
+                  <Field key={i} id={`bk-age${i}`} icon={<Baby className="h-3.5 w-3.5" strokeWidth={1.75} />} label={c.childAge(i + 1)}>
+                    <select
+                      id={`bk-age${i}`}
+                      required
+                      value={a}
+                      onChange={(e) => setAges((prev) => prev.map((x, j) => (j === i ? +e.target.value : x)))}
+                      className={`${field} xl:pl-2.5 xl:pr-1 xl:text-[0.84rem] ${a === "" ? "text-ink-mute" : ""}`}
+                    >
+                      <option value="" disabled>
+                        {c.agePick}
+                      </option>
+                      {Array.from({ length: 18 }, (_, n) => (
+                        <option key={n} value={n}>
+                          {c.ageN(n)}
+                        </option>
+                      ))}
+                    </select>
+                  </Field>
+                ))}
+              </div>
+              <p className="mt-2 text-[0.75rem] leading-snug text-ink-soft xl:text-white/90 xl:[text-shadow:0_1px_2px_rgba(30,35,20,0.4)]">
+                {c.ageHint}
+              </p>
+            </div>
+          )}
           <button
             type="submit"
             className="focus-ring col-span-2 inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-[#1F8A4C] px-5 text-[0.95rem] font-semibold text-white shadow-[0_8px_20px_-8px_rgba(20,90,50,0.7)] transition-[transform] duration-300 ease-spring hover:-translate-y-0.5 hover:bg-[#19733F] active:translate-y-0 active:scale-[0.97] md:col-span-4 xl:col-span-1 xl:h-11"
@@ -136,22 +170,6 @@ export default function BookingBar() {
             </>
           )}
         </p>
-
-        {offers.length > 0 && (
-          <div className="mt-3 flex flex-wrap justify-center gap-2">
-            {offers.map((o) => (
-              <button
-                key={o.title.tr}
-                type="button"
-                onClick={() => openWhatsApp(offersMsg)}
-                className="focus-ring inline-flex min-h-9 items-center gap-1.5 rounded-full border border-olive-forest/25 bg-white px-3.5 py-1.5 text-[0.78rem] font-medium text-ink transition-[transform] duration-200 ease-spring hover:-translate-y-0.5 hover:border-olive-forest/50 active:translate-y-0 active:scale-95 xl:border-white/70 xl:bg-white/80"
-              >
-                <span aria-hidden>🎁</span>
-                {o.title[lang]}
-              </button>
-            ))}
-          </div>
-        )}
 
         <LegalNote
           className="px-2 pt-2.5 text-center text-ink-mute xl:text-white/85 xl:[text-shadow:0_1px_2px_rgba(30,35,20,0.35)]"

@@ -1,4 +1,3 @@
-import type { Lang } from "../i18n/translations";
 /**
  * Casa di Datça — merkezi site ayarları.
  * Turizmlink yönlendirmesi ve sol alttaki iş birliği kartı buradan yönetilir.
@@ -18,7 +17,7 @@ export const siteConfig = {
   turizmlinkUrl: "https://www.turizmlink.com",
 
   /** Sol alttaki "İçerik Üreticisi & İş Ortağı mısınız?" kartı: true = açık, false = tamamen kapalı */
-  showTurizmlinkPromo: true,
+  showTurizmlinkPromo: false,
 
   /** Kartın sayfa açıldıktan kaç ms sonra görüneceği */
   turizmlinkPromoDelayMs: 4000,
@@ -37,28 +36,6 @@ export const siteConfig = {
    * Ana kanal her zaman WhatsApp'tır (0544 hattında Punn Dijital Asistanı 7/24 yanıtlar).
    */
   bookingUrl: "",
-
-  /**
-   * Kampanyalar (toplam 5 planlı). Hayata geçen kampanyayı `active: true` yapın ya da listeye ekleyin;
-   * Aktif olanlar hero'daki rezervasyon çubuğunun altında 🎁 düğmesi olarak görünür (tıklayınca WhatsApp).
-   */
-  campaigns: [
-    {
-      active: true,
-      title: {
-        tr: "Eski misafirlerimize erken rezervasyon indirimi",
-        en: "Early-booking discount for returning guests",
-        it: "Sconto prenota prima per gli ospiti che tornano",
-        ru: "Скидка за раннее бронирование для постоянных гостей",
-      },
-      detail: {
-        tr: "Seçili eski misafirlerimize erken rezervasyonda özel indirim.",
-        en: "A special early-booking discount for selected past guests.",
-        it: "Uno sconto speciale sulla prenotazione anticipata per alcuni nostri ospiti abituali.",
-        ru: "Специальная скидка при раннем бронировании для избранных гостей, уже бывавших у нас.",
-      },
-    },
-  ] as { active: boolean; title: Record<Lang, string>; detail: Record<Lang, string> }[],
 
   /** 360° oda turu bağlantısı. Yüklenince buraya yazın; boşken "çok yakında" denir. */
   room360Url: "",

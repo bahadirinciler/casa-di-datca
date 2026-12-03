@@ -1,4 +1,3 @@
-import { ArrowUpRight } from "lucide-react";
 import { siteConfig } from "../config/siteConfig";
 import { useLang } from "../i18n/LanguageContext";
 import { waLink } from "../lib/whatsapp";
@@ -35,24 +34,6 @@ export default function Footer() {
               <li>
                 <a href={waLink(t.wa.default)} target="_blank" rel="noopener noreferrer" className={footLink}>
                   WhatsApp
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          <div className="lg:col-span-5">
-            <h2 className="label mb-5 text-cream/50">{t.footer.ecosystem}</h2>
-            <ul className="space-y-2">
-              <li>
-                <a href={siteConfig.incilerAiUrl} target="_blank" rel="noopener noreferrer" className={footLink}>
-                  {t.footer.inciler}
-                  <ArrowUpRight className="ml-1 inline-block h-3 w-3 align-[-1px]" aria-hidden />
-                </a>
-              </li>
-              <li>
-                <a href={siteConfig.turizmlinkUrl} target="_blank" rel="noopener noreferrer" className={footLink}>
-                  {t.footer.turizmlink}
-                  <ArrowUpRight className="ml-1 inline-block h-3 w-3 align-[-1px]" aria-hidden />
                 </a>
               </li>
             </ul>

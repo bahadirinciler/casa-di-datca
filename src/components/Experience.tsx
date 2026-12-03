@@ -1,7 +1,6 @@
 import { useLayoutEffect, useRef, useState } from "react";
 import Reveal from "./Reveal";
 import { useLang } from "../i18n/LanguageContext";
-import { TurizmlinkNavButton } from "./Header";
 
 type T = ReturnType<typeof useLang>["t"];
 
@@ -79,12 +78,6 @@ export default function Experience() {
               </div>
             );
           })}
-        </div>
-
-        {/* Deneyim bölümünün altında: misafirleri yormayan ince turizmlink bağlantısı */}
-        <div className="mt-24 flex flex-wrap items-center gap-x-6 gap-y-4 border-t border-cream-line pt-8">
-          <p className="text-[0.95rem] text-ink-soft">{x.share}</p>
-          <TurizmlinkNavButton />
         </div>
       </div>
     </section>

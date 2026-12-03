@@ -11,6 +11,13 @@ export const LOCALES: Record<Lang, string> = { tr: "tr-TR", en: "en-GB", it: "it
 
 export type ChipTopic = "availability" | "bays" | "house" | "offers" | "ugc";
 
+/** Çocuk yaşı etiketleri (yaş seçimi ve WhatsApp mesajı). 0 = 1 yaşından küçük. */
+const trAge = (n: number) => (n === 0 ? "1 yaşından küçük" : `${n} yaş`);
+const enAge = (n: number) => (n === 0 ? "under 1" : `${n} yr${n > 1 ? "s" : ""}`);
+const itAge = (n: number) => (n === 0 ? "meno di 1 anno" : `${n} ${n === 1 ? "anno" : "anni"}`);
+const ruYears = (n: number) => (n % 10 === 1 && n % 100 !== 11 ? "год" : [2, 3, 4].includes(n % 10) && ![12, 13, 14].includes(n % 100) ? "года" : "лет");
+const ruAge = (n: number) => (n === 0 ? "до 1 года" : `${n} ${ruYears(n)}`);
+
 const tr = {
   langName: "Türkçe",
   season: "Nisan – Kasım",
@@ -23,7 +30,6 @@ const tr = {
     yogga: "Yoga Mia",
     terraSub: "Ristorante Italiano",
     yoggaSub: "Sağlıklı Yaşam Merkezi",
-    campaigns: "Kampanyalar",
     guide: "Seyahat Rehberi",
     faq: "SSS",
     home: "Casa di Datça — ana sayfa",
@@ -62,8 +68,14 @@ const tr = {
     childN: (n: number) => `${n} Çocuk`,
     noChild: "Çocuk Yok",
     ask: "Müsaitliği Sor",
-    availMsg: (from: string, to: string, adults: number, children: number) =>
-      `Merhaba, ${from} – ${to} tarihleri arasında ${adults} yetişkin${children ? `, ${children} çocuk` : ""} için müsaitlik ve fiyat bilgisi almak istiyorum.`,
+    childAge: (i: number) => `${i}. Çocuğun Yaşı`,
+    agePick: "Yaş seçin",
+    ageN: trAge,
+    ageHint: "0–6 yaş ücretsiz (en fazla 2 çocuk), 7 yaş ve üzeri ücretlidir.",
+    availMsg: (from: string, to: string, adults: number, ages: number[]) =>
+      `Merhaba, ${from} – ${to} tarihleri arasında ${adults} yetişkin${
+        ages.length ? `, ${ages.length} çocuk (yaşları: ${ages.map(trAge).join(", ")})` : ""
+      } için müsaitlik ve fiyat bilgisi almak istiyorum.`,
   },
 
   book: {
@@ -265,7 +277,6 @@ const tr = {
     items: (season: string) => [
       { q: "Casa di Datça Dijital Asistanı ve inciler.ai nasıl yardımcı olur?", a: "Casa di Datça Dijital Asistanı; 7/24 oda müsaitliği, anlık fiyatlar, taksitli veya avantajlı ödeme seçenekleri ve rezervasyon işlemlerinizde size anında yardımcı olur. Konaklamanız boyunca Datça'nın gizli koyları, restoranları ve size özel günlük gezi rotaları için ise ücretsiz kişisel seyahat asistanımız inciler.ai yanınızdadır." },
       { q: "2027 Erken Rezervasyon, VIP ve Off-Sezon (1+1) kampanyalarınızdan nasıl yararlanabilirim?", a: "Dönemsel kampanyalarımız birleştirilemez; tarihlerinizi Casa di Datça Dijital Asistanı'na yazdığınızda size uygun en avantajlı tek kampanya ile kredi kartına tek çekim, 3-6-9 taksit veya nakit / havale seçenekleri otomatik olarak tanımlanır." },
-      { q: "__ugc__", a: "" },
       { q: "Odaları rezervasyon öncesinde detaylı inceleyebilir miyim?", a: "Evet, 12 odamızın tamamının fotoğraflarını ve özelliklerini Odalar bölümünden inceleyebilir; ihtiyaçlarınıza en uygun odayı seçmek için 7/24 aktif Casa di Datça Dijital Asistanımızdan destek alabilirsiniz." },
       { q: "Terra di Datça restoranı ve Yoga Mia salonu dışarıdan misafirlere açık mı?", a: "Terra di Datça akşam yemekleri için rezervasyonla dışarıdan misafir kabul etmektedir; Yoga Mia ise otel misafirlerimize ve özel inziva gruplarına ayrılmıştır." },
       { q: "Giriş–çıkış saatleri, otopark ve Wi-Fi imkânları nelerdir?", a: "Giriş 14:00, çıkış 12:00'dir. Tesisimizde ücretsiz özel otopark ve yüksek hızlı fiber Wi-Fi mevcuttur." },
@@ -306,7 +317,6 @@ const en: Dict = {
     yogga: "Yoga Mia",
     terraSub: "Ristorante Italiano",
     yoggaSub: "Wellness Centre",
-    campaigns: "Offers",
     guide: "Travel Guide",
     faq: "FAQ",
     home: "Casa di Datça — home",
@@ -345,8 +355,14 @@ const en: Dict = {
     childN: (n) => `${n} Child${n > 1 ? "ren" : ""}`,
     noChild: "No children",
     ask: "Check availability",
-    availMsg: (from, to, adults, children) =>
-      `Hello, I'd like to ask about availability and rates for ${adults} adult${adults > 1 ? "s" : ""}${children ? ` and ${children} child${children > 1 ? "ren" : ""}` : ""} from ${from} to ${to}.`,
+    childAge: (i) => `Child ${i} age`,
+    agePick: "Select age",
+    ageN: enAge,
+    ageHint: "Ages 0–6 stay free (up to 2 children); ages 7 and over are charged.",
+    availMsg: (from, to, adults, ages) =>
+      `Hello, I'd like to ask about availability and rates for ${adults} adult${adults > 1 ? "s" : ""}${
+        ages.length ? ` and ${ages.length} child${ages.length > 1 ? "ren" : ""} (ages: ${ages.map(enAge).join(", ")})` : ""
+      } from ${from} to ${to}.`,
   },
 
   book: {
@@ -548,7 +564,6 @@ const en: Dict = {
     items: (season) => [
       { q: "How do the Casa di Datça Digital Assistant and inciler.ai help me?", a: "The Casa di Datça Digital Assistant helps you instantly, 24/7, with room availability, live rates, instalment or advantageous payment options and your booking. During your stay, our free personal travel assistant inciler.ai is by your side for Datça's hidden bays, restaurants and daily trip routes tailored to you." },
       { q: "How can I benefit from your 2027 Early Booking, VIP and Off-Season (1+1) offers?", a: "Our seasonal offers cannot be combined; when you send your dates to the Casa di Datça Digital Assistant, the single most advantageous offer for you is applied automatically, along with single card payment, 3-6-9 instalments or cash / bank-transfer options." },
-      { q: "__ugc__", a: "" },
       { q: "Can I take a detailed look at the rooms before booking?", a: "Yes, in the Rooms section you can browse the photos and features of all 12 of our rooms, and our Casa di Datça Digital Assistant, available 24/7, can help you choose the one that best suits your needs." },
       { q: "Are Terra di Datça and the Yoga Mia studio open to non-residents?", a: "Terra di Datça welcomes outside guests for dinner by reservation; Yoga Mia is reserved for our hotel guests and private retreat groups." },
       { q: "What are the check-in and check-out times, and is there parking and Wi-Fi?", a: "Check-in is at 14:00 and check-out at 12:00. We offer free private parking and high-speed fibre Wi-Fi." },
@@ -587,7 +602,6 @@ const it: Dict = {
     yogga: "Yoga Mia",
     terraSub: "Ristorante Italiano",
     yoggaSub: "Centro Benessere",
-    campaigns: "Offerte",
     guide: "Guida di viaggio",
     faq: "FAQ",
     home: "Casa di Datça — home",
@@ -626,8 +640,14 @@ const it: Dict = {
     childN: (n) => `${n} ${n > 1 ? "Bambini" : "Bambino"}`,
     noChild: "Nessun bambino",
     ask: "Verifica disponibilità",
-    availMsg: (from, to, adults, children) =>
-      `Buongiorno, vorrei sapere disponibilità e prezzi dal ${from} al ${to} per ${adults} ${adults > 1 ? "adulti" : "adulto"}${children ? ` e ${children} ${children > 1 ? "bambini" : "bambino"}` : ""}.`,
+    childAge: (i) => `Età bambino ${i}`,
+    agePick: "Seleziona l'età",
+    ageN: itAge,
+    ageHint: "Da 0 a 6 anni gratis (massimo 2 bambini); dai 7 anni in su a pagamento.",
+    availMsg: (from, to, adults, ages) =>
+      `Buongiorno, vorrei sapere disponibilità e prezzi dal ${from} al ${to} per ${adults} ${adults > 1 ? "adulti" : "adulto"}${
+        ages.length ? ` e ${ages.length} ${ages.length > 1 ? "bambini" : "bambino"} (età: ${ages.map(itAge).join(", ")})` : ""
+      }.`,
   },
 
   book: {
@@ -829,7 +849,6 @@ const it: Dict = {
     items: (season) => [
       { q: "In che modo l'Assistente Digitale di Casa di Datça e inciler.ai possono aiutarmi?", a: "L'Assistente Digitale di Casa di Datça ti aiuta subito, 24/7, con la disponibilità delle camere, i prezzi in tempo reale, le opzioni di pagamento rateale o vantaggiose e la tua prenotazione. Durante il soggiorno, per le baie nascoste di Datça, i ristoranti e itinerari giornalieri su misura per te, al tuo fianco c'è inciler.ai, il nostro assistente di viaggio personale gratuito." },
       { q: "Come posso usufruire delle offerte 2027 Prenota Prima, VIP e Bassa Stagione (1+1)?", a: "Le offerte stagionali non sono cumulabili: quando scrivi le tue date all'Assistente Digitale di Casa di Datça, ti viene applicata automaticamente l'unica offerta più vantaggiosa per te, con pagamento con carta in un'unica soluzione, in 3-6-9 rate oppure in contanti / con bonifico." },
-      { q: "__ugc__", a: "" },
       { q: "Posso vedere le camere nel dettaglio prima di prenotare?", a: "Sì, nella sezione Camere puoi consultare le foto e le caratteristiche di tutte le nostre 12 camere; per scegliere quella più adatta alle tue esigenze puoi chiedere aiuto al nostro Assistente Digitale di Casa di Datça, attivo 24/7." },
       { q: "Il ristorante Terra di Datça e la sala Yoga Mia sono aperti agli ospiti esterni?", a: "Terra di Datça accoglie ospiti esterni per la cena su prenotazione; Yoga Mia è riservata agli ospiti dell'hotel e ai gruppi in ritiro privato." },
       { q: "Quali sono gli orari di check-in e check-out? C'è parcheggio e Wi-Fi?", a: "Il check-in è alle 14:00 e il check-out alle 12:00. Disponiamo di parcheggio privato gratuito e Wi-Fi in fibra ad alta velocità." },
@@ -868,7 +887,6 @@ const ru: Dict = {
     yogga: "Yoga Mia",
     terraSub: "Ristorante Italiano",
     yoggaSub: "Велнес-центр",
-    campaigns: "Акции",
     guide: "Путеводитель",
     faq: "Вопросы",
     home: "Casa di Datça — главная",
@@ -907,9 +925,15 @@ const ru: Dict = {
     childN: (n) => `${n} ${n === 1 ? "ребёнок" : n < 5 ? "ребёнка" : "детей"}`,
     noChild: "Без детей",
     ask: "Узнать о наличии мест",
-    availMsg: (from, to, adults, children) =>
+    childAge: (i) => `Возраст ребёнка ${i}`,
+    agePick: "Выберите возраст",
+    ageN: ruAge,
+    ageHint: "Дети 0–6 лет — бесплатно (не более 2 детей), с 7 лет — платно.",
+    availMsg: (from, to, adults, ages) =>
       `Здравствуйте! Хотел(а) бы узнать о наличии мест и ценах с ${from} по ${to}: ${adults} ${adults === 1 ? "взрослый" : "взрослых"}${
-        children ? `, ${children} ${children === 1 ? "ребёнок" : children < 5 ? "ребёнка" : "детей"}` : ""
+        ages.length
+          ? `, ${ages.length} ${ages.length === 1 ? "ребёнок" : ages.length < 5 ? "ребёнка" : "детей"} (возраст: ${ages.map(ruAge).join(", ")})`
+          : ""
       }.`,
   },
 
@@ -1112,7 +1136,6 @@ const ru: Dict = {
     items: (season) => [
       { q: "Как мне помогут цифровой ассистент Casa di Datça и inciler.ai?", a: "Цифровой ассистент Casa di Datça 24/7 мгновенно поможет с наличием номеров, актуальными ценами, оплатой в рассрочку или на выгодных условиях и бронированием. А во время отдыха рядом с вами наш бесплатный персональный тревел-ассистент inciler.ai: он подскажет скрытые бухты Датчи, рестораны и составит ежедневные маршруты специально для вас." },
       { q: "Как воспользоваться акциями 2027: раннее бронирование, VIP и межсезонье (1+1)?", a: "Сезонные акции не суммируются: когда вы напишете свои даты цифровому ассистенту Casa di Datça, к бронированию автоматически применяется одна самая выгодная для вас акция, а также оплата картой одним платежом, в рассрочку на 3-6-9 платежей или наличными / банковским переводом." },
-      { q: "__ugc__", a: "" },
       { q: "Можно ли подробно рассмотреть номера до бронирования?", a: "Да, в разделе «Номера» можно посмотреть фотографии и особенности всех 12 наших номеров, а выбрать самый подходящий вам поможет цифровой ассистент Casa di Datça, работающий 24/7." },
       { q: "Открыты ли ресторан Terra di Datça и зал Yoga Mia для гостей со стороны?", a: "Terra di Datça принимает гостей со стороны на ужин по предварительному бронированию; Yoga Mia предназначен для гостей отеля и закрытых ретрит-групп." },
       { q: "Во сколько заезд и выезд? Есть ли парковка и Wi-Fi?", a: "Заезд — с 14:00, выезд — до 12:00. Есть бесплатная частная парковка и высокоскоростной оптоволоконный Wi-Fi." },

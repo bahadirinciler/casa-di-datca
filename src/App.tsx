@@ -9,7 +9,6 @@ import { TerraDiDatca, YoggaMia } from "./components/Features";
 import FamilyLogos from "./components/FamilyLogos";
 import Faq from "./components/Faq";
 import Footer from "./components/Footer";
-import TurizmlinkBadge from "./components/TurizmlinkBadge";
 import WhatsAppButton from "./components/WhatsAppButton";
 import WhatsAppHandoff from "./components/WhatsAppHandoff";
 import RoomDetailView from "./components/RoomDetailView";
@@ -32,7 +31,6 @@ export default function App() {
         <FamilyLogos />
       </main>
       <Footer />
-      <TurizmlinkBadge />
       <WhatsAppButton />
       <RoomDetailView />
       <WhatsAppHandoff />
