@@ -88,7 +88,7 @@
   - Kesin rezervasyon için ilk gece tutarında kapora alınır.
   - Evcil hayvan (kedi/köpek) kabul edilir; kilo sınırı yok; saldırgan/dövüş ırkları (Pit Bull, American Terrier vb.; liste netleşecek) kabul edilmez. Havuz alanına tasmayla girebilir. Girişte 2.500 TL nakit depozito,
     çıkışta hasar yoksa iade (04.12.2026). Ortak alanda serbest bırakılmaz, tasmayla gezdirilir, bahçedeki tuvaleti sahibi toplar.
-  - Fiziki resepsiyon 09:00–22:00, dijital asistan 7/24; 22:00 sonrası otelde nöbetçi rezervasyon sorumlusu bulunur (04.12.2026). Kahvaltı 09:00–11:00, serpme.
+  - Otelde 24 saat görevli var: gündüz resepsiyonu 07:30'da başlar, gece görevlisi 17:30–07:30 otelde (05.12.2026); dijital asistan 7/24. Varışta ödeme yok; ödeme yapılana kadar oda satışta kalır. Kahvaltı 09:00–11:00, serpme.
   - Yoga Mia grup/kamp konaklamaları için hazır.
   - Uzun konaklamada (04.12.2026: 5 gece ve üzeri) asistan fiyat aşamasında Bahadır'a yönlendirir; özel teklif Bahadır'dan, oran sabit değildir.
   - Anlaşmalı transfer firması yok; isteyen misafire fiyat alınıp bildirilir.
@@ -103,7 +103,8 @@
   - Taksit/ödeme linki: PayNKolay (ayrıca çalışılacak). 05.12.2026: vade farkıyla 12 taksite kadar çıkıyor (PayNKolay çalışmasında teyit; o zamana kadar asistan 3-6-9 der). Satış süreci taslağı: `punn/satis-sureci-senaryo.md` (git dışı).
   - Punn kaynak planı: Excel eğitim seti + Konaklama Rehberi + oda fotoğrafları (oda adlı klasörler) + Kampanyalar
     (yalnızca kampanya varken; bitince silinir) + rol oyunundan çıkacak satış/itiraz dosyası. Rezervasyon sonrası
-    misafire inciler.ai tanıtılır; çıkış sonrası Google yorum linki gönderilir: https://g.page/r/CcQ_P7VK1VHZEBM/review (olumsuz deneyimde gönderilmez).
+    Punn misafire 2 kez yazar (varışa 1 hafta kala hatırlatma + giriş günü varış bilgisi) ve inciler.ai linkini verir; misafir
+    inciler.ai'yi kendisi başlatır, Casa misafir verisini inciler.ai'ye aktarmaz (05.12.2026; ayrıntı inciler.ai/notlar); çıkış sonrası Google yorum linki gönderilir: https://g.page/r/CcQ_P7VK1VHZEBM/review (olumsuz deneyimde gönderilmez).
   - Minimum gece şartı şu an yok (Exely'de tanımlanırsa oradan gelir). Bahçede çocuk oyun parkı var. Wi-Fi tek ortak
     şifre; şifre yalnızca Punn dosyasında (repo herkese açık, buraya yazılmaz).
 - **Asistan şimdilik cevaplamaz:** Terra di Datça akşam yemeği / restoran hizmeti (hazır olunca aktif edilir).
