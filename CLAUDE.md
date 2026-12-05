@@ -63,11 +63,19 @@
 ## CDD 2027 stratejisi (03.12.2026, Gemini özeti Bahadır onayıyla süzüldü)
 - **Asistan:** adı "Casa di Datça Dijital Asistanı"; Punn'daki "Defne" kimliği iptal, Punn talimatlarında inciler.ai
   geçmez. Asistan menü/fiyat uydurmaz, sistemde olmayan indirim ve kesin erken giriş/geç çıkış sözü vermez.
+  Punn → Ayarlar → AI Kişiliği (03.12.2026'da Punn açtı): insan kimliği yok (yaş/deneyim/memleket boş, cinsiyet
+  belirtilmez), kısa tanım "yapay zekâ destekli dijital asistan"; sorulunca gerçek kişi olmadığını söyler.
+  Bilgi kaynağı Punn'da tek dosya: `punn/Casa_Di_Datca_Egitim_Seti_Revize_v7.xlsx` (git dışı).
 - **Konaklama:** 12 oda, saatlik/günübirlik konaklama yok. Giriş 14:00, çıkış 12:00.
 - **Segmentler:** balayı/çiftler (Portofino, jakuzili Cinque Terre), aileler/gruplar (havuz bağlantılı deluxe aile
   odaları Iseo, Maggiore, Garda, Como; Elba; Capri), giriş katı/düz ayak oda isteyenler (tam donanımlı engelli odası yok).
-- **Oda gerçekleri:** Elba 1+1, 6 kişilik ve mutfaklı. Deniz manzaralı oda yalnızca 2. kattaki Cinque Terre (jakuzili tek oda) ve Portofino'dur; ikisinin de balkonu/terası yok, deniz manzarası camdan.
-- **Terra di Datça:** "tarladan fırına, fırından sofraya" (Akdeniz-İtalyan). Menü, fiyat ve dışarıdan misafir kuralı
+- **Oda gerçekleri:** Elba 1+1, 6 kişilik ve mutfaklı. Deniz manzaralı oda yalnızca 2. kattaki Cinque Terre (jakuzili tek oda; banyosunda duşakabin yok, jakuzili küvet var) ve Portofino'dur; ikisinin de balkonu/terası yok, deniz manzarası camdan. Cinque Terre dışındaki tüm odalarda duşakabin var.
+- **Oda fiyat grupları (05.12.2026, Bahadır; ucuzdan pahalıya):** 1. Standart: Orvieto (2), Lerici (2), Arezzo (3).
+  2. Deluxe: Portofino (2), Lucca (4). 3. Havuz aile odaları: Iseo, Maggiore, Como, Garda (4'er) + balayı odası Cinque Terre (2).
+  4. Aile suit / ev: Elba (6), Capri (6). Yatak notu (05.12.2026): Iseo, Maggiore ve Lucca: 1 çift kişilik + açılır çekyat (2 kişi);
+  Como ve Garda (55 m²): 1 çift + 2 tek; Elba ve Capri: 5.-6. kişi açılır çekyatta. Oda bilgileri sitede `rooms.ts`'de (m², yatak, manzara, veranda). Kıtlık gerçektir: asistan "bu oda tipimizden yalnızca
+  bu odamız kaldı" diyebilir (müsaitlik doğruysa).
+- **Terra di Datça:** "tarladan fırına, fırından sofraya" (Akdeniz-İtalyan). Açılış planı: 1 Mayıs 2027 (05.12.2026). Menü, fiyat ve dışarıdan misafir kuralı
   henüz hazır değil; hazır olunca Punn'a ayrı doküman olarak yüklenir.
 - **Sezon dışı:** Kasım–Mayıs için Wellness & Retreat kampları düşünülüyor (takvim/paket yok, vaat edilmez).
 - **Datça Yağhane:** proje askıda; strateji ve metinlere alınmaz.
@@ -78,14 +86,29 @@
   - 14 gün öncesine kadar ücretsiz iptal. Daha geç iptalde ve gelinmezse (no-show) kapora iade edilmez.
   - Tarih değişikliği en az 7 gün önceden, müsaitlik ve fiyat farkına göre yapılır.
   - Kesin rezervasyon için ilk gece tutarında kapora alınır.
-  - Evcil hayvan (kedi/köpek) kabul edilir; girişte depozito alınır, tutar henüz yazılmadı.
-  - Fiziki resepsiyon 09:00–22:00, dijital asistan 7/24 (ileride gece görevlisi düşünülüyor). Kahvaltı 09:00–11:00, serpme.
+  - Evcil hayvan (kedi/köpek) kabul edilir; kilo sınırı yok; saldırgan/dövüş ırkları (Pit Bull, American Terrier vb.; liste netleşecek) kabul edilmez. Havuz alanına tasmayla girebilir. Girişte 2.500 TL nakit depozito,
+    çıkışta hasar yoksa iade (04.12.2026). Ortak alanda serbest bırakılmaz, tasmayla gezdirilir, bahçedeki tuvaleti sahibi toplar.
+  - Fiziki resepsiyon 09:00–22:00, dijital asistan 7/24; 22:00 sonrası otelde nöbetçi rezervasyon sorumlusu bulunur (04.12.2026). Kahvaltı 09:00–11:00, serpme.
   - Yoga Mia grup/kamp konaklamaları için hazır.
-  - 7 gece ve üzeri konaklamaya özel teklif verilir; oran sabit değildir, teklif Bahadır'dan.
+  - Uzun konaklamada (04.12.2026: 5 gece ve üzeri) asistan fiyat aşamasında Bahadır'a yönlendirir; özel teklif Bahadır'dan, oran sabit değildir.
   - Anlaşmalı transfer firması yok; isteyen misafire fiyat alınıp bildirilir.
   - Ekip Türkçe ve İngilizce konuşur; Rusça talepler için ekipten destek sağlanabilir ("Rusça konuşan ekip" denmez).
+- **04.12.2026 kararları (Bahadır):**
+  - Asistan Exely bağlanana kadar fiyat vermez; bilgileri toplar, fiyatı ekip iletir. Exely API'yi Punn (Helin Hn) bağlayacak;
+    sonra müsaitlik, fiyat ve ek ücretler Exely'den gelir.
+  - Erken giriş otelin o günkü durumuna göre (oda hazırsa istenen saatte). Ücretsiz geç çıkış yok; yalnızca ücret karşılığı,
+    duruma göre. Hiçbir konuda "garanti" dili kullanılmaz.
+  - Kutlama/süsleme/pasta ücretli, talebe göre fiyatlandırılır. Belge: Kültür ve Turizm Bakanlığı onaylı.
+  - Şikâyet ve operasyon talepleri şimdilik Bahadır'a (bildirim); müdür alınınca onun hattı yazılır.
+  - Taksit/ödeme linki: PayNKolay (ayrıca çalışılacak). 05.12.2026: vade farkıyla 12 taksite kadar çıkıyor (PayNKolay çalışmasında teyit; o zamana kadar asistan 3-6-9 der). Satış süreci taslağı: `punn/satis-sureci-senaryo.md` (git dışı).
+  - Punn kaynak planı: Excel eğitim seti + Konaklama Rehberi + oda fotoğrafları (oda adlı klasörler) + Kampanyalar
+    (yalnızca kampanya varken; bitince silinir) + rol oyunundan çıkacak satış/itiraz dosyası. Rezervasyon sonrası
+    misafire inciler.ai tanıtılır; çıkış sonrası Google yorum linki gönderilir: https://g.page/r/CcQ_P7VK1VHZEBM/review (olumsuz deneyimde gönderilmez).
+  - Minimum gece şartı şu an yok (Exely'de tanımlanırsa oradan gelir). Bahçede çocuk oyun parkı var. Wi-Fi tek ortak
+    şifre; şifre yalnızca Punn dosyasında (repo herkese açık, buraya yazılmaz).
 - **Asistan şimdilik cevaplamaz:** Terra di Datça akşam yemeği / restoran hizmeti (hazır olunca aktif edilir).
-- **Onay bekliyor:** 2027 oda fiyatları, kampanya oranları, evcil hayvan depozito tutarı.
+  İstisna (04.12.2026): gruplara akşam yemeği verilebilir; detay ve fiyat Bahadır'dan.
+- **Onay bekliyor:** 2027 oda fiyatları, kampanya oranları.
 - **PMS / kanal yöneticisi:** Exely (03.12.2026 kararı; sözleşme ve API 04.12.2026 bekleniyor). SabeeApp bırakılıyor.
 - **Asistan → insan aktarımı:** Punn'da canlı aktarma yok. Kişisel numara misafire verilmez; nasıl haber verileceği
   (otel hattına WhatsApp bildirimi vb.) Punn ekibiyle netleştiriliyor.

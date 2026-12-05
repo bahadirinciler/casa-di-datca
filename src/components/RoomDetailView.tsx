@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { ArrowLeft, ArrowRight, ChevronLeft, ChevronRight, Compass } from "lucide-react";
+import { ArrowLeft, ArrowRight, BedDouble, BedSingle, ChevronLeft, ChevronRight, Compass, Sofa } from "lucide-react";
 import { useLang } from "../i18n/LanguageContext";
 import { rooms, type Room } from "../data/rooms";
 import { closeRoom, useRoomSlug } from "../lib/roomRoute";
@@ -128,12 +128,10 @@ export default function RoomDetailView() {
   ];
 
   const specs = [
-    room.capacity && { k: r.capacity, v: r.people(room.capacity) },
-    room.sizeSqm && { k: r.size, v: `${room.sizeSqm} m²` },
-    room.bedType && { k: r.bed, v: room.bedType[lang] },
     room.view && { k: r.view, v: room.view[lang] },
+    room.outdoor && { k: r.outdoor, v: room.outdoor[lang] },
+    { k: r.inRoom, v: room.extras ? `${r.inRoomBase} · ${room.extras[lang]}` : r.inRoomBase },
   ].filter(Boolean) as { k: string; v: string }[];
-  const features = room.features[lang];
 
   function ask() {
     const msg = r.askMsg(room!.name);
@@ -224,29 +222,36 @@ export default function RoomDetailView() {
           <aside className="lg:col-span-4 lg:col-start-9">
             <p className="label text-ink-soft">{r.specsTitle}</p>
             <dl className="mt-6 border-t border-cream-line">
+              {(room.sizeSqm || room.beds) && (
+                <div className="flex items-baseline justify-between gap-6 border-b border-cream-line py-4">
+                  <dt className="text-[0.8rem] uppercase tracking-[0.12em] text-ink-mute">{r.bed}</dt>
+                  <dd className="flex flex-col items-end gap-1.5 text-right text-[0.98rem] text-ink">
+                    {room.sizeSqm && <span>{room.sizeSqm} m²</span>}
+                    {room.beds &&
+                      (
+                        [
+                          [room.beds.double, BedDouble, room.beds.king ? r.beds.king : r.beds.double],
+                          [room.beds.single, BedSingle, r.beds.single],
+                          [room.beds.sofa, Sofa, r.beds.sofa],
+                        ] as const
+                      )
+                        .filter(([n]) => n > 0)
+                        .map(([n, Icon, label]) => (
+                          <span key={label(1)} className="inline-flex items-center gap-2">
+                            <Icon className="h-4 w-4 shrink-0 text-olive" strokeWidth={1.5} aria-hidden />
+                            {label(n)}
+                          </span>
+                        ))}
+                  </dd>
+                </div>
+              )}
               {specs.map((s) => (
                 <div key={s.k} className="flex items-baseline justify-between gap-6 border-b border-cream-line py-4">
                   <dt className="text-[0.8rem] uppercase tracking-[0.12em] text-ink-mute">{s.k}</dt>
                   <dd className="text-right text-[0.98rem] text-ink">{s.v}</dd>
                 </div>
               ))}
-              {features.length > 0 && (
-                <div className="border-b border-cream-line py-4">
-                  <dt className="text-[0.8rem] uppercase tracking-[0.12em] text-ink-mute">{r.amenities}</dt>
-                  <dd className="mt-3">
-                    <ul className="space-y-1.5">
-                      {features.map((f) => (
-                        <li key={f} className="flex gap-2.5 text-[0.98rem] text-ink">
-                          <span className="mt-[0.6em] h-1 w-1 shrink-0 rounded-full bg-olive" aria-hidden />
-                          {f}
-                        </li>
-                      ))}
-                    </ul>
-                  </dd>
-                </div>
-              )}
             </dl>
-            {(!room.sizeSqm || !room.bedType) && <p className="mt-4 text-[0.85rem] leading-[1.6] text-ink-mute">{r.detailsSoon}</p>}
 
             <button
               type="button"

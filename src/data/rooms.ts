@@ -9,9 +9,9 @@ import type { Lang } from "../i18n/translations";
  *  - videoUrl:     .mp4 dosyası ya da YouTube/Vimeo "embed" bağlantısı. Boşsa "Video Tur" sekmesi gizlenir.
  *  - kuulaEmbedUrl: Kuula'daki "Share → Embed" bağlantısı (ör. https://kuula.co/share/collection/XXXX?...).
  *                   Boşsa 360° sekmesinde "çok yakında" yazar.
- *  - sizeSqm / bedType: bilinmiyorsa null bırakın; o satır sayfada gösterilmez.
+ *  - sizeSqm / beds: bilinmiyorsa null bırakın.
  *
- * TODO (otel teyidi gerekli): m² ve yatak düzenleri.
+ * m², yatak, manzara ve balkon/veranda: Bahadır'ın tablosu (05.12.2026).
  */
 
 type L = Record<Lang, string>;
@@ -23,9 +23,14 @@ export type Room = {
   name: string;
   capacity: number | null;
   sizeSqm: number | null;
-  bedType: L | null;
-  /** manzara / teras-veranda-bahçe çıkışı */
+  /** yatak sayıları (çift kişilik, tek kişilik, açılır çekyat); null ise yatak satırında yalnızca m² görünür */
+  beds: { double: number; single: number; sofa: number; king?: boolean } | null;
+  /** manzara */
   view: L | null;
+  /** balkon / veranda / bahçe; "Yok" da yazılabilir, null ise satır gizlenir */
+  outdoor: L | null;
+  /** TV · klima · minibar satırına eklenecek odaya özel donanım (jakuzi, mutfak vb.) */
+  extras: L | null;
   shortDesc: L;
   story: L;
   features: Record<Lang, string[]>;
@@ -44,9 +49,11 @@ export const rooms: Room[] = [
     romanNumeral: "I",
     name: "Cinque Terre",
     capacity: 2,
-    sizeSqm: null,
-    bedType: null,
-    view: { tr: "Panoramik deniz manzarası", en: "Panoramic sea view", it: "Vista panoramica sul mare", ru: "Панорамный вид на море" },
+    sizeSqm: 20,
+    beds: { double: 1, single: 0, sofa: 0 },
+    view: { tr: "Deniz ve dağ manzarası", en: "Sea and mountain view", it: "Vista mare e montagne", ru: "Вид на море и горы" },
+    outdoor: { tr: "Yok", en: "None", it: "No", ru: "Нет" },
+    extras: { tr: "Jakuzili küvet", en: "Jacuzzi bathtub", it: "Vasca idromassaggio", ru: "Ванна-джакузи" },
     shortDesc: {
       tr: "Özel jakuzisi ve panoramik deniz manzarasıyla, gün batımını baş başa izleyebileceğiniz en özel odamız.",
       en: "Our most exclusive room featuring a private jacuzzi and panoramic sea views for intimate sunsets.",
@@ -76,9 +83,11 @@ export const rooms: Room[] = [
     romanNumeral: "II",
     name: "Portofino",
     capacity: 2,
-    sizeSqm: null,
-    bedType: null,
-    view: { tr: "Kesintisiz deniz manzarası", en: "Uninterrupted sea view", it: "Vista mare ininterrotta", ru: "Бескрайний вид на море" },
+    sizeSqm: 20,
+    beds: { double: 1, single: 0, sofa: 0 },
+    view: { tr: "Deniz ve dağ manzarası", en: "Sea and mountain view", it: "Vista mare e montagne", ru: "Вид на море и горы" },
+    outdoor: { tr: "Yok", en: "None", it: "No", ru: "Нет" },
+    extras: null,
     shortDesc: {
       tr: "Kesintisiz deniz manzarası, keten dokular ve ışık alan pencereleriyle İtalyan rivierası dinginliği.",
       en: "Italian Riviera serenity with uninterrupted sea views, linen textures, and sunlit windows.",
@@ -108,9 +117,11 @@ export const rooms: Room[] = [
     romanNumeral: "III",
     name: "Lerici",
     capacity: 2,
-    sizeSqm: null,
-    bedType: null,
-    view: { tr: "Taş avluya açılan özel teras", en: "Private terrace onto the stone courtyard", it: "Terrazza privata sul cortile in pietra", ru: "Собственная терраса с выходом в каменный дворик" },
+    sizeSqm: 20,
+    beds: { double: 1, single: 0, sofa: 0 },
+    view: { tr: "Avlu manzarası", en: "Courtyard view", it: "Vista sul cortile", ru: "Вид на внутренний дворик" },
+    outdoor: { tr: "Veranda, müstakil giriş", en: "Veranda, private entrance", it: "Veranda, ingresso indipendente", ru: "Веранда, отдельный вход" },
+    extras: null,
     shortDesc: {
       tr: "Taş avluya açılan özel terasında sabah kahvenizi yudumlayabileceğiniz huzurlu bir durak.",
       en: "A peaceful retreat with a private terrace opening onto the stone courtyard for your morning coffee.",
@@ -140,9 +151,11 @@ export const rooms: Room[] = [
     romanNumeral: "IV",
     name: "Orvieto",
     capacity: 2,
-    sizeSqm: null,
-    bedType: { tr: "Çift kişilik yatak", en: "Double bed", it: "Letto matrimoniale", ru: "Двуспальная кровать" },
-    view: null,
+    sizeSqm: 15,
+    beds: { double: 1, single: 0, sofa: 0 },
+    view: { tr: "Avlu manzarası", en: "Courtyard view", it: "Vista sul cortile", ru: "Вид на внутренний дворик" },
+    outdoor: null,
+    extras: null,
     shortDesc: {
       tr: "Sade taş dokusu ve sıcak atmosferiyle çiftler için dingin, işlevsel ve bütçe dostu ekonomik oda.",
       en: "A serene, functional, and budget-friendly economy double room with simple stone textures and a warm atmosphere.",
@@ -172,9 +185,11 @@ export const rooms: Room[] = [
     romanNumeral: "V",
     name: "Arezzo",
     capacity: 3,
-    sizeSqm: null,
-    bedType: null,
-    view: null,
+    sizeSqm: 25,
+    beds: { double: 1, single: 1, sofa: 0 },
+    view: { tr: "Avlu manzarası", en: "Courtyard view", it: "Vista sul cortile", ru: "Вид на внутренний дворик" },
+    outdoor: { tr: "Yok", en: "None", it: "No", ru: "Нет" },
+    extras: null,
     shortDesc: {
       tr: "Sade taş mimarisi ve ferah yerleşimiyle üç kişilik konaklamalar için ekonomik ve konforlu aile odası.",
       en: "An economical and comfortable family room with simple stone architecture and a spacious layout for three.",
@@ -204,26 +219,28 @@ export const rooms: Room[] = [
     romanNumeral: "VI",
     name: "Lucca",
     capacity: 4,
-    sizeSqm: null,
-    bedType: null,
-    view: { tr: "Avlu manzarası ve özel teras", en: "Courtyard view with private terrace", it: "Vista sul cortile e terrazza privata", ru: "Вид на внутренний дворик и собственная терраса" },
+    sizeSqm: 35,
+    beds: { double: 1, single: 0, sofa: 1 },
+    view: { tr: "Avlu manzarası", en: "Courtyard view", it: "Vista sul cortile", ru: "Вид на внутренний дворик" },
+    outdoor: { tr: "Yok", en: "None", it: "No", ru: "Нет" },
+    extras: null,
     shortDesc: {
-      tr: "Avluya bakan özel terasıyla dört kişilik aileler için sıcak ve ferah deluxe aile odası.",
-      en: "A warm, airy deluxe family room for families of four, with a private terrace overlooking the courtyard.",
-      it: "Camera familiare deluxe calda e luminosa per famiglie di quattro persone, con terrazza privata sul cortile.",
-      ru: "Тёплый и просторный семейный номер делюкс для семьи из четырёх человек с собственной террасой с видом на дворик.",
+      tr: "Avluya bakan, dört kişilik aileler için sıcak ve ferah deluxe aile odası.",
+      en: "A warm, airy deluxe family room for families of four, overlooking the courtyard.",
+      it: "Camera familiare deluxe calda e luminosa per famiglie di quattro persone, affacciata sul cortile.",
+      ru: "Тёплый и просторный семейный номер делюкс для семьи из четырёх человек с видом на дворик.",
     },
     story: {
-      tr: "Toskana'da, ağaçlı surlarının üstünde bisikletle dolaşılan şehir Lucca; Puccini'nin doğduğu, kuleleri ve sakin meydanlarıyla bilinen bir kasaba. Lucca odası da o şehir gibi sıcak ve kolay: avluya bakan özel terasıyla dört kişilik aileler için ferah bir deluxe aile odası.",
-      en: "Lucca, the Tuscan town where people cycle along the tree-lined walls — Puccini's birthplace, known for its towers and quiet squares. The Lucca room is as warm and easy-going as the town: a spacious deluxe family room for families of four, with a private terrace overlooking the courtyard.",
-      it: "Lucca, la città toscana dove si pedala sulle mura alberate: città natale di Puccini, famosa per le sue torri e le piazze tranquille. La camera Lucca è accogliente e semplice come la città: una spaziosa camera familiare deluxe per famiglie di quattro persone, con terrazza privata sul cortile.",
-      ru: "Лукка — тосканский город, где катаются на велосипедах по обсаженным деревьями крепостным стенам, родина Пуччини, известная башнями и тихими площадями. Номер «Лукка» такой же тёплый и простой: просторный семейный номер делюкс для семьи из четырёх человек с собственной террасой с видом на дворик.",
+      tr: "Toskana'da, ağaçlı surlarının üstünde bisikletle dolaşılan şehir Lucca; Puccini'nin doğduğu, kuleleri ve sakin meydanlarıyla bilinen bir kasaba. Lucca odası da o şehir gibi sıcak ve kolay: avluya bakan, dört kişilik aileler için ferah bir deluxe aile odası.",
+      en: "Lucca, the Tuscan town where people cycle along the tree-lined walls — Puccini's birthplace, known for its towers and quiet squares. The Lucca room is as warm and easy-going as the town: a spacious deluxe family room for families of four, overlooking the courtyard.",
+      it: "Lucca, la città toscana dove si pedala sulle mura alberate: città natale di Puccini, famosa per le sue torri e le piazze tranquille. La camera Lucca è accogliente e semplice come la città: una spaziosa camera familiare deluxe per famiglie di quattro persone, affacciata sul cortile.",
+      ru: "Лукка — тосканский город, где катаются на велосипедах по обсаженным деревьями крепостным стенам, родина Пуччини, известная башнями и тихими площадями. Номер «Лукка» такой же тёплый и простой: просторный семейный номер делюкс для семьи из четырёх человек с видом на дворик.",
     },
     features: {
-      tr: ["Deluxe aile odası", "Dört kişilik aileler için", "Avluya bakan özel teras"],
-      en: ["Deluxe family room", "For families of four", "Private terrace onto the courtyard"],
-      it: ["Camera familiare deluxe", "Per famiglie di quattro persone", "Terrazza privata sul cortile"],
-      ru: ["Семейный номер делюкс", "Для семьи из четырёх человек", "Собственная терраса с видом на дворик"],
+      tr: ["Deluxe aile odası", "Dört kişilik aileler için", "Avlu manzarası"],
+      en: ["Deluxe family room", "For families of four", "Courtyard view"],
+      it: ["Camera familiare deluxe", "Per famiglie di quattro persone", "Vista sul cortile"],
+      ru: ["Семейный номер делюкс", "Для семьи из четырёх человек", "Вид на внутренний дворик"],
     },
     cover: "img/rooms/lucca.jpg",
     images: gallery("lucca", 3),
@@ -236,9 +253,11 @@ export const rooms: Room[] = [
     romanNumeral: "VII",
     name: "Iseo & Maggiore",
     capacity: 4,
-    sizeSqm: null,
-    bedType: null,
-    view: { tr: "Doğrudan havuza açılan özel veranda", en: "Private veranda opening onto the pool", it: "Veranda privata affacciata sulla piscina", ru: "Собственная веранда с выходом к бассейну" },
+    sizeSqm: 40,
+    beds: { double: 1, single: 0, sofa: 1 },
+    view: { tr: "Havuz ve dağ manzarası", en: "Pool and mountain view", it: "Vista piscina e montagne", ru: "Вид на бассейн и горы" },
+    outdoor: { tr: "Havuza açılan veranda", en: "Veranda onto the pool", it: "Veranda sulla piscina", ru: "Веранда с выходом к бассейну" },
+    extras: null,
     shortDesc: {
       tr: "Doğrudan havuza açılan özel verandasıyla suyun hemen kıyısında ferah bir konaklama.",
       en: "A breezy stay right by the water with a private veranda opening directly onto the pool.",
@@ -268,9 +287,11 @@ export const rooms: Room[] = [
     romanNumeral: "VIII",
     name: "Como & Garda",
     capacity: 4,
-    sizeSqm: null,
-    bedType: null,
-    view: { tr: "Geniş veranda ve havuz başı erişimi", en: "Spacious veranda with pool access", it: "Ampia veranda con accesso alla piscina", ru: "Просторная веранда с выходом к бассейну" },
+    sizeSqm: 55,
+    beds: { double: 1, single: 2, sofa: 0 },
+    view: { tr: "Havuz ve dağ manzarası", en: "Pool and mountain view", it: "Vista piscina e montagne", ru: "Вид на бассейн и горы" },
+    outdoor: { tr: "Havuza açılan veranda", en: "Veranda onto the pool", it: "Veranda sulla piscina", ru: "Веранда с выходом к бассейну" },
+    extras: null,
     shortDesc: {
       tr: "Geniş verandası ve havuz başı erişimiyle gün boyu açık havanın tadını çıkaracağınız havuz odası.",
       en: "A poolside room with a spacious veranda and direct pool access to enjoy the outdoors all day.",
@@ -300,9 +321,11 @@ export const rooms: Room[] = [
     romanNumeral: "IX",
     name: "Capri",
     capacity: 6,
-    sizeSqm: null,
-    bedType: null,
-    view: { tr: "Müstakil özel bahçe", en: "Private garden of its own", it: "Giardino privato indipendente", ru: "Собственный отдельный сад" },
+    sizeSqm: 100,
+    beds: { double: 1, single: 2, sofa: 1 },
+    view: { tr: "Avlu, dağ ve özel bahçe manzarası", en: "Courtyard, mountain and private garden view", it: "Vista sul cortile, sulle montagne e sul giardino privato", ru: "Вид на дворик, горы и собственный сад" },
+    outdoor: { tr: "50 m² veranda-salon ve özel bahçe", en: "50 m² veranda lounge and private garden", it: "Veranda-soggiorno di 50 m² e giardino privato", ru: "Веранда-гостиная 50 м² и собственный сад" },
+    extras: { tr: "Ayrı mutfak", en: "Separate kitchen", it: "Cucina separata", ru: "Отдельная кухня" },
     shortDesc: {
       tr: "Kendine ait müstakil bahçesi, geniş salonu ve iki yatak odasıyla ev konforunda 2+1 müstakil ev.",
       en: "A detached 2+1 house offering the comfort of home with its own private garden, spacious living room, and two bedrooms.",
@@ -332,26 +355,28 @@ export const rooms: Room[] = [
     romanNumeral: "X",
     name: "Elba",
     capacity: 6,
-    sizeSqm: null,
-    bedType: null,
-    view: { tr: "Havuz ve dağ manzarası", en: "Pool and mountain views", it: "Vista piscina e montagne", ru: "Вид на бассейн и горы" },
+    sizeSqm: 75,
+    beds: { double: 1, single: 2, sofa: 1, king: true },
+    view: { tr: "Dağ manzarası", en: "Mountain view", it: "Vista montagne", ru: "Вид на горы" },
+    outdoor: { tr: "Yok", en: "None", it: "No", ru: "Нет" },
+    extras: { tr: "Mutfak", en: "Kitchen", it: "Cucina", ru: "Кухня" },
     shortDesc: {
-      tr: "Hem havuz hem dağ manzarasına hâkim, iki ayrı yaşam alanlı geniş 1+1 aile süiti.",
-      en: "A spacious 1+1 family suite overlooking both the pool and mountains, featuring two distinct living areas.",
-      it: "Ampia suite familiare 1+1 con vista sulla piscina e sulle montagne e due zone giorno separate.",
-      ru: "Просторный семейный люкс 1+1 с видом на бассейн и горы и двумя отдельными жилыми зонами.",
+      tr: "Dağ manzaralı, iki ayrı yaşam alanlı, mutfaklı geniş 1+1 aile süiti.",
+      en: "A spacious 1+1 family suite with mountain views, two distinct living areas and a kitchen.",
+      it: "Ampia suite familiare 1+1 con vista sulle montagne, due zone giorno separate e cucina.",
+      ru: "Просторный семейный люкс 1+1 с видом на горы, двумя отдельными жилыми зонами и кухней.",
     },
     story: {
-      tr: "Toskana kıyısının en büyük adası Elba; Napolyon'un sürgün yılları, granit koylar ve aileler için yavaş yaz günleri. Elba süitimiz de birlikte geçen uzun tatiller için: hem havuza hem dağlara bakan, iki ayrı yaşam alanıyla kalabalık aileler için geniş bir 1+1 süit.",
-      en: "Elba, the largest island off the Tuscan coast — Napoleon's years of exile, granite coves and slow summer days for families. Our Elba suite is made for long holidays together: a spacious 1+1 suite overlooking both the pool and the mountains, with two separate living areas for larger families.",
-      it: "L'Elba, l'isola più grande dell'arcipelago toscano: gli anni dell'esilio di Napoleone, calette di granito e lente giornate estive in famiglia. La nostra suite Elba è pensata per lunghe vacanze insieme: un'ampia suite 1+1 con vista sulla piscina e sulle montagne e due zone giorno separate per le famiglie più numerose.",
-      ru: "Эльба — крупнейший остров у побережья Тосканы: годы ссылки Наполеона, гранитные бухты и неспешные летние дни для всей семьи. Наш люкс «Эльба» создан для долгого отдыха вместе: просторный люкс 1+1 с видом на бассейн и горы и двумя отдельными жилыми зонами для больших семей.",
+      tr: "Toskana kıyısının en büyük adası Elba; Napolyon'un sürgün yılları, granit koylar ve aileler için yavaş yaz günleri. Elba süitimiz de birlikte geçen uzun tatiller için: dağlara bakan, iki ayrı yaşam alanıyla kalabalık aileler için geniş bir 1+1 süit.",
+      en: "Elba, the largest island off the Tuscan coast — Napoleon's years of exile, granite coves and slow summer days for families. Our Elba suite is made for long holidays together: a spacious 1+1 suite overlooking the mountains, with two separate living areas for larger families.",
+      it: "L'Elba, l'isola più grande dell'arcipelago toscano: gli anni dell'esilio di Napoleone, calette di granito e lente giornate estive in famiglia. La nostra suite Elba è pensata per lunghe vacanze insieme: un'ampia suite 1+1 con vista sulle montagne e due zone giorno separate per le famiglie più numerose.",
+      ru: "Эльба — крупнейший остров у побережья Тосканы: годы ссылки Наполеона, гранитные бухты и неспешные летние дни для всей семьи. Наш люкс «Эльба» создан для долгого отдыха вместе: просторный люкс 1+1 с видом на горы и двумя отдельными жилыми зонами для больших семей.",
     },
     features: {
-      tr: ["1+1 aile süiti", "İki ayrı yaşam alanı", "Havuz ve dağ manzarası"],
-      en: ["1+1 family suite", "Two separate living areas", "Pool and mountain views"],
-      it: ["Suite familiare 1+1", "Due zone giorno separate", "Vista piscina e montagne"],
-      ru: ["Семейный люкс 1+1", "Две отдельные жилые зоны", "Вид на бассейн и горы"],
+      tr: ["1+1 aile süiti", "İki ayrı yaşam alanı", "Dağ manzarası"],
+      en: ["1+1 family suite", "Two separate living areas", "Mountain views"],
+      it: ["Suite familiare 1+1", "Due zone giorno separate", "Vista montagne"],
+      ru: ["Семейный люкс 1+1", "Две отдельные жилые зоны", "Вид на горы"],
     },
     cover: "img/rooms/elba.jpg",
     images: gallery("elba", 2),
