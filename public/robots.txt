@@ -1,0 +1,5 @@
+# Casa di Datça — arama motorları ve yapay zekâ botları siteyi okuyabilir.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.casadidatca.com/sitemap.xml

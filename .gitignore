@@ -4,3 +4,4 @@ temporary screenshots/
 .DS_Store
 *.tsbuildinfo
 tools/.grade-bin
+.ssr

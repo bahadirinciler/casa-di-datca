@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
  */
 const PREFIX = "#oda/";
 
-const readSlug = () => (window.location.hash.startsWith(PREFIX) ? decodeURIComponent(window.location.hash.slice(PREFIX.length)) : null);
+const readSlug = () => (typeof window === "undefined" ? null : window.location.hash.startsWith(PREFIX) ? decodeURIComponent(window.location.hash.slice(PREFIX.length)) : null);
 
 export function useRoomSlug() {
   const [slug, setSlug] = useState<string | null>(readSlug);

@@ -5,6 +5,7 @@ const KEY = "cdd:lang";
 
 /** Önce ziyaretçinin seçimi, yoksa tarayıcı dili, o da desteklenmiyorsa Türkçe */
 function initialLang(): Lang {
+  if (typeof window === "undefined") return "tr"; // derleme sırasında hazır HTML Türkçe üretilir
   try {
     const saved = window.localStorage.getItem(KEY) as Lang | null;
     if (saved && LANGS.includes(saved)) return saved;
