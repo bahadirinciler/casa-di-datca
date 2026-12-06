@@ -28,7 +28,7 @@ export default function Location() {
   const l = t.location;
   const g = t.guide;
   return (
-    <section id="seyahat-rehberi" className="farm-bg farm-bg-left scroll-mt-20 border-t border-cream-line py-28 sm:py-40">
+    <section id="seyahat-rehberi" className="farm-bg scroll-mt-20 border-t border-cream-line py-28 sm:py-40">
       <div className="container-x">
         {/* inciler.ai vitrini */}
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-10">

@@ -15,7 +15,7 @@ export default function Rooms() {
   const [active, setActive] = useState(rooms[0].id);
 
   return (
-    <section id="odalar" className="farm-bg farm-bg-left scroll-mt-20 bg-cream-sand py-28 sm:py-40">
+    <section id="odalar" className="farm-bg scroll-mt-20 bg-cream-sand py-28 sm:py-40">
       <div className="container-x grid gap-14 lg:grid-cols-12 lg:gap-10">
         <div className="hidden lg:col-span-5 lg:block">
           <div className="relative aspect-[4/5] overflow-hidden bg-cream-line lg:sticky lg:top-28">

@@ -25,7 +25,7 @@ type Props = {
  */
 export default function FeatureSection({ id, label, title1, title2, text, cta, askMsg, img, alt, flip, tone = "cream" }: Props) {
   return (
-    <section id={id} className={`farm-bg ${flip ? "" : "farm-bg-left"} scroll-mt-20 py-28 sm:py-40 ${tone === "sand" ? "bg-cream-sand" : ""}`}>
+    <section id={id} className={`farm-bg scroll-mt-20 py-28 sm:py-40 ${tone === "sand" ? "bg-cream-sand" : ""}`}>
       <div className="container-x grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
         <Reveal className={`lg:col-span-7 ${flip ? "lg:order-2 lg:col-start-6" : "lg:col-start-1"}`}>
           <div className="aspect-[4/3] overflow-hidden bg-cream-line lg:aspect-[3/2]">
