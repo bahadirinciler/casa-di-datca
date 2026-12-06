@@ -83,7 +83,9 @@
 - **Eskalasyon:** grup/etkinlik (5+ oda), özel fiyat, uzun konaklama pazarlığı → işletmeci (Bahadır). Şikâyet,
   iptal/iade uyuşmazlığı, konaklama içi operasyon → otel müdürü (henüz alınmadı; netleşince adı eklenir).
 - **Onaylanan politikalar (03.12.2026, Bahadır):**
-  - 14 gün öncesine kadar ücretsiz iptal. Daha geç iptalde ve gelinmezse (no-show) kapora iade edilmez.
+  - 7 gün öncesine kadar ücretsiz iptal (06.12.2026'da 14 günden 7 güne indi). Daha geç iptalde ve gelinmezse (no-show) kapora iade edilmez.
+  - OTA'larda (Booking vb.) de iptal 7 gün (06.12.2026): hiçbir kanal doğrudan rezervasyondan esnek olmaz. Öneri: OTA'da ayrıca biraz
+    daha ucuz "iade edilmez" fiyat. Asistan OTA misafirini iptale yönlendirmez; karar misafirindir (OTA sözleşmesi riski).
   - Tarih değişikliği en az 7 gün önceden, müsaitlik ve fiyat farkına göre yapılır.
   - Kesin rezervasyon için ilk gece tutarında kapora alınır.
   - Evcil hayvan (kedi/köpek) kabul edilir; kilo sınırı yok; saldırgan/dövüş ırkları (Pit Bull, American Terrier vb.; liste netleşecek) kabul edilmez. Havuz alanına tasmayla girebilir. Girişte 2.500 TL nakit depozito,
@@ -116,6 +118,11 @@
 - **Asistan → insan aktarımı:** Punn'da canlı aktarma yok. Kişisel numara misafire verilmez; nasıl haber verileceği
   (otel hattına WhatsApp bildirimi vb.) Punn ekibiyle netleştiriliyor.
 - Kişisel WhatsApp taslak akışı bu projenin konusu değildir, buraya yazılmaz.
+
+## Fikir notları (karar bekliyor)
+- **Misafir yorumları / UGC videoları bölümü (Bahadır, 06.12.2026):** sitede gerçek misafir yorumları ve bizi anlatan videolar.
+  Kurallar: yalnızca gerçek yorum (kaynak + tarih, ör. Google); yüzü/sesi görünen videoda misafirin yazılı izni (KVKK);
+  ücretli/ikramlı içerik varsa açıkça belirtilir (Ticari Reklam ve Haksız Ticari Uygulamalar Yönetmeliği); uydurma/düzenlenmiş yorum yok.
 
 ## Bilinen tutarsızlıklar (karar bekliyor)
 - 75 m² Wellness alanı ve Memecik ağaçları sitede henüz anlatılmıyor (Datça Yağhane askıda). 30 kişilik stüdyo, stüdyonun
