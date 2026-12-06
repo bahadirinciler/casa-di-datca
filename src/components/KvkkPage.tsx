@@ -111,7 +111,7 @@ export default function KvkkPage() {
         </div>
       )}
 
-      <main id="top" className="container-x pb-28 pt-16 sm:pt-24">
+      <main id="top" className="farm-bg container-x pb-28 pt-16 sm:pt-24">
         <div className="grid gap-14 lg:grid-cols-12 lg:gap-12">
           <div className="min-w-0 lg:col-span-8 lg:col-start-1">
             <p className="label text-ink-soft">KVKK</p>

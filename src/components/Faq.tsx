@@ -10,7 +10,7 @@ export default function Faq() {
   const f = t.faq;
   const faqs = f.items(t.season);
   return (
-    <section id="sss" className="scroll-mt-20 bg-cream-sand py-28 sm:py-40">
+    <section id="sss" className="farm-bg scroll-mt-20 bg-cream-sand py-28 sm:py-40">
       <div className="container-x grid gap-14 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-4">
           <p className="label text-ink-soft">{f.label}</p>

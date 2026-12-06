@@ -10,7 +10,7 @@ export default function House() {
   const { t } = useLang();
   const st = t.story;
   return (
-    <section id="hikayemiz" className="scroll-mt-20 py-28 sm:py-40">
+    <section id="hikayemiz" className="farm-bg scroll-mt-20 py-28 sm:py-40">
       <div className="container-x grid gap-10 lg:grid-cols-12">
         <p className="label text-ink-soft lg:col-span-3">{st.label}</p>
 

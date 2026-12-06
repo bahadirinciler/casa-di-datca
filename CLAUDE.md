@@ -27,7 +27,7 @@
 - Var olmayan bir hizmeti, olanağı ya da fiyatı metinde vaat etme.
 
 ## Asistan ayrımı
-- **Casa di Datça Dijital Asistanı**: otelin 7/24 asistanı (müsaitlik, fiyat, tek çekim / 3-6-9 taksit, nakit/havale, otel içi sorular). Sohbet balonu etiketi "Casa di Datça Asistanı".
+- **Casa di Datça Dijital Asistanı**: otelin 7/24 asistanı (müsaitlik, fiyat, tek çekim / 12 taksite kadar (taksitte vade farkı), nakit/havale, otel içi sorular). Sohbet balonu etiketi "Casa di Datça Asistanı".
 - **inciler.ai**: misafirlere ücretsiz kişisel Datça seyahat asistanı; yalnızca koylar, plajlar, yerel restoranlar ve gezi rotaları.
 - "Konsiyerj / concierge" kelimesi kullanılmaz. 360° sanal tur, çekimler bitene kadar metinlerde geçmez (oda sekmesi `kuulaEmbedUrl` dolunca kendiliğinden görünür).
 
@@ -100,7 +100,7 @@
     duruma göre. Hiçbir konuda "garanti" dili kullanılmaz.
   - Kutlama/süsleme/pasta ücretli, talebe göre fiyatlandırılır. Belge: Kültür ve Turizm Bakanlığı onaylı.
   - Şikâyet ve operasyon talepleri şimdilik Bahadır'a (bildirim); müdür alınınca onun hattı yazılır.
-  - Taksit/ödeme linki: PayNKolay (ayrıca çalışılacak). 05.12.2026: vade farkıyla 12 taksite kadar çıkıyor (PayNKolay çalışmasında teyit; o zamana kadar asistan 3-6-9 der). Satış süreci taslağı: `punn/satis-sureci-senaryo.md` (git dışı).
+  - Taksit/ödeme linki: PayNKolay (ayrıca çalışılacak). 05.12.2026 PayNKolay incelendi: 12 taksite kadar link; tek çekimde fiyat aynı (komisyonu otel öder), 2–12 taksitte vade farkı misafire yansıtılır; yabancı kart yalnızca tek çekim; ödeme yalnızca TL. Ayrıntı `punn/paynkolay-egitimi.md` (git dışı). Satış süreci taslağı: `punn/satis-sureci-senaryo.md` (git dışı).
   - Punn kaynak planı: Excel eğitim seti + Konaklama Rehberi + oda fotoğrafları (oda adlı klasörler) + Kampanyalar
     (yalnızca kampanya varken; bitince silinir) + rol oyunundan çıkacak satış/itiraz dosyası. Rezervasyon sonrası
     Punn misafire 2 kez yazar (varışa 1 hafta kala hatırlatma + giriş günü varış bilgisi) ve inciler.ai linkini verir; misafir
@@ -111,9 +111,12 @@
   İstisna (04.12.2026): gruplara akşam yemeği verilebilir; detay ve fiyat Bahadır'dan.
 - **Onay bekliyor:** 2027 oda fiyatları, kampanya oranları.
 - **PMS / kanal yöneticisi:** Exely (03.12.2026 kararı; sözleşme ve API 04.12.2026 bekleniyor). SabeeApp bırakılıyor.
+  06.12.2026: Exely'de OTA'lardan düşük **doğrudan satış fiyatı** tanımlanacak ("doğrudan rezervasyon avantajı"; "size özel fiyat" ve
+  sahte "kampanya" denmez); AI asistan (Punn) Exely'de ayrı bir satış kanalı olur. Telefonda fiyat verilmez, fiyat WhatsApp'tan yazılı gider.
 - **Asistan → insan aktarımı:** Punn'da canlı aktarma yok. Kişisel numara misafire verilmez; nasıl haber verileceği
   (otel hattına WhatsApp bildirimi vb.) Punn ekibiyle netleştiriliyor.
 - Kişisel WhatsApp taslak akışı bu projenin konusu değildir, buraya yazılmaz.
 
 ## Bilinen tutarsızlıklar (karar bekliyor)
-- 30 kişilik stüdyo, 75 m² Wellness alanı ve Memecik ağaçları sitede henüz anlatılmıyor (Datça Yağhane askıda).
+- 75 m² Wellness alanı ve Memecik ağaçları sitede henüz anlatılmıyor (Datça Yağhane askıda). 30 kişilik stüdyo, stüdyonun
+  konaklayan misafirlere ücretsiz olduğu ve 20 takım mat/blok/yastık 06.12.2026'da Yoga Mia bölümüne eklendi.

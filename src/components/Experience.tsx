@@ -35,7 +35,7 @@ export default function Experience() {
     return () => ro.disconnect();
   }, [x.title1]);
   return (
-    <section id="deneyim" className="scroll-mt-20 py-28 sm:py-40">
+    <section id="deneyim" className="farm-bg scroll-mt-20 py-28 sm:py-40">
       <div className="container-x">
         <p className="label text-ink-soft">{x.label}</p>
         <Reveal as="h2" className="mt-8 font-display text-[clamp(3.4rem,6.6vw,7.2rem)] leading-[0.95] tracking-tightest text-ink">
