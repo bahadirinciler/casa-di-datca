@@ -69,7 +69,7 @@ export const siteConfig = {
      * true: sayfanın üstünde "Taslak" uyarısı ve iç notlar görünür, [köşeli parantezli] yer tutucular sarı işaretlenir.
      * Hukuki inceleme bitip yer tutucular doldurulunca false yapın.
      */
-    draft: true,
+    draft: false,
   },
 } as const;
 

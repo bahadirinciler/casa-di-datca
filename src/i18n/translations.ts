@@ -269,7 +269,7 @@ const tr = {
     label: "06 — Seyahat Rehberi • inciler.ai",
     title1: "İki denizin",
     title2: "arasında.",
-    text: "Ege ile Akdeniz'in buluştuğu Datça yarımadasında, 10 dönümlük bir vadide. Havalimanı ve iskele transferlerini sizin için ayarlıyoruz.",
+    text: "Ege ile Akdeniz'in buluştuğu Datça yarımadasında, 10 dönümlük bir vadide. Havalimanı ya da iskele transferi isterseniz sizin için fiyat alıp iletiyoruz.",
     distances: [
       { place: "Eski Datça", time: "5 dk" },
       { place: "Deniz & ilk plaj", time: "8 dk" },
@@ -565,7 +565,7 @@ const en: Dict = {
     label: "06 — Travel Guide • inciler.ai",
     title1: "Between",
     title2: "two seas.",
-    text: "In a ten-dönüm (≈1 ha) valley on the Datça peninsula, where the Aegean meets the Mediterranean. We arrange airport and ferry transfers for you.",
+    text: "In a ten-dönüm (≈1 ha) valley on the Datça peninsula, where the Aegean meets the Mediterranean. If you need an airport or ferry transfer, we are happy to get a quote for you.",
     distances: [
       { place: "Old Datça", time: "5 min" },
       { place: "Sea & nearest beach", time: "8 min" },
@@ -859,7 +859,7 @@ const it: Dict = {
     label: "06 — Guida di viaggio • inciler.ai",
     title1: "Tra due",
     title2: "mari.",
-    text: "In una valle di dieci dönüm (≈1 ha) sulla penisola di Datça, dove l'Egeo incontra il Mediterraneo. Organizziamo per voi i transfer da aeroporto e porto.",
+    text: "In una valle di dieci dönüm (≈1 ha) sulla penisola di Datça, dove l'Egeo incontra il Mediterraneo. Se vi serve un transfer da aeroporto o porto, richiediamo volentieri un preventivo per voi.",
     distances: [
       { place: "Vecchia Datça", time: "5 min" },
       { place: "Mare & prima spiaggia", time: "8 min" },
@@ -1155,7 +1155,7 @@ const ru: Dict = {
     label: "06 — Путеводитель • inciler.ai",
     title1: "Между",
     title2: "двух морей.",
-    text: "В долине площадью десять дёнюмов (≈1 га) на полуострове Датча, где Эгейское море встречается со Средиземным. Мы организуем для вас трансфер из аэропорта и с пристани.",
+    text: "В долине площадью десять дёнюмов (≈1 га) на полуострове Датча, где Эгейское море встречается со Средиземным. Если вам нужен трансфер из аэропорта или с пристани, мы с удовольствием узнаем для вас его стоимость.",
     distances: [
       { place: "Старая Датча", time: "5 мин" },
       { place: "Море и ближайший пляж", time: "8 мин" },

@@ -9,6 +9,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fontsource/great-vibes": "5.2.8",
+    "@fontsource/hanken-grotesk": "5.2.8",
+    "@fontsource/instrument-serif": "5.2.8",
     "lucide-react": "0.460.0",
     "qrcode-generator": "1.4.4",
     "react": "18.3.1",

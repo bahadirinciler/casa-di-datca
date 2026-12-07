@@ -119,6 +119,16 @@
   (otel hattına WhatsApp bildirimi vb.) Punn ekibiyle netleştiriliyor.
 - Kişisel WhatsApp taslak akışı bu projenin konusu değildir, buraya yazılmaz.
 
+## KVKK (07.12.2026, Bahadır kararları; hukuk ajanı raporuyla)
+- Aydınlatma metni (`src/legal/kvkk.ts`) dolduruldu, taslak modu kapatıldı (`legal.draft=false`). Yayından sonra bir avukata okutulmalı.
+- 0544 hattını Punn'un sesli AI'ı açıyor. Kayıt/anons/ayrı onay ve yurt dışı aktarım standart sözleşmesi Punn'dan teyit bekliyor
+  (`punn/helin-sorulari.md` 21, 24–26). Metinde dürüst ifade: "güvencelerin tamamlanmasına ilişkin çalışmalar sürmektedir".
+- Saklama: mesaj 3 yıl, ses 90 gün, transkript 1 yıl, rezervasyon/fatura 10 yıl, Wi-Fi ve log 2 yıl, kamera 30 gün, yedek 35 gün.
+- KEP yok (KEP satırları kod içinde koşullu). Kimlik fotokopisi alınmaz; bildirim KBS ile.
+- Kameralar: bina içi ortak alanlar, bahçe, otopark, mutfak, bar (odalarda yok). Açık işler: kamera bulunan alanlara uyarı levhası;
+  mutfak/bar kameraları için çalışan aydınlatma metni; kamera cihazının kayıt süresi 30 güne ayarlı mı; Wi-Fi modemi 5651 kayıtlarını tutuyor mu (teknisyen).
+- Yazı tipleri siteye gömüldü (@fontsource), Google Fonts kaldırıldı: ziyaretçi IP'si Google'a gitmez.
+
 ## Fikir notları (karar bekliyor)
 - **Misafir yorumları / UGC videoları bölümü (Bahadır, 06.12.2026):** sitede gerçek misafir yorumları ve bizi anlatan videolar.
   Kurallar: yalnızca gerçek yorum (kaynak + tarih, ör. Google); yüzü/sesi görünen videoda misafirin yazılı izni (KVKK);
