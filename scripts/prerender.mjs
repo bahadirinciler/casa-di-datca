@@ -4,9 +4,9 @@ import { pathToFileURL } from "node:url";
 import { resolve } from "node:path";
 
 const ssrDir = resolve(".ssr");
-const { renderHome, renderKvkk } = await import(pathToFileURL(resolve(ssrDir, "entry-server.js")).href);
+const { renderHome, renderKvkk, renderKampanya } = await import(pathToFileURL(resolve(ssrDir, "entry-server.js")).href);
 
-for (const [file, render] of [["dist/index.html", renderHome], ["dist/kvkk/index.html", renderKvkk]]) {
+for (const [file, render] of [["dist/index.html", renderHome], ["dist/kvkk/index.html", renderKvkk], ["dist/kampanya/index.html", renderKampanya]]) {
   const html = readFileSync(file, "utf8");
   if (!html.includes('<div id="root"></div>')) throw new Error(`#root bulunamadı: ${file}`);
   writeFileSync(file, html.replace('<div id="root"></div>', `<div id="root">${render()}</div>`));
