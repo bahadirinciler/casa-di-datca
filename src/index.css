@@ -20,7 +20,7 @@
 }
 
 @layer components {
-  .label { @apply font-sans text-[0.72rem] font-medium uppercase tracking-label; }
+  .label { @apply font-sans text-[0.88rem] font-medium tracking-[0.01em]; }
   .container-x { @apply mx-auto w-full max-w-[1500px] px-5 sm:px-10 lg:px-24; }
   /* Logodaki çiftlik çizimi: her bölümün ortasında, şeffaf filigran (kenarlara doğru silikleşir) */
   .farm-bg { position: relative; isolation: isolate; }

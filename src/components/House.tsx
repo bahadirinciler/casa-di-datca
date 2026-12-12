@@ -30,27 +30,26 @@ export default function House() {
             {st.p3}
           </Reveal>
 
-          <Reveal as="blockquote" className="mt-14 max-w-3xl">
-            <p className="font-display text-[clamp(1.7rem,2.6vw,2.6rem)] italic leading-[1.2] text-olive">
-              <span className="not-italic text-ink-soft">{st.quoteIntro}</span>
-              {st.quote}
-            </p>
+          <Reveal as="blockquote" className="my-16 max-w-3xl border-l border-ink/25 pl-6 sm:my-20 sm:pl-10">
+            <p className="text-[0.95rem] text-ink-soft">{st.quoteIntro}</p>
+            <p className="mt-3 font-display text-[clamp(1.8rem,2.8vw,2.8rem)] italic leading-[1.2] text-ink">{st.quote}</p>
           </Reveal>
-          <Reveal as="p" className={`${body} mt-8`}>
+          <Reveal as="p" className={body}>
             {st.closing}
           </Reveal>
-          <Reveal as="p" className="mt-8 font-display text-[1.9rem] italic leading-none text-ink">
+          {/* imza: el yazısı */}
+          <Reveal as="p" className="mt-8 font-script text-[2.6rem] leading-none text-ink">
             {st.sign}
           </Reveal>
 
-          <div className="mt-20 grid grid-cols-1 gap-12 border-t border-cream-line pt-14 sm:mt-24 sm:grid-cols-3">
+          <dl className="mt-20 grid grid-cols-3 border-t border-ink/15 sm:mt-24">
             {statNumbers.map((n, i) => (
-              <Reveal key={n} delay={i * 120}>
-                <p className="font-display text-[clamp(4.5rem,7vw,7rem)] leading-none text-olive">{n}</p>
-                <p className="label mt-6 text-ink-soft">{st.stats[i]}</p>
-              </Reveal>
+              <div key={n} className={`flex flex-col-reverse justify-end pt-8 ${i > 0 ? "border-l border-ink/15 pl-5 sm:pl-10" : ""}`}>
+                <dt className="mt-3 text-[0.9rem] text-ink-soft">{st.stats[i]}</dt>
+                <dd className="font-display text-[clamp(2.6rem,4.2vw,4rem)] leading-none text-ink">{n}</dd>
+              </div>
             ))}
-          </div>
+          </dl>
         </div>
       </div>
 
