@@ -17,7 +17,7 @@ export default function Faq() {
           <Reveal as="h2" className="mt-8 font-display text-[clamp(3rem,5.6vw,6rem)] leading-[0.95] tracking-tightest text-ink">
             {f.title1}
             <br />
-            <em className="text-olive">{f.title2}</em>
+            <em>{f.title2}</em>
           </Reveal>
         </div>
 
@@ -27,7 +27,7 @@ export default function Faq() {
               <details className="group">
                 <summary className="focus-ring flex cursor-pointer list-none items-center justify-between gap-6 py-7 transition-opacity hover:opacity-70 active:opacity-50 [&::-webkit-details-marker]:hidden">
                   <span className="font-display text-[clamp(1.5rem,2.2vw,2.1rem)] leading-tight tracking-tight text-ink">{item.q}</span>
-                  <Plus className="h-5 w-5 shrink-0 text-olive transition-transform duration-300 ease-soft group-open:rotate-45" strokeWidth={1.5} aria-hidden />
+                  <Plus className="h-5 w-5 shrink-0 text-ink-soft transition-transform duration-300 ease-soft group-open:rotate-45" strokeWidth={1.5} aria-hidden />
                 </summary>
                 <p className="max-w-2xl pb-8 text-[1rem] leading-[1.7] text-ink-soft">
                   {item.a}
