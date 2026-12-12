@@ -169,7 +169,9 @@ const tr = {
   },
 
   rooms: {
-    label: "02 — Odalar • İtalya Koleksiyonu",
+    label: "İtalya Koleksiyonu",
+    railPrev: "Önceki odalar",
+    railNext: "Sonraki odalar",
     title1: "Her odada",
     title2: "İtalya'dan bir durak.",
     alt: (name: string) => `${name} odası`,
@@ -465,7 +467,9 @@ const en: Dict = {
   },
 
   rooms: {
-    label: "02 — Rooms • The Italy Collection",
+    label: "The Italy Collection",
+    railPrev: "Previous rooms",
+    railNext: "Next rooms",
     title1: "A stop from Italy",
     title2: "in every room.",
     alt: (name) => `${name} room`,
@@ -759,7 +763,9 @@ const it: Dict = {
   },
 
   rooms: {
-    label: "02 — Camere • La Collezione Italia",
+    label: "La Collezione Italia",
+    railPrev: "Camere precedenti",
+    railNext: "Camere successive",
     title1: "Una tappa d'Italia",
     title2: "in ogni camera.",
     alt: (name) => `Camera ${name}`,
@@ -1055,7 +1061,9 @@ const ru: Dict = {
   },
 
   rooms: {
-    label: "02 — Номера • Итальянская коллекция",
+    label: "Итальянская коллекция",
+    railPrev: "Предыдущие номера",
+    railNext: "Следующие номера",
     title1: "Частичка Италии",
     title2: "в каждом номере.",
     alt: (name) => `Номер ${name}`,

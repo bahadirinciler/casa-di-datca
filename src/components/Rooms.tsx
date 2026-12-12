@@ -1,81 +1,99 @@
-import { useState } from "react";
-import { ArrowRight } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import Reveal from "./Reveal";
 import { useLang } from "../i18n/LanguageContext";
 import { rooms } from "../data/rooms";
 import { roomHref } from "../lib/roomRoute";
 
 /**
- * 02 — Odalar • İtalya Koleksiyonu: solda yapışkan dikey görsel, sağda Romen rakamlı liste.
- * Üzerine gelince soldaki görsel o odaya geçer; tıklayınca oda sayfası (RoomDetailView) açılır.
- * Mobilde her odanın görseli listede kendi satırında görünür. Veriler: src/data/rooms.ts
+ * Odalar • İtalya Koleksiyonu: yatay kaydırılan oda şeridi. Her kart dikey (4:5) fotoğraf, oda adı,
+ * m² / kişi / manzara ve kısa açıklama; tıklayınca oda sayfası (RoomDetailView) açılır.
+ * Masaüstünde sağ üstte önceki/sonraki okları; mobilde parmakla kaydırılır. Veriler: src/data/rooms.ts
  */
 export default function Rooms() {
   const { t, lang } = useLang();
-  const [active, setActive] = useState(rooms[0].id);
+  const rail = useRef<HTMLUListElement>(null);
+  const [edge, setEdge] = useState({ start: true, end: false });
+
+  useEffect(() => {
+    const el = rail.current;
+    if (!el) return;
+    const update = () =>
+      setEdge({ start: el.scrollLeft < 8, end: el.scrollLeft + el.clientWidth > el.scrollWidth - 8 });
+    update();
+    el.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => {
+      el.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
+  }, []);
+
+  const step = (dir: 1 | -1) => {
+    const el = rail.current;
+    const card = el?.querySelector("li");
+    if (!el || !card) return;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    el.scrollBy({ left: dir * (card.getBoundingClientRect().width + 24) * 2, behavior: reduce ? "auto" : "smooth" });
+  };
+
+  const arrow =
+    "focus-ring grid h-12 w-12 place-items-center rounded-full border border-ink/20 text-ink transition-colors duration-300 hover:border-ink hover:bg-ink hover:text-cream disabled:pointer-events-none disabled:opacity-30";
 
   return (
-    <section id="odalar" className="farm-bg scroll-mt-20 bg-cream-sand py-28 sm:py-40">
-      <div className="container-x grid gap-14 lg:grid-cols-12 lg:gap-10">
-        <div className="hidden lg:col-span-5 lg:block">
-          <div className="relative aspect-[4/5] overflow-hidden bg-cream-line lg:sticky lg:top-28">
-            {rooms.map((r) => {
-              const on = active === r.id;
-              const cls = `absolute inset-0 h-full w-full transition-[opacity,transform] duration-700 ease-soft ${on ? "scale-100 opacity-100" : "scale-[1.03] opacity-0"}`;
-              return r.cover ? (
-                <img key={r.id} src={r.cover} alt={t.rooms.alt(r.name)} loading="lazy" className={`${cls} object-cover`} />
-              ) : (
-                <div key={r.id} className={`${cls} grid place-items-center bg-cream-line text-center`} aria-hidden={!on}>
-                  <div>
-                    <p className="font-display text-[3.5rem] leading-none text-olive">{r.romanNumeral}</p>
-                    <p className="mt-4 font-display text-[2.4rem] leading-none text-ink">{r.name}</p>
-                    <p className="label mt-6 text-ink-soft">{t.rooms.soon}</p>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-
-        <div className="lg:col-span-6 lg:col-start-7">
-          <p className="label text-ink-soft">{t.rooms.label}</p>
-          <Reveal as="h2" className="mt-8 font-display text-[clamp(3.2rem,6vw,6.6rem)] leading-[0.95] tracking-tightest text-ink">
+    <section id="odalar" className="scroll-mt-20 bg-cream-sand py-28 sm:py-40">
+      <div className="container-x flex items-end justify-between gap-10">
+        <div>
+          <p className="text-[0.95rem] text-ink-soft">{t.rooms.label}</p>
+          <Reveal as="h2" className="mt-5 font-display text-[clamp(2.8rem,5.4vw,5.8rem)] leading-[0.98] tracking-tightest text-ink">
             {t.rooms.title1}
             <br />
-            <em className="text-olive">{t.rooms.title2}</em>
+            <em>{t.rooms.title2}</em>
           </Reveal>
-
-          <ul className="mt-16 border-t border-cream-line">
-            {rooms.map((r) => (
-              <li key={r.id} className="border-b border-cream-line">
-                <a
-                  href={roomHref(r.slug)}
-                  onMouseEnter={() => setActive(r.id)}
-                  onFocus={() => setActive(r.id)}
-                  aria-label={t.rooms.openAria(r.name)}
-                  className="focus-ring group grid w-full grid-cols-[3rem_1fr] gap-x-4 py-7 text-left transition-opacity active:opacity-70 sm:grid-cols-[5rem_1fr_auto] lg:grid-cols-[3.5rem_1fr_auto] lg:py-4"
-                >
-                  <span className={`font-display text-2xl transition-colors lg:text-xl ${active === r.id ? "text-olive" : "text-ink-mute"}`}>{r.romanNumeral}</span>
-                  <span className="min-w-0">
-                    <span className="block font-display text-[clamp(2.1rem,3.2vw,3.2rem)] leading-none tracking-tight text-ink transition-transform lg:text-[clamp(1.6rem,2.1vw,2.2rem)] duration-500 ease-soft group-hover:translate-x-1.5">
-                      {r.name}
-                    </span>
-                    <span className="mt-3 block max-w-md text-[0.98rem] leading-[1.7] text-ink-soft lg:mt-1.5 lg:max-w-xl lg:text-[0.9rem] lg:leading-[1.55]">{r.shortDesc[lang]}</span>
-                    {r.cover && <img src={r.cover} alt="" loading="lazy" className="mt-5 aspect-[16/10] w-full max-w-sm object-cover lg:hidden" />}
-                  </span>
-                  <span className="col-start-2 mt-4 flex items-end justify-between gap-4 sm:col-start-3 sm:row-start-1 sm:mt-0 sm:flex-col sm:items-end">
-                    <span className="label pt-2 text-ink-soft">{r.capacity ? t.rooms.people(r.capacity) : ""}</span>
-                    <span className="inline-flex items-center gap-1.5 whitespace-nowrap text-[0.7rem] font-semibold uppercase tracking-[0.14em] text-olive-forest">
-                      {t.rooms.explore}
-                      <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 ease-spring group-hover:translate-x-1" strokeWidth={1.75} aria-hidden />
-                    </span>
-                  </span>
-                </a>
-              </li>
-            ))}
-          </ul>
+        </div>
+        <div className="hidden shrink-0 gap-3 md:flex">
+          <button type="button" onClick={() => step(-1)} disabled={edge.start} aria-label={t.rooms.railPrev} className={arrow}>
+            <ArrowLeft className="h-5 w-5" strokeWidth={1.5} />
+          </button>
+          <button type="button" onClick={() => step(1)} disabled={edge.end} aria-label={t.rooms.railNext} className={arrow}>
+            <ArrowRight className="h-5 w-5" strokeWidth={1.5} />
+          </button>
         </div>
       </div>
+
+      {/* şerit: kenar boşluğu container-x ile aynı hizadan başlar, sağa doğru taşar */}
+      <ul
+        ref={rail}
+        className="mt-14 flex snap-x snap-mandatory gap-6 overflow-x-auto scroll-px-5 px-5 pb-4 [scrollbar-width:none] sm:mt-20 sm:scroll-px-10 sm:px-10 lg:scroll-px-24 lg:px-24 min-[1500px]:scroll-px-[calc((100vw-1500px)/2+6rem)] min-[1500px]:px-[calc((100vw-1500px)/2+6rem)] [&::-webkit-scrollbar]:hidden"
+      >
+        {rooms.map((r) => {
+          const meta = [r.sizeSqm ? `${r.sizeSqm} m²` : "", r.capacity ? t.rooms.people(r.capacity) : "", r.view?.[lang] ?? ""].filter(Boolean);
+          return (
+            <li key={r.id} className="w-[78vw] shrink-0 snap-start sm:w-[44vw] lg:w-[28vw] xl:w-[22vw] min-[1500px]:w-[330px]">
+              <a href={roomHref(r.slug)} aria-label={t.rooms.openAria(r.name)} className="focus-ring group block">
+                <div className="aspect-[4/5] overflow-hidden bg-cream-line">
+                  {r.cover ? (
+                    <img
+                      src={r.cover}
+                      alt={t.rooms.alt(r.name)}
+                      loading="lazy"
+                      className="h-full w-full object-cover transition-transform duration-[1200ms] ease-soft group-hover:scale-[1.04]"
+                    />
+                  ) : (
+                    <div className="grid h-full place-items-center text-ink-soft">{t.rooms.soon}</div>
+                  )}
+                </div>
+                <h3 className="mt-6 font-display text-[2rem] leading-none tracking-tight text-ink">{r.name}</h3>
+                <p className="mt-3 text-[0.88rem] text-ink-soft">{meta.join(", ")}</p>
+                <p className="mt-3 line-clamp-2 text-[0.95rem] leading-[1.6] text-ink-soft">{r.shortDesc[lang]}</p>
+                <span className="mt-5 inline-block border-b border-ink/30 pb-0.5 text-[0.92rem] text-ink transition-colors duration-300 group-hover:border-ink">
+                  {t.rooms.explore}
+                </span>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
     </section>
   );
 }
