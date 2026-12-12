@@ -237,7 +237,7 @@ const tr = {
   },
 
   terra: {
-    label: "Terra di Datça: Topraktan fırına, fırından sofraya",
+    label: "Terra di Datça Ristorante Italiano",
     title1: "Topraktan fırına, fırından sofraya:",
     title2: "Datça'da bir İtalyan.",
     text: "Kendi bahçemizde özenle yetiştirdiğimiz doğal ürünleri ve Datça'nın yerel mahsullerini, İtalya'nın köklü mutfak geleneğiyle buluşturuyoruz. Topraktan sofraya uzanan bu yolculukta; odun ateşinde pişen İtalyan lezzetlerimiz, el yapımı taze makarnalarımız ve seçkin Ege–İtalyan şaraplarımızla unutulmaz dost sofraları kuruyoruz.",
@@ -247,7 +247,7 @@ const tr = {
   },
 
   yogga: {
-    label: "Yoga Mia: Esenlik & Yoga",
+    label: "Yoga Mia",
     title1: "Vadiye karşı dinginlik,",
     title2: "gün doğumunda nefes.",
     text: "Vadi ve havuz manzarasına hâkim 30 kişilik ferah yoga salonumuz Yoga Mia, inziva grupları ve dinginlik arayan misafirlerimiz için tasarlandı. Sabahın ilk ışıklarıyla terasta gün doğumuna karşı yapılan pratiklerle doğanın ritmine uyumlanın. Salonumuz konaklayan tüm misafirlerimize ücretsizdir; 20 takım mat, blok ve yoga yastığı sizi hazır bekler.",
@@ -535,7 +535,7 @@ const en: Dict = {
   },
 
   terra: {
-    label: "Terra di Datça: From soil to oven, from oven to table",
+    label: "Terra di Datça Ristorante Italiano",
     title1: "From soil to oven, from oven to table:",
     title2: "an Italian in Datça.",
     text: "We bring the natural produce we lovingly grow in our own garden and Datça's local harvest together with Italy's deep-rooted culinary tradition. On this journey from soil to table, we set unforgettable tables among friends with Italian dishes cooked over a wood fire, fresh handmade pasta and fine Aegean–Italian wines.",
@@ -545,7 +545,7 @@ const en: Dict = {
   },
 
   yogga: {
-    label: "Yoga Mia: Wellness & Yoga",
+    label: "Yoga Mia",
     title1: "Stillness facing the valley,",
     title2: "breath at sunrise.",
     text: "Overlooking the valley and the pool, Yoga Mia, our airy yoga studio for 30, was designed for retreat groups and for guests in search of calm. Attune to nature's rhythm with practice on the terrace, facing the sunrise in the first light of morning. The studio is free for all our hotel guests, with 20 sets of mats, blocks and yoga cushions ready for you.",
@@ -831,7 +831,7 @@ const it: Dict = {
   },
 
   terra: {
-    label: "Terra di Datça: Dalla terra al forno, dal forno alla tavola",
+    label: "Terra di Datça Ristorante Italiano",
     title1: "Dalla terra al forno, dal forno alla tavola:",
     title2: "un'italiana a Datça.",
     text: "Uniamo i prodotti naturali che coltiviamo con cura nel nostro orto e i raccolti locali di Datça alla grande tradizione culinaria italiana. In questo viaggio dalla terra alla tavola, apparecchiamo indimenticabili tavolate tra amici con sapori italiani cotti sul fuoco di legna, pasta fresca fatta a mano e pregiati vini egei e italiani.",
@@ -841,7 +841,7 @@ const it: Dict = {
   },
 
   yogga: {
-    label: "Yoga Mia: Benessere & Yoga",
+    label: "Yoga Mia",
     title1: "Quiete di fronte alla valle,",
     title2: "respiro all'alba.",
     text: "Affacciata sulla valle e sulla piscina, Yoga Mia, la nostra luminosa sala yoga da 30 persone, è pensata per gruppi in ritiro e per gli ospiti in cerca di quiete. Sintonizzatevi con il ritmo della natura praticando in terrazza, di fronte all'alba, alle prime luci del mattino. La sala è gratuita per tutti i nostri ospiti, con 20 set di tappetini, blocchi e cuscini da yoga pronti per voi.",
@@ -1129,7 +1129,7 @@ const ru: Dict = {
   },
 
   terra: {
-    label: "Terra di Datça: Из земли в печь, из печи на стол",
+    label: "Terra di Datça Ristorante Italiano",
     title1: "Из земли в печь, из печи на стол —",
     title2: "Италия в Датче.",
     text: "Мы соединяем натуральные продукты, которые с любовью выращиваем в собственном саду, и местный урожай Датчи с давней кулинарной традицией Италии. На этом пути с грядки на стол мы накрываем незабываемые дружеские столы: итальянские блюда, приготовленные на дровах, свежая паста ручной работы и изысканные эгейско-итальянские вина.",
@@ -1139,7 +1139,7 @@ const ru: Dict = {
   },
 
   yogga: {
-    label: "Yoga Mia: Велнес и йога",
+    label: "Yoga Mia",
     title1: "Покой с видом на долину,",
     title2: "дыхание на рассвете.",
     text: "Просторный зал для йоги Yoga Mia на 30 человек с видом на долину и бассейн создан для ретрит-групп и гостей, которые ищут тишины. Настройтесь на ритм природы во время практик на террасе — навстречу восходу, в первых лучах утра. Зал бесплатен для всех гостей отеля: вас ждут 20 комплектов ковриков, блоков и подушек для йоги.",
