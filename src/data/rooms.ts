@@ -153,7 +153,7 @@ export const rooms: Room[] = [
     capacity: 2,
     sizeSqm: 15,
     beds: { double: 1, single: 0, sofa: 0 },
-    view: { tr: "Avlu manzarası", en: "Courtyard view", it: "Vista sul cortile", ru: "Вид на внутренний дворик" },
+    view: { tr: "Dağ manzarası", en: "Mountain view", it: "Vista sulle montagne", ru: "Вид на горы" },
     outdoor: { tr: "Yok", en: "None", it: "No", ru: "Нет" },
     extras: null,
     shortDesc: {

@@ -20,7 +20,7 @@ const ruAge = (n: number) => (n === 0 ? "до 1 года" : `${n} ${ruYears(n)}`
 
 const tr = {
   langName: "Türkçe",
-  season: "Mayıs – Kasım",
+  season: "1 Mayıs – 30 Ekim",
 
   nav: {
     story: "Hikâyemiz",
@@ -102,7 +102,7 @@ const tr = {
 
   replies: {
     availability:
-      "Memnuniyetle! Giriş–çıkış tarihlerinizi ve kişi sayısını yazın ya da kutudaki takvim simgesinden seçin. Güncel müsaitlik ve fiyatı WhatsApp'tan birkaç dakika içinde iletelim. Casa di Datça Mayıs – Kasım arasında açık.",
+      "Memnuniyetle! Giriş–çıkış tarihlerinizi ve kişi sayısını yazın ya da kutudaki takvim simgesinden seçin. Güncel müsaitlik ve fiyatı WhatsApp'tan birkaç dakika içinde iletelim. Casa di Datça 1 Mayıs – 30 Ekim arasında açık.",
     bays: "Datça yarımadasında koylar, gezi rotaları ve o günün rüzgâr durumuna göre öneriler için WhatsApp'taki inciler.ai'ye yazın; size uygun planı birlikte çıkaralım.",
     house:
       "Casa di Datça, selvi ve zeytin ağaçları arasında taş bir evde on iki odalı butik bir otel; her oda bir İtalyan şehrinin ya da gölünün adını taşıyor. Bahçede İtalyan restoranımız Terra di Datça, sabahları Yoga Mia yoga seansları var. ",
@@ -316,7 +316,7 @@ export type Dict = typeof tr;
 
 const en: Dict = {
   langName: "English",
-  season: "May – November",
+  season: "1 May – 30 October",
 
   nav: {
     story: "Our Story",
@@ -398,7 +398,7 @@ const en: Dict = {
 
   replies: {
     availability:
-      "With pleasure! Write your check-in and check-out dates and the number of guests, or pick them with the calendar icon in the box. We'll send current availability and rates on WhatsApp within minutes. Casa di Datça is open from May to November.",
+      "With pleasure! Write your check-in and check-out dates and the number of guests, or pick them with the calendar icon in the box. We'll send current availability and rates on WhatsApp within minutes. Casa di Datça is open from 1 May to 30 October.",
     bays: "For bays, day-trip routes and suggestions based on the day's wind, write to inciler.ai on WhatsApp and we'll plan the right day for you together.",
     house:
       "Casa di Datça is a twelve-room boutique hotel in a stone house among cypress and olive trees; each room is named after an Italian town or lake. In the garden you'll find our Italian restaurant Terra di Datça, and Yoga Mia yoga sessions in the mornings. ",
@@ -610,7 +610,7 @@ const en: Dict = {
 
 const it: Dict = {
   langName: "Italiano",
-  season: "maggio – novembre",
+  season: "1 maggio – 30 ottobre",
 
   nav: {
     story: "La nostra storia",
@@ -692,7 +692,7 @@ const it: Dict = {
 
   replies: {
     availability:
-      "Con piacere! Scrivi le date di arrivo e partenza e il numero di ospiti, oppure sceglile con l'icona del calendario nel riquadro. Ti invieremo disponibilità e prezzi aggiornati su WhatsApp in pochi minuti. Casa di Datça è aperta da maggio a novembre.",
+      "Con piacere! Scrivi le date di arrivo e partenza e il numero di ospiti, oppure sceglile con l'icona del calendario nel riquadro. Ti invieremo disponibilità e prezzi aggiornati su WhatsApp in pochi minuti. Casa di Datça è aperta dal 1 maggio al 30 ottobre.",
     bays: "Per baie, itinerari e consigli in base al vento del giorno, scrivi a inciler.ai su WhatsApp: prepareremo insieme il programma più adatto a te.",
     house:
       "Casa di Datça è un boutique hotel di dodici camere in una casa di pietra tra cipressi e ulivi; ogni camera porta il nome di una città o di un lago italiano. In giardino c'è il nostro ristorante italiano Terra di Datça e, al mattino, le sessioni di yoga di Yoga Mia. ",
@@ -904,7 +904,7 @@ const it: Dict = {
 
 const ru: Dict = {
   langName: "Русский",
-  season: "с мая по ноябрь",
+  season: "с 1 мая по 30 октября",
 
   nav: {
     story: "Наша история",
@@ -988,7 +988,7 @@ const ru: Dict = {
 
   replies: {
     availability:
-      "С удовольствием! Напишите даты заезда и выезда и количество гостей или выберите их с помощью значка календаря. Мы пришлём актуальную информацию о наличии мест и ценах в WhatsApp в течение нескольких минут. Casa di Datça открыт с мая по ноябрь.",
+      "С удовольствием! Напишите даты заезда и выезда и количество гостей или выберите их с помощью значка календаря. Мы пришлём актуальную информацию о наличии мест и ценах в WhatsApp в течение нескольких минут. Casa di Datça открыт с 1 мая по 30 октября.",
     bays: "Чтобы узнать о бухтах, маршрутах и о том, куда лучше поехать с учётом сегодняшнего ветра, напишите inciler.ai в WhatsApp — вместе подберём подходящий план.",
     house:
       "Casa di Datça — бутик-отель на двенадцать номеров в каменном доме среди кипарисов и олив; каждый номер назван в честь итальянского города или озера. В саду работает наш итальянский ресторан Terra di Datça, а по утрам проходят занятия йогой Yoga Mia. ",
