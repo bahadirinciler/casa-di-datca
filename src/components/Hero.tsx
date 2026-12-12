@@ -1,61 +1,48 @@
-import { useRef } from "react";
 import { siteConfig } from "../config/siteConfig";
-import { useAlignLead } from "../lib/useAlignLead";
 import { useLang } from "../i18n/LanguageContext";
 import BookingBar from "./BookingBar";
 
 /**
- * Panoramik sinema şeridi ana görsel (üzerine kutu binmez); altında krem zeminde ortalı inciler.ai konsolu,
- * onun altında başlık. Mobilde ayrı, daha basık kadraj kullanılır.
+ * Tam ekran ana fotoğraf; başlık fotoğrafın sol altında, açık tonda. Rezervasyon kartı fotoğrafın alt kenarına
+ * yarı biner. Giriş paragrafı altta, sakin bir serif giriş cümlesi olarak durur. Mobilde ayrı, daha basık kadraj.
  */
 export default function Hero() {
-  const { t, lang } = useLang();
-  const line1 = useRef<HTMLSpanElement>(null);
-  const accent = useRef<HTMLSpanElement>(null);
-  const lead = useRef<HTMLParagraphElement>(null);
-  useAlignLead(line1, accent, lead, [lang]);
+  const { t } = useLang();
   return (
     <section id="top" className="bg-cream pt-20 lg:pt-28">
-      <div className="relative">
-        {/* geniş kadraj: dağ, deniz ve gökyüzü üstte; altta ana bina girişi ve avlu görünür */}
-        <div className="relative isolate overflow-hidden">
-          {/* mobilde ayrı, daha basık kadraj: ev, vadi, dağ ve deniz birlikte görünsün */}
-          <picture>
-            <source media="(max-width: 639px)" srcSet="img/hero-mobil.jpg" />
-            <img
-              src={siteConfig.heroImage}
-              alt={t.hero.alt}
-              className="aspect-[16/11] w-full object-cover object-bottom sm:aspect-[2801/1376]"
-              fetchPriority="high"
-            />
-          </picture>
-        </div>
+      <div className="relative isolate overflow-hidden">
+        <picture>
+          <source media="(max-width: 639px)" srcSet="img/hero-mobil.jpg" />
+          <img
+            src={siteConfig.heroImage}
+            alt={t.hero.alt}
+            className="h-[min(78svh,640px)] min-h-[440px] w-full object-cover object-[50%_80%] sm:h-[calc(100svh-5rem)] sm:max-h-[980px] lg:h-[calc(100svh-7rem)]"
+            fetchPriority="high"
+          />
+        </picture>
+        {/* başlığın okunması için yalnızca alt kısımda yumuşak koyulaşma */}
+        <div aria-hidden className="absolute inset-0 bg-[linear-gradient(to_top,rgba(24,27,17,0.72)_0%,rgba(24,27,17,0.35)_32%,rgba(24,27,17,0)_58%)]" />
 
-        {/* rezervasyon çubuğu: büyük ekranda (≥1280px) fotoğrafın ortasındaki tarla bandına oturur; daha küçük ekranda fotoğrafın altında */}
-        <div className="relative z-20 bg-[#F9F7F2] py-10 md:py-12 xl:absolute xl:inset-x-0 xl:top-[25%] xl:bg-transparent xl:py-0">
-          <div className="container-x">
-            <BookingBar />
-          </div>
-        </div>
-      </div>
-
-      <div className="container-x flex flex-col gap-8 pb-24 pt-10 sm:pb-32 sm:pt-12 lg:pt-16 lg:flex-row-reverse lg:items-start lg:justify-between lg:gap-20">
-        <div className="lg:shrink-0 lg:text-right">
-          <p className="label mb-6 text-ink-soft">{t.hero.eyebrow}</p>
-          <h1 className="font-display leading-[0.88] tracking-tightest text-ink">
-            <span ref={line1} className="block text-[clamp(3.8rem,7.5vw,8rem)]">{t.hero.line1}</span>
-            <span className="block whitespace-nowrap text-[clamp(3.8rem,7.5vw,8rem)] italic text-olive">
+        <div className="container-x absolute inset-x-0 bottom-0 pb-10 sm:pb-24 xl:pb-32">
+          <p className="mb-4 text-[0.95rem] text-white/80 sm:mb-5">{t.hero.eyebrow}</p>
+          <h1 className="max-w-[14ch] font-display leading-[0.92] tracking-tightest text-white text-[clamp(3.2rem,8vw,8.5rem)] [text-shadow:0_2px_24px_rgba(20,22,14,0.35)]">
+            {t.hero.line1}{" "}
+            <span className="italic">
               {t.hero.line2.pre}
-              {/* el yazısı, İtalyan bayrağı renklerinde (yeşil–beyaz–kırmızı); beyaz kısım krem zeminde ince gölgeyle seçilir */}
-              <span ref={accent} className="-mx-[0.12em] inline-block bg-[linear-gradient(100deg,#2F8A4A_0%,#2F8A4A_40%,#FBFAF5_47%,#FBFAF5_62%,#C8323B_70%,#C8323B_100%)] bg-clip-text px-[0.12em] pb-[0.08em] -mt-[0.25em] pt-[0.5em] align-[-0.06em] font-script text-[1.25em] not-italic leading-[0.9] tracking-normal text-transparent [filter:drop-shadow(0_0_0.6px_rgba(47,49,33,0.55))_drop-shadow(0_2px_3px_rgba(47,49,33,0.18))]">
-                {t.hero.line2.accent}
-              </span>
+              {t.hero.line2.accent}
               {t.hero.line2.post}
             </span>
           </h1>
         </div>
-        {/* geniş ekranda: sayfanın sol hizasından başlar, ilk satırın üstü "D"nin üstüyle, son satırın tabanı "İtalyan"ın tabanıyla hizalı (useAlignLead) */}
-        <p ref={lead} className="max-w-sm text-[1.05rem] leading-[1.7] text-ink-soft lg:min-w-0 lg:max-w-none lg:flex-1">
+      </div>
+
+      {/* rezervasyon kartı: sm ve üstünde fotoğrafın alt kenarına yarı biner */}
+      <div className="relative z-20 px-5 pt-6 sm:-mt-14 sm:px-10 sm:pt-0 xl:-mt-16">
+        <BookingBar />
+      </div>
+
+      <div className="container-x pb-24 pt-16 sm:pb-32 sm:pt-24">
+        <p className="mx-auto max-w-[34ch] text-center font-display text-[clamp(1.55rem,2.6vw,2.4rem)] leading-[1.3] text-ink">
           {t.hero.lead}
         </p>
       </div>

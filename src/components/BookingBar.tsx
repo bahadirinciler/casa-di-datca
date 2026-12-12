@@ -16,16 +16,16 @@ const fmtDate = (s: string, locale: string) =>
   new Date(s + "T12:00:00").toLocaleDateString(locale, { day: "numeric", month: "long", year: "numeric" });
 
 const field =
-  "focus-ring block h-11 w-full min-w-0 max-w-full cursor-pointer rounded-lg border border-olive-forest/20 bg-white px-3 text-[16px] text-ink transition-[border-color] duration-200 hover:border-olive/50 sm:text-[0.9rem] [color-scheme:light] [&::-webkit-date-and-time-value]:min-h-[1.5em] [&::-webkit-date-and-time-value]:text-left xl:border-white/80";
+  "focus-ring block h-11 w-full min-w-0 max-w-full cursor-pointer rounded-lg border border-olive-forest/20 bg-white px-3 text-[16px] text-ink transition-[border-color] duration-200 hover:border-olive/50 sm:text-[0.9rem] [color-scheme:light] [&::-webkit-date-and-time-value]:min-h-[1.5em] [&::-webkit-date-and-time-value]:text-left";
 
 function Field({ id, icon, label, children }: { id: string; icon: ReactNode; label: string; children: ReactNode }) {
   return (
     <div className="min-w-0">
       <label
         htmlFor={id}
-        className="mb-1.5 flex cursor-pointer items-center gap-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.1em] text-ink-soft xl:text-white xl:[text-shadow:0_1px_2px_rgba(30,35,20,0.4)]"
+        className="mb-1.5 flex cursor-pointer items-center gap-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.1em] text-ink-soft"
       >
-        <span className="text-olive-forest xl:text-white">{icon}</span>
+        <span className="text-olive-forest">{icon}</span>
         {label}
       </label>
       {children}
@@ -70,12 +70,12 @@ export default function BookingBar() {
       <form
         onSubmit={submit}
         aria-label={b.aria}
-        className="rounded-2xl border border-olive-forest/35 bg-[#F4F1EA] p-4 shadow-lg md:p-5 xl:border-white/75 xl:bg-[#7F8A5E]/20 xl:shadow-[0_20px_50px_-28px_rgba(38,44,24,0.45)] xl:backdrop-blur-[6px]"
+        className="rounded-[4px] border border-ink/10 bg-white p-4 shadow-[0_30px_60px_-30px_rgba(36,40,26,0.35)] md:p-6"
       >
         <div className="grid grid-cols-2 items-end gap-x-2 gap-y-3 sm:gap-x-3 md:grid-cols-4 xl:grid-cols-[auto_minmax(0,1.1fr)_minmax(0,1.1fr)_minmax(0,1fr)_minmax(0,1fr)_auto]">
           <div className="col-span-2 md:col-span-4 xl:col-span-1 xl:max-w-[11.5rem] xl:self-center xl:pr-1">
-            <p className="font-display text-[1.45rem] leading-none text-ink xl:text-white xl:[text-shadow:0_1px_3px_rgba(30,35,20,0.45)]">{b.title}</p>
-            <p className="mt-1.5 text-[0.78rem] text-ink-soft xl:text-white/90 xl:[text-shadow:0_1px_2px_rgba(30,35,20,0.4)]">{b.sub}</p>
+            <p className="font-display text-[1.45rem] leading-none text-ink">{b.title}</p>
+            <p className="mt-1.5 text-[0.78rem] text-ink-soft">{b.sub}</p>
           </div>
           <Field id="bk-in" icon={<CalendarDays className="h-3.5 w-3.5" strokeWidth={1.75} />} label={c.checkin}>
             <input
@@ -122,7 +122,7 @@ export default function BookingBar() {
             </select>
           </Field>
           {children > 0 && (
-            <div className="col-span-2 border-t border-olive-forest/15 pt-3 md:col-span-4 xl:order-last xl:col-span-full xl:border-white/30">
+            <div className="col-span-2 border-t border-olive-forest/15 pt-3 md:col-span-4 xl:order-last xl:col-span-full">
               <div className="grid grid-cols-2 items-end gap-x-2 gap-y-3 sm:gap-x-3 md:grid-cols-4">
                 {ages.map((a, i) => (
                   <Field key={i} id={`bk-age${i}`} icon={<Baby className="h-3.5 w-3.5" strokeWidth={1.75} />} label={c.childAge(i + 1)}>
@@ -145,7 +145,7 @@ export default function BookingBar() {
                   </Field>
                 ))}
               </div>
-              <p className="mt-2 text-[0.75rem] leading-snug text-ink-soft xl:text-white/90 xl:[text-shadow:0_1px_2px_rgba(30,35,20,0.4)]">
+              <p className="mt-2 text-[0.75rem] leading-snug text-ink-soft">
                 {c.ageHint}
               </p>
             </div>
@@ -159,7 +159,7 @@ export default function BookingBar() {
           </button>
         </div>
 
-        <p className="mt-3 text-center text-[0.78rem] leading-snug text-ink-soft xl:text-white/90 xl:[text-shadow:0_1px_2px_rgba(30,35,20,0.4)]">
+        <p className="mt-3 text-center text-[0.78rem] leading-snug text-ink-soft">
           {b.note}
           {onlineHref && (
             <>
@@ -172,8 +172,8 @@ export default function BookingBar() {
         </p>
 
         <LegalNote
-          className="px-2 pt-2.5 text-center text-ink-mute xl:text-white/85 xl:[text-shadow:0_1px_2px_rgba(30,35,20,0.35)]"
-          linkClassName="decoration-ink-mute/50 xl:decoration-white/60"
+          className="px-2 pt-2.5 text-center text-ink-mute"
+          linkClassName="decoration-ink-mute/50"
         />
       </form>
     </div>
