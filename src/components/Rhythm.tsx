@@ -7,8 +7,7 @@ export default function Rhythm() {
   return (
     <section className="bg-olive-deep py-28 text-cream sm:py-44">
       <div className="container-x">
-        <p className="label text-cream/60">{t.rhythm.label}</p>
-        <Reveal as="p" className="mt-10 max-w-6xl font-display text-[clamp(3rem,6.2vw,6.8rem)] leading-[1.02] tracking-tightest">
+        <Reveal as="p" className="max-w-6xl font-display text-[clamp(3rem,6.2vw,6.8rem)] leading-[1.02] tracking-tightest">
           {t.rhythm.a.trim()}
         </Reveal>
         {/* ikinci cümle: daha küçük, sağa yaslı italik; üstteki ana cümleden ayrışır */}

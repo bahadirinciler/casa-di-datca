@@ -14,7 +14,7 @@ const itemImages: ({ src: string; alt: (t: T) => string } | null)[] = [
   { src: "img/galeri/yoga.jpg", alt: (t) => t.yogga.alt }, // Yoga Mia Salonu
 ];
 
-/** fotoğraflı maddeler sırayla sol / sağ */
+/** fotoğraflı maddeler sırayla sol / sağ (numara yok: maddeler bir sıra değil) */
 const imageSide = (i: number) => (itemImages.slice(0, i).filter(Boolean).length % 2 === 0 ? "left" : "right");
 
 /** 03 — Deneyim: büyük başlık (2. satır 1. satırın ortasından başlar), ardından görsel + metin eşleşmeli 6 madde */
@@ -42,7 +42,7 @@ export default function Experience() {
           <span ref={line1} className="inline-block">
             {x.title1}
           </span>
-          <em className="block text-olive" style={{ paddingLeft: indent }}>
+          <em className="block" style={{ paddingLeft: indent }}>
             {x.title2}
           </em>
         </Reveal>
@@ -51,12 +51,10 @@ export default function Experience() {
         <div className="mt-20 space-y-24 sm:mt-28 sm:space-y-32">
           {x.items.map((it, i) => {
             const img = itemImages[i];
-            const num = String(i + 1).padStart(2, "0");
             if (!img) {
               return (
                 <Reveal key={i} className="mx-auto max-w-3xl border-y border-cream-line py-16 text-center sm:py-20">
-                  <p className="font-display text-2xl italic text-olive">{num}</p>
-                  <h3 className="mt-5 font-display text-[clamp(2.4rem,4.4vw,3.8rem)] leading-[1.02] tracking-tight text-ink">{it.title}</h3>
+                  <h3 className="font-display text-[clamp(2.4rem,4.4vw,3.8rem)] leading-[1.02] tracking-tight text-ink">{it.title}</h3>
                   <p className="mx-auto mt-6 max-w-xl text-[1.05rem] leading-[1.8] text-ink-soft">{it.text}</p>
                 </Reveal>
               );
@@ -70,9 +68,7 @@ export default function Experience() {
                   </div>
                 </Reveal>
                 <Reveal delay={120} className={`lg:col-span-5 ${flip ? "lg:order-1 lg:col-start-1" : ""}`}>
-                  <p className="font-display text-2xl italic text-olive">{num}</p>
-                  <h3 className="mt-4 font-display text-[clamp(2.2rem,3.4vw,3.2rem)] leading-[1.04] tracking-tight text-ink">{it.title}</h3>
-                  <div className="mt-6 h-px w-16 bg-olive/40" />
+                  <h3 className="font-display text-[clamp(2.2rem,3.4vw,3.2rem)] leading-[1.04] tracking-tight text-ink">{it.title}</h3>
                   <p className="mt-6 max-w-md text-[1.05rem] leading-[1.8] text-ink-soft">{it.text}</p>
                 </Reveal>
               </div>
