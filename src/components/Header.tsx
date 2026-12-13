@@ -55,7 +55,7 @@ export function TurizmlinkNavButton({ tone = "dark", className = "" }: { tone?: 
 
 export default function Header() {
   const { t } = useLang();
-  // 7 başlık, sayfadaki bölüm sırasıyla aynı (kampanyalar hero'daki inciler.ai kutusunda)
+  // 7 başlık, sayfadaki bölüm sırasıyla aynı
   const links: { href: string; label: string; sub?: string; lang?: string; external?: boolean; onClick?: () => void }[] = [
     { href: "#hikayemiz", label: t.nav.story },
     { href: "#odalar", label: t.nav.rooms },

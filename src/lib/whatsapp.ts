@@ -23,7 +23,7 @@ export function isMobileDevice() {
 
 /**
  * Mesajı WhatsApp'ta açar (mobil: uygulama; masaüstü: QR penceresi).
- * Varsayılan numara otelin hattıdır; inciler.ai için siteConfig.incilerWhatsappNumber verilir.
+ * Numara her zaman otelin hattıdır (inciler.ai de Casa di Datça Dijital Asistanı'nın adıdır, ayrı hat yoktur).
  */
 export function openWhatsApp(text: string, number: string = siteConfig.whatsappNumber) {
   if (isMobileDevice()) {

@@ -25,11 +25,6 @@ export const siteConfig = {
   /** Kartı kapatan ziyaretçi için o oturumda tekrar göstermemek üzere kullanılan sessionStorage anahtarı */
   turizmlinkPromoStorageKey: "cdd:turizmlink-promo-dismissed",
 
-  /** inciler.ai — menüdeki "Seyahat Rehberi" ve footer bağlantısı */
-  incilerAiUrl: "https://inciler.ai",
-  /** inciler.ai WhatsApp hattı (0543 501 89 76): Seyahat Rehberi düğmesi buraya hazır mesajla yazar. Otelin 0544 hattıyla karıştırılmaz. */
-  incilerWhatsappNumber: "905435018976",
-
   /**
    * SabeeApp online rezervasyon adresi. Doluysa hero'daki rezervasyon çubuğunda "WhatsApp'tan Fiyat Al"ın yanında
    * ikincil "Online Rezervasyon" bağlantısı çıkar (?checkin=YYYY-MM-DD&checkout=...&adults=..&children=..).

@@ -103,7 +103,7 @@ const tr = {
   replies: {
     availability:
       "Memnuniyetle! Giriş–çıkış tarihlerinizi ve kişi sayısını yazın ya da kutudaki takvim simgesinden seçin. Güncel müsaitlik ve fiyatı WhatsApp'tan birkaç dakika içinde iletelim. Casa di Datça 1 Mayıs – 30 Ekim arasında açık.",
-    bays: "Datça yarımadasında koylar, gezi rotaları ve o günün rüzgâr durumuna göre öneriler için WhatsApp'taki inciler.ai'ye yazın; size uygun planı birlikte çıkaralım.",
+    bays: "Datça yarımadasında koylar, gezi rotaları ve o günün rüzgâr durumuna göre öneriler için WhatsApp'tan Casa di Datça Dijital Asistanı'na (inciler.ai) yazın; size uygun planı birlikte çıkaralım.",
     house:
       "Casa di Datça, selvi ve zeytin ağaçları arasında taş bir evde on iki odalı butik bir otel; her oda bir İtalyan şehrinin ya da gölünün adını taşıyor. Bahçede İtalyan restoranımız Terra di Datça, sabahları Yoga Mia yoga seansları var. ",
     house360Soon: "12 odamızın fotoğraflarını ve detaylarını Odalar bölümünde inceleyebilir, size en uygun odayı seçmek için WhatsApp'tan bize yazabilirsiniz.",
@@ -257,18 +257,18 @@ const tr = {
   },
 
   guide: {
-    label: "Seyahat Rehberi: Powered by inciler.ai",
-    title1: "Kişisel Yapay Zeka Tatil Danışmanınız:",
+    label: "Seyahat Rehberi: Casa di Datça'dan ücretsiz",
+    title1: "Casa di Datça Dijital Asistanı:",
     title2: "inciler.ai",
-    text: "inciler.ai, Casa di Datça misafirlerine ücretsiz sunulan, 30'dan fazla dilde yazılı ve sesli hizmet veren yapay zeka destekli kişisel seyahat danışmanı projesidir. Rezervasyonunuz onaylandığı andan itibaren konaklama sürenize ve ilgi alanlarınıza özel günlük Datça rotaları oluşturur; rüzgâr durumuna göre en sakin koyları, tekne turlarını ve yerel lezzet duraklarını planlayıp telefonunuza özel program olarak iletir. inciler.ai'nin WhatsApp numarası **0543 501 89 76**'yı rehberinize **inciler.ai** olarak kaydettiğinizde, sadece Datça'da değil gelecekteki tüm seyahatlerinizde yanınızda olur.",
-    features: ["Kişiye Özel Günlük Rota & PDF Program", "Anlık Koy, Rüzgâr & Gastronomi Önerileri", "7/24 Yazılı & Sesli Çok Dilli Asistan"],
-    cta: "inciler.ai ile Tatil Planını Oluştur",
-    askMsg: "Merhaba inciler.ai, Datça tatilim için kişisel bir plan oluşturmak istiyorum.",
+    text: "inciler.ai, Casa di Datça Dijital Asistanımızın adıdır. Casa di Datça'yı seçen misafirlerimize ücretsiz kişisel seyahat danışmanlığı da verir: konaklama sürenize ve ilgi alanlarınıza göre günlük Datça rotaları önerir; rüzgâr durumuna göre en sakin koyları, tekne turlarını ve yerel lezzet duraklarını planlamanıza yardımcı olur. Otelin WhatsApp hattından (**0544 633 34 35**) birçok dilde yazabilirsiniz.",
+    features: ["Kişiye Özel Günlük Rota", "Koy, Rüzgâr & Gastronomi Önerileri", "7/24 Çok Dilli Asistan"],
+    cta: "Seyahat Planımı Oluştur",
+    askMsg: "Merhaba, Datça tatilim için kişisel bir seyahat planı oluşturmak istiyorum.",
     locLabel: "Konum",
   },
 
   location: {
-    label: "Seyahat Rehberi: inciler.ai",
+    label: "Seyahat Rehberi: Casa di Datça'dan ücretsiz",
     title1: "İki denizin",
     title2: "arasında.",
     text: "Ege ile Akdeniz'in buluştuğu Datça yarımadasında, 10 dönümlük bir vadide. Havalimanı ya da iskele transferi isterseniz sizin için fiyat alıp iletiyoruz.",
@@ -286,7 +286,7 @@ const tr = {
     title1: "Sıkça",
     title2: "sorulanlar.",
     items: (season: string) => [
-      { q: "Casa di Datça Dijital Asistanı ve inciler.ai nasıl yardımcı olur?", a: "Casa di Datça Dijital Asistanı; 7/24 oda müsaitliği, fiyat bilgisi, ödeme seçenekleri ve rezervasyon işlemlerinizde size anında yardımcı olur. Konaklamanız boyunca Datça'nın gizli koyları, restoranları ve size özel günlük gezi rotaları için ise ücretsiz kişisel seyahat asistanımız inciler.ai yanınızdadır." },
+      { q: "Casa di Datça Dijital Asistanı (inciler.ai) nasıl yardımcı olur?", a: "Casa di Datça Dijital Asistanı; 7/24 oda müsaitliği, fiyat bilgisi, ödeme seçenekleri ve rezervasyon işlemlerinizde size anında yardımcı olur. Ayrıca Datça'nın gizli koyları, restoranları ve size özel günlük gezi rotaları için ücretsiz seyahat danışmanlığı verir; adı inciler.ai'dir." },
       { q: "Ödeme ve iptal koşullarınız nelerdir?", a: "Kesin rezervasyon için ilk gece tutarında kapora alınır. Kredi kartına tek çekim ya da taksitle (taksitte vade farkı uygulanır), nakit veya havale ile ödeyebilirsiniz; yurt dışı kartlarda yalnızca tek çekim yapılabilir. Girişten 7 gün öncesine kadar iptal ücretsizdir; daha geç iptallerde ve gelinmediğinde kapora iade edilmez." },
       { q: "Odaları rezervasyon öncesinde detaylı inceleyebilir miyim?", a: "Evet, 12 odamızın tamamının fotoğraflarını ve özelliklerini Odalar bölümünden inceleyebilir; ihtiyaçlarınıza en uygun odayı seçmek için 7/24 aktif Casa di Datça Dijital Asistanımızdan destek alabilirsiniz." },
       { q: "Terra di Datça restoranı ve Yoga Mia salonu dışarıdan misafirlere açık mı?", a: "Terra di Datça 2027 sezonunda açılıyor; kahvaltımız burada, havuz başında servis edilir. Akşam yemeği ve dışarıdan misafir bilgilerini netleştiğinde burada paylaşacağız. Yoga Mia salonu otel misafirlerimize ücretsizdir ve konaklayan inziva gruplarına da hizmet verir." },
@@ -303,7 +303,7 @@ const tr = {
     season: "Sezon",
     contact: "İletişim",
     ecosystem: "Ekosistem",
-    inciler: "inciler.ai – Kişisel Datça Seyahat Asistanı",
+    inciler: "Casa di Datça Dijital Asistanı · inciler.ai",
     turizmlink: "Turizmlink.com – Butik Otel & UGC İş Birliği Platformu",
   },
   legal: {
@@ -401,7 +401,7 @@ const en: Dict = {
   replies: {
     availability:
       "With pleasure! Write your check-in and check-out dates and the number of guests, or pick them with the calendar icon in the box. We'll send current availability and rates on WhatsApp within minutes. Casa di Datça is open from 1 May to 30 October.",
-    bays: "For bays, day-trip routes and suggestions based on the day's wind, write to inciler.ai on WhatsApp and we'll plan the right day for you together.",
+    bays: "For bays, day-trip routes and suggestions based on the day's wind, write to the Casa di Datça Digital Assistant (inciler.ai) on WhatsApp and we'll plan the right day for you together.",
     house:
       "Casa di Datça is a twelve-room boutique hotel in a stone house among cypress and olive trees; each room is named after an Italian town or lake. In the garden you'll find our Italian restaurant Terra di Datça, and Yoga Mia yoga sessions in the mornings. ",
     house360Soon: "You can browse photos and details of all 12 rooms in the Rooms section, and write to us on WhatsApp for help choosing the right one.",
@@ -555,18 +555,18 @@ const en: Dict = {
   },
 
   guide: {
-    label: "Travel Guide: Powered by inciler.ai",
-    title1: "Your personal AI holiday advisor:",
+    label: "Travel Guide: free from Casa di Datça",
+    title1: "Casa di Datça Digital Assistant:",
     title2: "inciler.ai",
-    text: "inciler.ai is an AI-powered personal travel advisor offered free of charge to Casa di Datça guests, offering written and voice service in more than 30 languages. From the moment your booking is confirmed, it creates daily Datça routes tailored to the length of your stay and your interests; it plans the calmest bays for the day's wind, boat trips and local food stops, and sends them to your phone as a personal programme. Save inciler.ai's WhatsApp number **+90 543 501 89 76** in your contacts as **inciler.ai** and it will be with you not only in Datça but on all your future travels.",
-    features: ["Personal daily route & PDF programme", "Live bay, wind & food recommendations", "24/7 multilingual written & voice assistant"],
-    cta: "Create my holiday plan with inciler.ai",
-    askMsg: "Hello inciler.ai, I'd like to create a personal plan for my holiday in Datça.",
+    text: "inciler.ai is the name of our Casa di Datça Digital Assistant. It also gives our guests free personal travel advice: it suggests daily Datça routes tailored to the length of your stay and your interests, and helps you plan the calmest bays for the day's wind, boat trips and local food stops. Write to the hotel's WhatsApp line (**0544 633 34 35**) in many languages.",
+    features: ["Personal daily route", "Bay, wind & food recommendations", "24/7 multilingual assistant"],
+    cta: "Create my travel plan",
+    askMsg: "Hello, I'd like to create a personal travel plan for my holiday in Datça.",
     locLabel: "Location",
   },
 
   location: {
-    label: "Travel Guide: inciler.ai",
+    label: "Travel Guide: free from Casa di Datça",
     title1: "Between",
     title2: "two seas.",
     text: "In a ten-dönüm (≈1 ha) valley on the Datça peninsula, where the Aegean meets the Mediterranean. If you need an airport or ferry transfer, we are happy to get a quote for you.",
@@ -584,7 +584,7 @@ const en: Dict = {
     title1: "Frequently",
     title2: "asked.",
     items: (season) => [
-      { q: "How do the Casa di Datça Digital Assistant and inciler.ai help me?", a: "The Casa di Datça Digital Assistant helps you instantly, 24/7, with room availability, rate information, payment options and your booking. During your stay, our free personal travel assistant inciler.ai is by your side for Datça's hidden bays, restaurants and daily trip routes tailored to you." },
+      { q: "How does the Casa di Datça Digital Assistant (inciler.ai) help me?", a: "The Casa di Datça Digital Assistant helps you instantly, 24/7, with room availability, rate information, payment options and your booking. It also gives free travel advice on Datça's hidden bays, restaurants and daily trip routes tailored to you; its name is inciler.ai." },
       { q: "What are your payment and cancellation terms?", a: "A deposit equal to the first night is taken to confirm your booking. You can pay by card in a single payment or in instalments (instalments carry a surcharge), in cash or by bank transfer; foreign cards can be used for single payments only. Cancellation is free up to 7 days before arrival; for later cancellations and no-shows the deposit is non-refundable." },
       { q: "Can I take a detailed look at the rooms before booking?", a: "Yes, in the Rooms section you can browse the photos and features of all 12 of our rooms, and our Casa di Datça Digital Assistant, available 24/7, can help you choose the one that best suits your needs." },
       { q: "Are Terra di Datça and the Yoga Mia studio open to non-residents?", a: "Terra di Datça opens in the 2027 season; our breakfast is served here, by the pool. We will share details on dinner and outside guests here once they are confirmed. The Yoga Mia studio is free for our hotel guests and also hosts retreat groups staying with us." },
@@ -601,7 +601,7 @@ const en: Dict = {
     season: "Season",
     contact: "Contact",
     ecosystem: "Ecosystem",
-    inciler: "inciler.ai – Personal Datça Travel Assistant",
+    inciler: "Casa di Datça Digital Assistant · inciler.ai",
     turizmlink: "Turizmlink.com – Boutique Hotel & UGC Partnership Platform",
   },
   legal: {
@@ -697,7 +697,7 @@ const it: Dict = {
   replies: {
     availability:
       "Con piacere! Scrivi le date di arrivo e partenza e il numero di ospiti, oppure sceglile con l'icona del calendario nel riquadro. Ti invieremo disponibilità e prezzi aggiornati su WhatsApp in pochi minuti. Casa di Datça è aperta dal 1 maggio al 30 ottobre.",
-    bays: "Per baie, itinerari e consigli in base al vento del giorno, scrivi a inciler.ai su WhatsApp: prepareremo insieme il programma più adatto a te.",
+    bays: "Per baie, itinerari e consigli in base al vento del giorno, scrivi su WhatsApp all'Assistente Digitale di Casa di Datça (inciler.ai): prepareremo insieme il programma più adatto a te.",
     house:
       "Casa di Datça è un boutique hotel di dodici camere in una casa di pietra tra cipressi e ulivi; ogni camera porta il nome di una città o di un lago italiano. In giardino c'è il nostro ristorante italiano Terra di Datça e, al mattino, le sessioni di yoga di Yoga Mia. ",
     house360Soon: "Puoi vedere foto e dettagli di tutte le 12 camere nella sezione Camere e scriverci su WhatsApp per scegliere quella più adatta a te.",
@@ -851,18 +851,18 @@ const it: Dict = {
   },
 
   guide: {
-    label: "Guida di viaggio: Powered by inciler.ai",
-    title1: "Il tuo consulente di viaggio IA personale:",
+    label: "Guida di viaggio: gratis da Casa di Datça",
+    title1: "Assistente Digitale di Casa di Datça:",
     title2: "inciler.ai",
-    text: "inciler.ai è un consulente di viaggio personale basato sull'intelligenza artificiale, offerto gratuitamente agli ospiti di Casa di Datça, con servizio scritto e vocale in oltre 30 lingue. Dal momento in cui la prenotazione è confermata, crea itinerari giornalieri a Datça su misura per la durata del soggiorno e i tuoi interessi; pianifica le baie più riparate in base al vento, le gite in barca e le soste gastronomiche locali e le invia al tuo telefono come programma personale. Salva in rubrica il numero WhatsApp di inciler.ai **+90 543 501 89 76** come **inciler.ai**: ti accompagnerà non solo a Datça, ma in tutti i tuoi viaggi futuri.",
-    features: ["Itinerario giornaliero personale & programma PDF", "Consigli in tempo reale su baie, vento & gastronomia", "Assistente multilingue 24/7, scritto & vocale"],
-    cta: "Crea il piano di vacanza con inciler.ai",
-    askMsg: "Ciao inciler.ai, vorrei creare un piano personale per la mia vacanza a Datça.",
+    text: "inciler.ai è il nome del nostro Assistente Digitale di Casa di Datça. Offre ai nostri ospiti anche una consulenza di viaggio personale gratuita: propone itinerari giornalieri a Datça su misura per la durata del soggiorno e i tuoi interessi, e ti aiuta a pianificare le baie più riparate in base al vento, le gite in barca e le soste gastronomiche locali. Scrivi alla linea WhatsApp dell'hotel (**0544 633 34 35**) in molte lingue.",
+    features: ["Itinerario giornaliero personale", "Consigli su baie, vento & gastronomia", "Assistente multilingue 24/7"],
+    cta: "Crea il mio piano di viaggio",
+    askMsg: "Ciao, vorrei creare un piano di viaggio personale per la mia vacanza a Datça.",
     locLabel: "Posizione",
   },
 
   location: {
-    label: "Guida di viaggio: inciler.ai",
+    label: "Guida di viaggio: gratis da Casa di Datça",
     title1: "Tra due",
     title2: "mari.",
     text: "In una valle di dieci dönüm (≈1 ha) sulla penisola di Datça, dove l'Egeo incontra il Mediterraneo. Se vi serve un transfer da aeroporto o porto, richiediamo volentieri un preventivo per voi.",
@@ -880,7 +880,7 @@ const it: Dict = {
     title1: "Domande",
     title2: "frequenti.",
     items: (season) => [
-      { q: "In che modo l'Assistente Digitale di Casa di Datça e inciler.ai possono aiutarmi?", a: "L'Assistente Digitale di Casa di Datça ti aiuta subito, 24/7, con la disponibilità delle camere, le informazioni sui prezzi, le opzioni di pagamento e la tua prenotazione. Durante il soggiorno, per le baie nascoste di Datça, i ristoranti e itinerari giornalieri su misura per te, al tuo fianco c'è inciler.ai, il nostro assistente di viaggio personale gratuito." },
+      { q: "In che modo mi aiuta l'Assistente Digitale di Casa di Datça (inciler.ai)?", a: "L'Assistente Digitale di Casa di Datça ti aiuta subito, 24/7, con la disponibilità delle camere, le informazioni sui prezzi, le opzioni di pagamento e la tua prenotazione. Offre inoltre una consulenza di viaggio gratuita su baie nascoste, ristoranti e itinerari giornalieri su misura per te; si chiama inciler.ai." },
       { q: "Quali sono le condizioni di pagamento e di cancellazione?", a: "Per confermare la prenotazione è richiesto un acconto pari alla prima notte. Potete pagare con carta in un'unica soluzione o a rate (le rate prevedono una maggiorazione), in contanti o con bonifico; con le carte estere è possibile solo il pagamento in un'unica soluzione. La cancellazione è gratuita fino a 7 giorni prima dell'arrivo; per cancellazioni successive e mancati arrivi l'acconto non è rimborsabile." },
       { q: "Posso vedere le camere nel dettaglio prima di prenotare?", a: "Sì, nella sezione Camere puoi consultare le foto e le caratteristiche di tutte le nostre 12 camere; per scegliere quella più adatta alle tue esigenze puoi chiedere aiuto al nostro Assistente Digitale di Casa di Datça, attivo 24/7." },
       { q: "Il ristorante Terra di Datça e la sala Yoga Mia sono aperti agli ospiti esterni?", a: "Terra di Datça apre nella stagione 2027; la nostra colazione viene servita qui, a bordo piscina. Condivideremo qui le informazioni su cena e ospiti esterni non appena saranno definite. La sala Yoga Mia è gratuita per i nostri ospiti e accoglie anche i gruppi in ritiro che soggiornano da noi." },
@@ -897,7 +897,7 @@ const it: Dict = {
     season: "Stagione",
     contact: "Contatti",
     ecosystem: "Ecosistema",
-    inciler: "inciler.ai – Assistente di viaggio personale a Datça",
+    inciler: "Assistente Digitale di Casa di Datça · inciler.ai",
     turizmlink: "Turizmlink.com – Piattaforma per boutique hotel & collaborazioni UGC",
   },
   legal: {
@@ -995,7 +995,7 @@ const ru: Dict = {
   replies: {
     availability:
       "С удовольствием! Напишите даты заезда и выезда и количество гостей или выберите их с помощью значка календаря. Мы пришлём актуальную информацию о наличии мест и ценах в WhatsApp в течение нескольких минут. Casa di Datça открыт с 1 мая по 30 октября.",
-    bays: "Чтобы узнать о бухтах, маршрутах и о том, куда лучше поехать с учётом сегодняшнего ветра, напишите inciler.ai в WhatsApp — вместе подберём подходящий план.",
+    bays: "Чтобы узнать о бухтах, маршрутах и о том, куда лучше поехать с учётом сегодняшнего ветра, напишите в WhatsApp цифровому ассистенту Casa di Datça (inciler.ai) — вместе подберём подходящий план.",
     house:
       "Casa di Datça — бутик-отель на двенадцать номеров в каменном доме среди кипарисов и олив; каждый номер назван в честь итальянского города или озера. В саду работает наш итальянский ресторан Terra di Datça, а по утрам проходят занятия йогой Yoga Mia. ",
     house360Soon: "Фотографии и подробности всех 12 номеров есть в разделе «Номера», а с выбором подходящего поможем в WhatsApp.",
@@ -1149,18 +1149,18 @@ const ru: Dict = {
   },
 
   guide: {
-    label: "Путеводитель: Powered by inciler.ai",
-    title1: "Ваш личный ИИ-консультант по отдыху:",
+    label: "Путеводитель: бесплатно от Casa di Datça",
+    title1: "Цифровой ассистент Casa di Datça:",
     title2: "inciler.ai",
-    text: "inciler.ai — персональный консультант по путешествиям на основе искусственного интеллекта, бесплатный для гостей Casa di Datça; он общается письменно и голосом более чем на 30 языках. С момента подтверждения бронирования он составляет ежедневные маршруты по Датче с учётом длительности вашего отдыха и интересов: подбирает самые спокойные бухты по ветру, морские прогулки и местные гастрономические остановки и присылает их на ваш телефон в виде личной программы. Сохраните WhatsApp-номер inciler.ai **+90 543 501 89 76** в контактах как **inciler.ai** — и он будет с вами не только в Датче, но и во всех будущих путешествиях.",
-    features: ["Личный маршрут на каждый день и программа в PDF", "Советы о бухтах, ветре и гастрономии в реальном времени", "Многоязычный ассистент 24/7 — текстом и голосом"],
-    cta: "Составить план отдыха с inciler.ai",
-    askMsg: "Здравствуйте, inciler.ai! Хотел(а) бы составить личный план отдыха в Датче.",
+    text: "inciler.ai — так зовут наш цифровой ассистент Casa di Datça. Он также бесплатно консультирует наших гостей по путешествию: предлагает ежедневные маршруты по Датче с учётом длительности отдыха и ваших интересов, помогает выбрать самые спокойные бухты по ветру, морские прогулки и местные гастрономические остановки. Пишите на WhatsApp-линию отеля (**0544 633 34 35**) на многих языках.",
+    features: ["Личный маршрут на каждый день", "Советы о бухтах, ветре и гастрономии", "Многоязычный ассистент 24/7"],
+    cta: "Составить план поездки",
+    askMsg: "Здравствуйте! Хотел(а) бы составить личный план отдыха в Датче.",
     locLabel: "Расположение",
   },
 
   location: {
-    label: "Путеводитель: inciler.ai",
+    label: "Путеводитель: бесплатно от Casa di Datça",
     title1: "Между",
     title2: "двух морей.",
     text: "В долине площадью десять дёнюмов (≈1 га) на полуострове Датча, где Эгейское море встречается со Средиземным. Если вам нужен трансфер из аэропорта или с пристани, мы с удовольствием узнаем для вас его стоимость.",
@@ -1178,7 +1178,7 @@ const ru: Dict = {
     title1: "Частые",
     title2: "вопросы.",
     items: (season) => [
-      { q: "Как мне помогут цифровой ассистент Casa di Datça и inciler.ai?", a: "Цифровой ассистент Casa di Datça 24/7 мгновенно поможет с наличием номеров, информацией о ценах, вариантами оплаты и бронированием. А во время отдыха рядом с вами наш бесплатный персональный тревел-ассистент inciler.ai: он подскажет скрытые бухты Датчи, рестораны и составит ежедневные маршруты специально для вас." },
+      { q: "Как мне поможет цифровой ассистент Casa di Datça (inciler.ai)?", a: "Цифровой ассистент Casa di Datça 24/7 мгновенно поможет с наличием номеров, информацией о ценах, вариантами оплаты и бронированием. Он также бесплатно консультирует по путешествию: подскажет скрытые бухты Датчи, рестораны и составит ежедневные маршруты специально для вас; его имя — inciler.ai." },
       { q: "Каковы условия оплаты и отмены?", a: "Для подтверждения бронирования вносится предоплата в размере стоимости первой ночи. Оплатить можно картой одним платежом или в рассрочку (с наценкой за рассрочку), наличными или банковским переводом; иностранными картами — только одним платежом. Отмена бесплатна не позднее чем за 7 дней до заезда; при более поздней отмене или незаезде предоплата не возвращается." },
       { q: "Можно ли подробно рассмотреть номера до бронирования?", a: "Да, в разделе «Номера» можно посмотреть фотографии и особенности всех 12 наших номеров, а выбрать самый подходящий вам поможет цифровой ассистент Casa di Datça, работающий 24/7." },
       { q: "Открыты ли ресторан Terra di Datça и зал Yoga Mia для гостей со стороны?", a: "Terra di Datça открывается в сезоне 2027 года; здесь, у бассейна, подаётся наш завтрак. Информацию об ужинах и гостях со стороны мы опубликуем здесь, как только она будет утверждена. Зал Yoga Mia бесплатен для гостей отеля и также принимает ретрит-группы, проживающие у нас." },
@@ -1195,7 +1195,7 @@ const ru: Dict = {
     season: "Сезон",
     contact: "Контакты",
     ecosystem: "Экосистема",
-    inciler: "inciler.ai – Персональный тревел-ассистент по Датче",
+    inciler: "Цифровой ассистент Casa di Datça · inciler.ai",
     turizmlink: "Turizmlink.com – Платформа для бутик-отелей и UGC-сотрудничества",
   },
   legal: {

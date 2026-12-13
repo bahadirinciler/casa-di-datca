@@ -2,7 +2,6 @@ import { Fragment } from "react";
 import Reveal from "./Reveal";
 import BrandText from "./BrandText";
 import { useLang } from "../i18n/LanguageContext";
-import { siteConfig } from "../config/siteConfig";
 import { openWhatsApp } from "../lib/whatsapp";
 
 // Süreler örnek/yaklaşıktır — otel sahibi tarafından doğrulanmalı (metinler: i18n/translations.ts).
@@ -17,7 +16,7 @@ function Rich({ text }: { text: string }) {
 }
 
 /**
- * 06 — Seyahat Rehberi (powered by inciler.ai): inciler.ai'yi merkeze alan editoryal vitrin
+ * 06 — Seyahat Rehberi: Casa di Datça'dan ücretsiz hizmet (adı inciler.ai); editoryal vitrin
  * (başlık, proje anlatımı, 3 özellik satırı, CTA); altında konum ve mesafeler.
  */
 export default function Location() {
@@ -27,7 +26,7 @@ export default function Location() {
   return (
     <section id="seyahat-rehberi" className="farm-bg scroll-mt-20 border-t border-cream-line py-28 sm:py-40">
       <div className="container-x">
-        {/* inciler.ai vitrini */}
+        {/* ücretsiz seyahat danışmanlığı vitrini */}
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-6">
             <p className="label text-ink-soft"><BrandText text={g.label} /></p>
@@ -55,7 +54,7 @@ export default function Location() {
         <div className="mt-10 flex justify-center sm:justify-start">
           <button
             type="button"
-            onClick={() => openWhatsApp(g.askMsg, siteConfig.incilerWhatsappNumber)}
+            onClick={() => openWhatsApp(g.askMsg)}
             className="focus-ring inline-flex items-center rounded-[3px] bg-olive-deep px-6 py-4 text-left text-[0.92rem] font-medium text-cream transition-colors duration-300 hover:bg-ink"
           >
             {g.cta}
