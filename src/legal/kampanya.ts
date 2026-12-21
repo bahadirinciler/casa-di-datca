@@ -1,7 +1,7 @@
 import { siteConfig } from "../config/siteConfig";
 
 /**
- * Eski Misafir Yılbaşı Kampanyası (12–31.12.2026) koşulları — /kampanya/ sayfası.
+ * Eski Misafir Yılbaşı Kampanyası (12.12.2026–15.01.2027) koşulları — /kampanya/ sayfası.
  * Menüde ve site haritasında yoktur; yalnızca kampanya mesajlarındaki bağlantıyla açılır (noindex).
  * Kampanya bitince sayfa kaldırılabilir. Kararlar: punn/kampanya/1-kampanya-eski-misafir-aralik-2026.md (git dışı).
  */
@@ -18,14 +18,14 @@ export const kampanya: Record<Lang, Content> = {
     title: "Eski Misafir Yılbaşı Kampanyası",
     intro:
       "Bu sayfa, daha önce Casa di Datça'da konaklamış misafirlerimize gönderilen yılbaşı kampanyasının koşullarını açıklar. Sorularınız için WhatsApp'tan bize yazabilirsiniz.",
-    updated: "Son güncelleme: 12.12.2026",
+    updated: "Son güncelleme: 21.12.2026",
     sections: [
       {
         title: "Kapsam ve süre",
         items: [
-          "Kampanya, 12–31 Aralık 2026 tarihleri arasında yapılan rezervasyonlarda geçerlidir; konaklamalar 2027 sezonu (Mayıs–Ekim) içindir.",
+          "Kampanya, 12 Aralık 2026 – 15 Ocak 2027 tarihleri arasında yapılan rezervasyonlarda geçerlidir; konaklamalar 2027 sezonu (Mayıs–Ekim) içindir.",
           "Kampanya, daha önce otelimizde konaklamış misafirlerimize özeldir. Kişisel kampanya kodunuz (CDD-…) varsa rezervasyonda belirtin; yoksa konaklama yılınızı bildirmeniz yeterlidir, kayıtlarımızdan kontrol ederiz.",
-          "Kampanya sınırlı sayıda hediye çekiyle geçerlidir. Casa di Datça, kampanyayı 31 Aralık 2026'dan önce sona erdirebilir; sona ermeden önce yapılmış rezervasyonlar geçerliliğini korur.",
+          "Kampanya sınırlı sayıda hediye çekiyle geçerlidir. Casa di Datça, kampanyayı 15 Ocak 2027'dan önce sona erdirebilir; sona ermeden önce yapılmış rezervasyonlar geçerliliğini korur.",
           "Rezervasyonlar müsaitliğe bağlıdır.",
         ],
       },
@@ -85,14 +85,14 @@ export const kampanya: Record<Lang, Content> = {
     title: "Returning Guest New Year Offer",
     intro:
       "This page explains the terms of the New Year offer sent to guests who have previously stayed at Casa di Datça. If you have any questions, write to us on WhatsApp.",
-    updated: "Last updated: 12.12.2026",
+    updated: "Last updated: 21.12.2026",
     sections: [
       {
         title: "Scope and period",
         items: [
-          "The offer applies to bookings made between 12 and 31 December 2026 for stays in the 2027 season (May–October).",
+          "The offer applies to bookings made between 12 December 2026 and 15 January 2027 for stays in the 2027 season (May–October).",
           "The offer is for guests who have stayed with us before. If you have a personal campaign code (CDD-…), mention it when booking; if you do not, just tell us the year of your stay and we will check our records.",
-          "The offer is limited to a set number of gift vouchers. Casa di Datça may end the offer before 31 December 2026; bookings made before that remain valid.",
+          "The offer is limited to a set number of gift vouchers. Casa di Datça may end the offer before 15 January 2027; bookings made before that remain valid.",
           "All bookings are subject to availability.",
         ],
       },
@@ -152,14 +152,14 @@ export const kampanya: Record<Lang, Content> = {
     title: "Новогоднее предложение для наших гостей",
     intro:
       "На этой странице описаны условия новогоднего предложения для гостей, которые уже останавливались в Casa di Datça. Если у вас есть вопросы, напишите нам в WhatsApp.",
-    updated: "Обновлено: 11.12.2026",
+    updated: "Обновлено: 21.12.2026",
     sections: [
       {
         title: "Срок и участники",
         items: [
-          "Предложение действует для бронирований, сделанных с 12 по 31 декабря 2026 года, на проживание в сезоне 2027 (май–октябрь).",
+          "Предложение действует для бронирований, сделанных с 12 декабря 2026 года по 15 января 2027 года, на проживание в сезоне 2027 (май–октябрь).",
           "Предложение предназначено для гостей, которые уже останавливались у нас. Если у вас есть персональный код (CDD-…), укажите его при бронировании; если кода нет, сообщите год проживания — мы проверим по нашим записям.",
-          "Количество подарочных сертификатов ограничено. Casa di Datça может завершить акцию до 31 декабря 2026 года; сделанные ранее бронирования остаются в силе.",
+          "Количество подарочных сертификатов ограничено. Casa di Datça может завершить акцию до 15 января 2027 года; сделанные ранее бронирования остаются в силе.",
           "Все бронирования зависят от наличия мест.",
         ],
       },
