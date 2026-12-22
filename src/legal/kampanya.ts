@@ -18,7 +18,7 @@ export const kampanya: Record<Lang, Content> = {
     title: "Eski Misafir Yılbaşı Kampanyası",
     intro:
       "Bu sayfa, daha önce Casa di Datça'da konaklamış misafirlerimize gönderilen yılbaşı kampanyasının koşullarını açıklar. Sorularınız için WhatsApp'tan bize yazabilirsiniz.",
-    updated: "Son güncelleme: 21.12.2026",
+    updated: "Son güncelleme: 22.12.2026",
     sections: [
       {
         title: "Kapsam ve süre",
@@ -27,13 +27,14 @@ export const kampanya: Record<Lang, Content> = {
           "Kampanya, daha önce otelimizde konaklamış misafirlerimize özeldir. Kişisel kampanya kodunuz (CDD-…) varsa rezervasyonda belirtin; yoksa konaklama yılınızı bildirmeniz yeterlidir, kayıtlarımızdan kontrol ederiz.",
           "Kampanya sınırlı sayıda hediye çekiyle geçerlidir. Casa di Datça, kampanyayı 15 Ocak 2027'dan önce sona erdirebilir; sona ermeden önce yapılmış rezervasyonlar geçerliliğini korur.",
           "Rezervasyonlar müsaitliğe bağlıdır.",
+          "1–10 Mayıs ve 1–30 Haziran 2027 tarihleri kampanya kapsamı dışındadır; bu tarihler için rezervasyon alınmaz (10–13 Mayıs'taki %55 indirimli odalar hariç). Hediye çekinde de bu tarihler seçilemez.",
         ],
       },
       {
         title: "İndirimler",
         items: [
           "Doğrudan rezervasyon avantajı: Otelimizden doğrudan yapılan rezervasyonlarda en uygun fiyatımızı sunarız.",
-          "Erken rezervasyon indirimi: Mayıs ve Ekim %20, Haziran ve Eylül %15, Temmuz ve Ağustos %10. Kampanyadan yapılan tüm rezervasyonlarda geçerlidir.",
+          "Erken rezervasyon indirimi: Mayıs ve Ekim %20, Eylül %15, Temmuz ve Ağustos %10. Kampanyadan yapılan tüm rezervasyonlarda geçerlidir.",
           "Peşin ödeme indirimi: 3 gece ve üzeri konaklamanın tamamı rezervasyon sırasında ödendiğinde %15.",
           "Kişisel ekstra indirim: Kampanya kodunuzda yazan tutar (geçmiş konaklama gecelerinize göre 500–3.000 TL). Peşin ödeme indirimiyle aynı şartla (3 gece ve üzeri, tamamı peşin) ve yalnızca bir kez kullanılır: kendi rezervasyonunuzda ya da aldığınız bir hediye çekinde.",
           "Kişisel ekstra indirim tutarı, geçmişte bizde kaldığınız toplam gece sayısına göre belirlenir: 1 gece 500 TL; 2 gece 1.000 TL; 3 gece 1.500 TL; 4 gece 1.800 TL; 5 gece 2.100 TL; 6 gece 2.300 TL; 7 gece 2.500 TL; 8 gece 2.700 TL; 9 gece 2.900 TL; 10 gece ve üzeri 3.000 TL (en çok).",
@@ -85,7 +86,7 @@ export const kampanya: Record<Lang, Content> = {
     title: "Returning Guest New Year Offer",
     intro:
       "This page explains the terms of the New Year offer sent to guests who have previously stayed at Casa di Datça. If you have any questions, write to us on WhatsApp.",
-    updated: "Last updated: 21.12.2026",
+    updated: "Last updated: 22.12.2026",
     sections: [
       {
         title: "Scope and period",
@@ -94,13 +95,14 @@ export const kampanya: Record<Lang, Content> = {
           "The offer is for guests who have stayed with us before. If you have a personal campaign code (CDD-…), mention it when booking; if you do not, just tell us the year of your stay and we will check our records.",
           "The offer is limited to a set number of gift vouchers. Casa di Datça may end the offer before 15 January 2027; bookings made before that remain valid.",
           "All bookings are subject to availability.",
+          "1–10 May and 1–30 June 2027 are not included in this offer and cannot be booked (except the 55%-off rooms on 10–13 May). These dates cannot be chosen for a gift voucher either.",
         ],
       },
       {
         title: "Discounts",
         items: [
           "Direct booking advantage: we offer our best rate for bookings made directly with the hotel.",
-          "Early booking discount: May and October 20%, June and September 15%, July and August 10%. Applies to all bookings made under this offer.",
+          "Early booking discount: May and October 20%, September 15%, July and August 10%. Applies to all bookings made under this offer.",
           "Advance payment discount: 15% when the full amount for a stay of 3 nights or more is paid at the time of booking.",
           "Personal extra discount: the amount stated with your campaign code (TL 500–3,000, based on your past nights with us). It applies under the same condition as the advance payment discount (3 nights or more, paid in full) and can be used once: on your own booking or on a gift voucher you buy.",
           "The personal extra discount depends on your total past nights with us: 1 night TL 500; 2 nights TL 1,000; 3 nights TL 1,500; 4 nights TL 1,800; 5 nights TL 2,100; 6 nights TL 2,300; 7 nights TL 2,500; 8 nights TL 2,700; 9 nights TL 2,900; 10 nights or more TL 3,000 (maximum).",
@@ -152,7 +154,7 @@ export const kampanya: Record<Lang, Content> = {
     title: "Новогоднее предложение для наших гостей",
     intro:
       "На этой странице описаны условия новогоднего предложения для гостей, которые уже останавливались в Casa di Datça. Если у вас есть вопросы, напишите нам в WhatsApp.",
-    updated: "Обновлено: 21.12.2026",
+    updated: "Обновлено: 22.12.2026",
     sections: [
       {
         title: "Срок и участники",
@@ -161,13 +163,14 @@ export const kampanya: Record<Lang, Content> = {
           "Предложение предназначено для гостей, которые уже останавливались у нас. Если у вас есть персональный код (CDD-…), укажите его при бронировании; если кода нет, сообщите год проживания — мы проверим по нашим записям.",
           "Количество подарочных сертификатов ограничено. Casa di Datça может завершить акцию до 15 января 2027 года; сделанные ранее бронирования остаются в силе.",
           "Все бронирования зависят от наличия мест.",
+          "Даты с 1 по 10 мая и с 1 по 30 июня 2027 года в акцию не входят и не бронируются (кроме номеров со скидкой 55% на 10–13 мая). Эти даты нельзя выбрать и для подарочного сертификата.",
         ],
       },
       {
         title: "Скидки",
         items: [
           "Преимущество прямого бронирования: при бронировании напрямую в отеле мы предлагаем лучшую цену.",
-          "Скидка за раннее бронирование: май и октябрь 20%, июнь и сентябрь 15%, июль и август 10%. Действует для всех бронирований по акции.",
+          "Скидка за раннее бронирование: май и октябрь 20%, сентябрь 15%, июль и август 10%. Действует для всех бронирований по акции.",
           "Скидка за полную предоплату: 15% при оплате всего проживания от 3 ночей в момент бронирования.",
           "Персональная скидка: сумма, указанная вместе с вашим кодом (500–3 000 TL в зависимости от ваших ночей у нас). Действует на тех же условиях, что и скидка за предоплату (от 3 ночей, полная оплата), и используется один раз: для вашего бронирования или для купленного вами подарочного сертификата.",
           "Размер персональной скидки зависит от общего числа ночей, проведённых у нас ранее: 1 ночь — 500 TL; 2 ночи — 1 000 TL; 3 ночи — 1 500 TL; 4 ночи — 1 800 TL; 5 ночей — 2 100 TL; 6 ночей — 2 300 TL; 7 ночей — 2 500 TL; 8 ночей — 2 700 TL; 9 ночей — 2 900 TL; 10 ночей и более — 3 000 TL (максимум).",
