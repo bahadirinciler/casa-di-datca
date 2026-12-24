@@ -1,7 +1,7 @@
 import { Fragment, type ReactNode } from "react";
 import { ArrowLeft, ArrowUp } from "lucide-react";
 import { siteConfig } from "../config/siteConfig";
-import { kvkk, type Block } from "../legal/kvkk";
+import { kvkk as kvkkDoc, type Block, type Section } from "../legal/kvkk";
 
 const L = siteConfig.legal;
 const draft = L.draft;
@@ -84,8 +84,12 @@ function BlockView({ b }: { b: Block }) {
   );
 }
 
-/** /kvkk/ — KVKK Aydınlatma Metni (yalnızca Türkçe). #dijital-resepsiyon bölümüne doğrudan bağlanılabilir. */
-export default function KvkkPage() {
+type LegalDoc = { title: string; updated: string; intro: string; sections: Section[] };
+
+/** /kvkk/ — KVKK Aydınlatma Metni (yalnızca Türkçe). #dijital-resepsiyon bölümüne doğrudan bağlanılabilir.
+ *  /gizlilik/ aynı bileşeni kendi metniyle kullanır (doc, eyebrow). */
+export default function KvkkPage({ doc = kvkkDoc, eyebrow = "KVKK" }: { doc?: LegalDoc; eyebrow?: string } = {}) {
+  const kvkk = doc;
   return (
     <>
       <header className="border-b border-cream-line bg-cream">
@@ -114,7 +118,7 @@ export default function KvkkPage() {
       <main id="top" className="farm-bg container-x pb-28 pt-16 sm:pt-24">
         <div className="grid gap-14 lg:grid-cols-12 lg:gap-12">
           <div className="min-w-0 lg:col-span-8 lg:col-start-1">
-            <p className="label text-ink-soft">KVKK</p>
+            <p className="label text-ink-soft">{eyebrow}</p>
             <h1 className="mt-6 font-display text-[clamp(2.4rem,5vw,4.6rem)] leading-[1.02] tracking-tightest text-ink">{kvkk.title}</h1>
             <p className="mt-5 text-[0.85rem] text-ink-mute"><Text s={kvkk.updated} /></p>
             <p className="mt-10 max-w-3xl text-[1.08rem] leading-[1.75] text-ink-soft">{kvkk.intro}</p>
