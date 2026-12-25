@@ -70,7 +70,7 @@ export default function BookingBar() {
       <form
         onSubmit={submit}
         aria-label={b.aria}
-        className="rounded-[4px] border border-ink/10 bg-white p-4 shadow-[0_30px_60px_-30px_rgba(36,40,26,0.35)] md:p-6"
+        className="rounded-[4px] border border-ink/10 bg-white p-5 shadow-[0_30px_60px_-30px_rgba(36,40,26,0.35)] md:px-8 md:py-8"
       >
         <div className="grid grid-cols-2 items-end gap-x-2 gap-y-3 sm:gap-x-3 md:grid-cols-4 xl:grid-cols-[auto_minmax(0,1.1fr)_minmax(0,1.1fr)_minmax(0,1fr)_minmax(0,1fr)_auto]">
           <div className="col-span-2 md:col-span-4 xl:col-span-1 xl:max-w-[11.5rem] xl:self-center xl:pr-1">
@@ -159,7 +159,7 @@ export default function BookingBar() {
           </button>
         </div>
 
-        <p className="mt-3 text-center text-[0.78rem] leading-snug text-ink-soft">
+        <p className="mt-6 text-center text-[0.82rem] leading-relaxed text-ink-soft">
           {b.note}
           {onlineHref && (
             <>
@@ -172,7 +172,7 @@ export default function BookingBar() {
         </p>
 
         <LegalNote
-          className="px-2 pt-2.5 text-center text-ink-mute"
+          className="mx-auto mt-4 max-w-[64rem] border-t border-ink/10 px-2 pt-4 text-center leading-relaxed text-ink-mute"
           linkClassName="decoration-ink-mute/50"
         />
       </form>

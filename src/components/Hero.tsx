@@ -45,7 +45,7 @@ export default function Hero() {
       </div>
 
       <div className="container-x pb-24 pt-16 sm:pb-32 sm:pt-24">
-        <p className="mx-auto max-w-[34ch] text-center font-display text-[clamp(1.55rem,2.6vw,2.4rem)] leading-[1.3] text-ink">
+        <p className="mx-auto max-w-[70rem] text-balance text-center font-display text-[clamp(1.6rem,2.8vw,2.6rem)] leading-[1.25] text-ink">
           {t.hero.lead}
         </p>
       </div>
