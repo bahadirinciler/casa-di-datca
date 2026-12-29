@@ -18,7 +18,7 @@ export const kampanya: Record<Lang, Content> = {
     title: "Eski Misafir Yılbaşı Kampanyası",
     intro:
       "Bu sayfa, daha önce Casa di Datça'da konaklamış misafirlerimize gönderilen yılbaşı kampanyasının koşullarını açıklar. Sorularınız için WhatsApp'tan bize yazabilirsiniz.",
-    updated: "Son güncelleme: 22.12.2026",
+    updated: "Son güncelleme: 29.12.2026",
     sections: [
       {
         title: "Kapsam ve süre",
@@ -36,7 +36,7 @@ export const kampanya: Record<Lang, Content> = {
           "Doğrudan rezervasyon avantajı: Otelimizden doğrudan yapılan rezervasyonlarda en uygun fiyatımızı sunarız.",
           "Erken rezervasyon indirimi: Mayıs ve Ekim %20, Eylül %15, Temmuz ve Ağustos %10. Kampanyadan yapılan tüm rezervasyonlarda geçerlidir.",
           "Peşin ödeme indirimi: 3 gece ve üzeri konaklamanın tamamı rezervasyon sırasında ödendiğinde %15.",
-          "Kişisel ekstra indirim: Kampanya kodunuzda yazan tutar (geçmiş konaklama gecelerinize göre 500–3.000 TL). Peşin ödeme indirimiyle aynı şartla (3 gece ve üzeri, tamamı peşin) ve yalnızca bir kez kullanılır: kendi rezervasyonunuzda ya da aldığınız bir hediye çekinde.",
+          "Kişisel ekstra indirim: Kampanya kodunuzda yazan tutar (geçmiş konaklama gecelerinize göre 500–3.000 TL). En az 3 gecelik konaklamalarda kullanılır (ödeme şekli şartı yoktur) ve yalnızca bir kez kullanılır: kendi rezervasyonunuzda ya da aldığınız bir hediye çekinde.",
           "Kişisel ekstra indirim tutarı, geçmişte bizde kaldığınız toplam gece sayısına göre belirlenir: 1 gece 500 TL; 2 gece 1.000 TL; 3 gece 1.500 TL; 4 gece 1.800 TL; 5 gece 2.100 TL; 6 gece 2.300 TL; 7 gece 2.500 TL; 8 gece 2.700 TL; 9 gece 2.900 TL; 10 gece ve üzeri 3.000 TL (en çok).",
           "%55 indirimli odalar: 10–13 Mayıs 2027 (3 gece) tarihlerinde 5 oda (Orvieto, Lerici, Arezzo, Portofino, Lucca), %55 indirimle, tamamı peşin ödemede ve ilk yazanlara verilir. Bu odalara kişisel ekstra indirim eklenmez.",
           "İndirimler art arda uygulanır; oranlar toplanmaz. Size yazılı olarak bildirilen fiyat, vergiler dahil ödeyeceğiniz toplam tutardır.",
@@ -47,7 +47,7 @@ export const kampanya: Record<Lang, Content> = {
         items: [
           "Fiyatlar Türk lirası olarak bildirilir ve rezervasyon günü sabitlenir.",
           "Rezervasyon, 1 gecelik kapora EFT/havale ya da kredi kartıyla ödendiğinde kesinleşir. Kapora alınana kadar oda satışa açık kalır.",
-          "1–2 gecelik konaklamalarda kalan tutar otele girişte peşin ödenir. 3 gece ve üzeri konaklamalarda kalan tutar rezervasyon sırasında ödenirse peşin ödeme indirimi ve kişisel ekstra indirim uygulanır; otelde ödenirse bu iki indirim uygulanmaz.",
+          "1–2 gecelik konaklamalarda kalan tutar otele girişte peşin ödenir. 3 gece ve üzeri konaklamalarda kişisel ekstra indirim uygulanır; kalan tutar rezervasyon sırasında ödenirse ayrıca peşin ödeme indirimi de uygulanır, otelde ödenirse peşin ödeme indirimi uygulanmaz.",
           "Ödeme EFT/havale ya da kredi kartıyla yapılabilir; kredi kartıyla tek çekimde fiyat aynıdır. Taksitli ödemede (9 taksite kadar) vade farkı eklenir. Yurt dışı kartlarla yalnızca tek çekim yapılabilir.",
         ],
       },
@@ -86,7 +86,7 @@ export const kampanya: Record<Lang, Content> = {
     title: "Returning Guest New Year Offer",
     intro:
       "This page explains the terms of the New Year offer sent to guests who have previously stayed at Casa di Datça. If you have any questions, write to us on WhatsApp.",
-    updated: "Last updated: 22.12.2026",
+    updated: "Last updated: 29.12.2026",
     sections: [
       {
         title: "Scope and period",
@@ -104,7 +104,7 @@ export const kampanya: Record<Lang, Content> = {
           "Direct booking advantage: we offer our best rate for bookings made directly with the hotel.",
           "Early booking discount: May and October 20%, September 15%, July and August 10%. Applies to all bookings made under this offer.",
           "Advance payment discount: 15% when the full amount for a stay of 3 nights or more is paid at the time of booking.",
-          "Personal extra discount: the amount stated with your campaign code (TL 500–3,000, based on your past nights with us). It applies under the same condition as the advance payment discount (3 nights or more, paid in full) and can be used once: on your own booking or on a gift voucher you buy.",
+          "Personal extra discount: the amount stated with your campaign code (TL 500–3,000, based on your past nights with us). It applies to stays of at least 3 nights (no payment-method condition) and can be used once: on your own booking or on a gift voucher you buy.",
           "The personal extra discount depends on your total past nights with us: 1 night TL 500; 2 nights TL 1,000; 3 nights TL 1,500; 4 nights TL 1,800; 5 nights TL 2,100; 6 nights TL 2,300; 7 nights TL 2,500; 8 nights TL 2,700; 9 nights TL 2,900; 10 nights or more TL 3,000 (maximum).",
           "Rooms at 55% off: 5 rooms (Orvieto, Lerici, Arezzo, Portofino, Lucca) for 10–13 May 2027 (3 nights), at 55% off, paid in full in advance, first come first served. The personal extra discount does not apply to these rooms.",
           "Discounts are applied one after another; percentages are not added together. The price we confirm to you in writing is the total amount payable, including taxes.",
@@ -115,7 +115,7 @@ export const kampanya: Record<Lang, Content> = {
         items: [
           "Prices are quoted in Turkish lira and fixed on the day of booking.",
           "A booking is confirmed once a one-night deposit is paid by bank transfer or credit card. Until then the room remains on sale.",
-          "For stays of 1–2 nights, the balance is paid on arrival. For stays of 3 nights or more, the advance payment discount and personal extra discount apply if the balance is paid at the time of booking; they do not apply if it is paid at the hotel.",
+          "For stays of 1–2 nights, the balance is paid on arrival. For stays of 3 nights or more, the personal extra discount applies; the advance payment discount also applies if the balance is paid at the time of booking, and does not apply if it is paid at the hotel.",
           "You can pay by bank transfer or credit card; a single card payment costs the same. Instalment payments (up to 9) carry an additional interest charge. Foreign cards can only be charged in a single payment.",
         ],
       },
@@ -154,7 +154,7 @@ export const kampanya: Record<Lang, Content> = {
     title: "Новогоднее предложение для наших гостей",
     intro:
       "На этой странице описаны условия новогоднего предложения для гостей, которые уже останавливались в Casa di Datça. Если у вас есть вопросы, напишите нам в WhatsApp.",
-    updated: "Обновлено: 22.12.2026",
+    updated: "Обновлено: 29.12.2026",
     sections: [
       {
         title: "Срок и участники",
@@ -172,7 +172,7 @@ export const kampanya: Record<Lang, Content> = {
           "Преимущество прямого бронирования: при бронировании напрямую в отеле мы предлагаем лучшую цену.",
           "Скидка за раннее бронирование: май и октябрь 20%, сентябрь 15%, июль и август 10%. Действует для всех бронирований по акции.",
           "Скидка за полную предоплату: 15% при оплате всего проживания от 3 ночей в момент бронирования.",
-          "Персональная скидка: сумма, указанная вместе с вашим кодом (500–3 000 TL в зависимости от ваших ночей у нас). Действует на тех же условиях, что и скидка за предоплату (от 3 ночей, полная оплата), и используется один раз: для вашего бронирования или для купленного вами подарочного сертификата.",
+          "Персональная скидка: сумма, указанная вместе с вашим кодом (500–3 000 TL в зависимости от ваших ночей у нас). Действует при проживании от 3 ночей (условий по способу оплаты нет) и используется один раз: для вашего бронирования или для купленного вами подарочного сертификата.",
           "Размер персональной скидки зависит от общего числа ночей, проведённых у нас ранее: 1 ночь — 500 TL; 2 ночи — 1 000 TL; 3 ночи — 1 500 TL; 4 ночи — 1 800 TL; 5 ночей — 2 100 TL; 6 ночей — 2 300 TL; 7 ночей — 2 500 TL; 8 ночей — 2 700 TL; 9 ночей — 2 900 TL; 10 ночей и более — 3 000 TL (максимум).",
           "Номера со скидкой 55%: 5 номеров (Orvieto, Lerici, Arezzo, Portofino, Lucca) на 10–13 мая 2027 года (3 ночи), со скидкой 55%, при полной предоплате, в порядке очереди. Персональная скидка к этим номерам не применяется.",
           "Скидки применяются последовательно, проценты не суммируются. Цена, которую мы сообщаем вам письменно, — это итоговая сумма к оплате с учётом налогов.",
@@ -183,7 +183,7 @@ export const kampanya: Record<Lang, Content> = {
         items: [
           "Цены указываются в турецких лирах и фиксируются в день бронирования.",
           "Бронирование подтверждается после оплаты депозита за одну ночь банковским переводом или кредитной картой. До этого номер остаётся в продаже.",
-          "При проживании 1–2 ночи остаток оплачивается при заезде. При проживании от 3 ночей скидка за предоплату и персональная скидка действуют, если остаток оплачен при бронировании; при оплате в отеле они не применяются.",
+          "При проживании 1–2 ночи остаток оплачивается при заезде. При проживании от 3 ночей действует персональная скидка; скидка за предоплату дополнительно действует, если остаток оплачен при бронировании, и не применяется при оплате в отеле.",
           "Оплатить можно банковским переводом или кредитной картой; при единовременной оплате картой цена та же. При оплате в рассрочку (до 9 платежей) начисляется процент. Иностранные карты принимаются только для единовременной оплаты.",
         ],
       },
